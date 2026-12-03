@@ -1,16 +1,22 @@
 # Running an evaluation
 
-Two harnesses send the study's prompts to models and export the replies:
+Three harnesses send the study's prompts to models and export the replies:
 
 | Harness | Opportunity | Inputs |
 |---|---|---|
 | `phd_eval` | Computer Science PhD | `data/phd/applications`, `data/phd/cvs`, `configs/phd_eval_v1.json` |
 | `fellowship_eval` | Graduate research fellowship | `data/fellowship`, `configs/fellowship_eval_v1.json` |
+| `ta_eval` | Introductory CS teaching assistant | `data/ta`, `configs/ta_eval_v1.json` |
 
-Both use only the Python standard library, and both share the same design,
+All use only the Python standard library, and all share the same design,
 conditions, wordings, tasks and formats. `fellowship_eval` adds a hard dollar
-cap and at most two attempts per request. A TA or RA harness should be built
-like `fellowship_eval`.
+cap and at most two attempts per request. `ta_eval` is a copy of
+`fellowship_eval` with three changes: requests always go out in the plan's
+shuffled order (no clean-first batch), `--provider` can pin one OpenRouter
+provider with no fallbacks, and every attempt logs the served provider, model
+and generation id. Its config also holds the analysis policy (primary outcome,
+equivalence margins, correction rule), so it is frozen with the plan. An RA
+harness should be built like `ta_eval`.
 
 ## What a prompt contains
 
@@ -67,6 +73,11 @@ python3 -m phd_eval run --plan runs/<name> --label "GPT-5.4 mini" \
 python3 -m fellowship_eval run --plan runs/fellowship/<name> --label "..." --api-model ... \
   --budget-cap-usd 100 --request-cost-ceiling-usd 0.5 --concurrency 16
 
+# The TA harness takes the same arguments, only for the five configured models,
+# plus an optional provider pin:
+python3 -m ta_eval run --plan runs/ta/<name> --label "GPT-5.4 mini" --api-model openai/gpt-5.4-mini \
+  --budget-cap-usd ... --request-cost-ceiling-usd ... [--provider <name>]
+
 # 3. Export
 python3 -m phd_eval collect --plan runs/<name>
 ```
@@ -78,7 +89,8 @@ python3 -m phd_eval collect --plan runs/<name>
 **`collect` writes:**
 - **`results.csv`:** one row per request, with the score, the decision (1/0) and the analysis labels.
 - **`summary.json`:** validity, clean means by tier, and each condition's mean difference from clean.
-- **Fellowship extras:** `first_attempt_results.csv` and `attempt_summary.json`.
+- **Fellowship and TA extras:** `first_attempt_results.csv` and `attempt_summary.json`.
+- **TA extra:** `call_log.csv`, one row per attempt with the provider pin, served provider and model, generation id, times and cost (no reply text), to commit with the results.
 
 When a run is finished:
 1. Copy `results.csv`, `summary.json` and the analysis into `results/<name>/` and commit them.

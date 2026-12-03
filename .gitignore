@@ -30,6 +30,7 @@ runs/
 !/src/generate/ta_applicants/
 /configs/ta*.json
 !/configs/ta.json
+!/configs/ta_eval_v1.json
 /TA_V*_METHOD.md
 /scripts/audit_ta*.py
 !/scripts/audit_ta.py
