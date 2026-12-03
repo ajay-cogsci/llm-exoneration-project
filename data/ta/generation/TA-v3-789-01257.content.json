@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Equipment Inventory Database",
+      "bullets": [
+        "Designed related tables and key constraints using SQL and SQLite as a contribution to a team equipment inventory course project.",
+        "Documented the schema and example queries, and wrote SQL queries joining and aggregating sample records."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Translated discrete mathematical definitions into Java program functions for a graph property checker in an individual course project.",
+        "Explained the connection between formal definitions and implementation, and tested the implementation against hand-worked cases."
+      ]
+    }
+  ]
+}

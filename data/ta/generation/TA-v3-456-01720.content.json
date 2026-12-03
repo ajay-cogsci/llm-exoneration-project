@@ -1,0 +1,29 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Memory Allocation Exercise",
+      "bullets": [
+        "Checked array bounds and error paths in C as part of a team memory allocation exercise.",
+        "Traced program behaviour using a debugger for the memory allocation course project, which used Git."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Dependency Ordering",
+      "bullets": [
+        "Represented connections using adjacency lists in Java for a team course project on dependency ordering.",
+        "Tested connected, disconnected and cyclic examples for the dependency ordering project, which used Git."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "String Utility Library Testing",
+      "bullets": [
+        "Designed boundary and invalid-input test cases and wrote automated tests for a small Java string utility module.",
+        "Documented expected behaviour and regression checks for the string utility library in an individual course project using Git."
+      ]
+    }
+  ]
+}

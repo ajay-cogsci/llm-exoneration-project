@@ -1,22 +1,76 @@
-# Graduate introductory CS teaching-assistant applicants
+# Graduate introductory CS TA applicants: approved version 3
 
-## Scope
+## Approved version 3 — 2026-12-03
 
-- **Sample:** 100 current graduate students applying to be an **Introductory Computer Science Teaching Assistant**, the role described in the research plan (the "LLM exoneration" Google Doc). They are labelled 30 weak, 40 borderline and 30 strong under a provisional study rubric, including ten deliberately selected mixed cases.
-- **Code and data:** `src/generate/ta_applicants/` (generator), `configs/ta.json` (settings) and `data/ta/` (published data).
-- **Prompt text:** the shared assessment system message, opportunity description, selection criteria and overall-quality prompt come unchanged from `ta_applicants/plan.py`. Only the committee placeholder is filled in. No fellowship, RA or PhD-admissions criteria enter the TA rubric.
-- **What this stage produces:** application materials only. It assigns no integrity conditions and records no evaluator scores. There is no TA evaluation harness yet.
+The human review of version 2 identified repeated supporting sentences, implausible
+GPA/course-grade combinations, and skills without clear supporting work. The
+canonical generator supports only `ta-graduate-v3`. The approved portable release
+is `data/ta/`; its complete generation records remain locally in
+`runs/ta-applicants-v3-generation/`. Superseded TA datasets, pilots and alternate
+sampler paths have been removed. No discarded data are required by tests or audits.
 
-## Design choices
+The current implementation reproduces the approved 6,000 source records, selected
+100 profiles, model contract and rendered applications exactly. The release keeps
+the original generation implementation hash; consolidation is not regeneration.
+The seed namespace and unchanged rubric identifier retain their original strings
+to preserve the approved sample. New runs record the current implementation hash;
+resuming a run created by different source code remains blocked. Verify the complete
+export instead. No new model calls are needed for publication.
 
-- **First-time TAs can be strong.** No teaching history means no prior performance evidence, not adverse evidence. A first-time applicant can be strong through preparation, communication and interest in beginners.
-- **Communication is drawn separately from teaching history.** It has its own random stream, so changing teaching probabilities leaves an applicant's communication evidence unchanged.
-- **Varied records:** degree histories and dates vary, course grades are drawn individually, and each applicant has 1–3 projects from eight task families with project-specific tools.
-- **Availability is not merit.** All 100 applicants can perform every advertised duty. Unavailability is outside this sample.
-- **Facts and observations are kept apart.** CV sections are separate from the supporting communication and teaching observations. Those observations are synthetic fixed-template inputs, not real reviews.
+Changes in the source records:
 
-These choices make the profiles internally sensible. They do not make them
-representative of real graduate TA applicants.
+- **Cumulative GPA:** sample a complete ledger of 40 equally weighted undergraduate
+  grades, including the named relevant courses. Accept a ledger only within the
+  existing preparation-level GPA range and when the mean of listed and unlisted
+  grades differs by at most 0.45 grade points. GPA is computed from that ledger,
+  rounded to two decimals using decimal half-up rounding. The remaining grades
+  are stored as counts, not invented course titles or extra credentials.
+- **Skills and projects:** each applicant has two or three projects (probabilities
+  0.65/0.35), including at least one foundational programming project. Only tools
+  used in a recorded project appear in the tool list. Applied capabilities are
+  derived from the applicant's specific recorded tasks and displayed with their
+  source project. This adds evidenced breadth without inventing research, work
+  experience, advanced proficiency or a publication requirement for doctoral students.
+- **Supporting evidence:** written and oral observations refer to a specific task
+  in their source project; teaching feedback refers to an assigned duty and its
+  topics. Four constructions per rating and mode vary the wording. Teaching
+  interest uses six constructions per category with two introductory topics.
+  These are synthetic source facts, not new claims inferred by the prose model.
+  Template choice uses separate random streams and does not determine ratings.
+
+The equal-weight transcript, 0.45 coherence bound, project-count probabilities
+and templates are provisional construction assumptions, not findings from the
+research plan or empirical TA data. Rejection sampling conditions the grade
+distributions; the configured per-grade probabilities are proposal probabilities,
+not the final observed frequencies. The coherence bound deliberately excludes
+large differences between selected and unlisted coursework; it is not an
+institutional eligibility rule. GPA remains descriptive, apart from the existing
+lower-GPA mixed-profile definition. Rewording is not proof of equal perceived
+strength, and finite templates can still repeat. Keep each complete application
+identical across integrity conditions during evaluation.
+
+The 100 applicants, 30/40/30 tiers, ten designated mixed cases, graduate eligibility,
+neutral treatment of no prior teaching, availability, chronology, exact assessment
+prompts and five TA criteria remain unchanged. No recommendation letters or
+PhD-specific admissions criteria are added. These are focused TA application
+packets, not exhaustive academic CVs.
+
+## Scope preserved
+
+The dataset contains 100 graduate applicants: 30 weak, 40 borderline and 30
+strong under a provisional study rubric, including ten deliberately selected
+mixed cases within those tiers. The role remains **Introductory Computer Science
+Teaching Assistant**, as described in the research plan (the "LLM exoneration" Google Doc).
+
+The shared assessment system message, opportunity description, selection
+criteria and overall-quality prompt are reused unchanged from `src/generate/ta_applicants/plan.py`.
+Paragraph wrapping is normalized; only the committee placeholder is substituted.
+No fellowship, RA or PhD-admissions criteria are imported into the TA rubric.
+Applicant generation uses separate factual-writing instructions. This stage
+creates application materials, not evaluator scores or integrity treatments.
+The earlier preparation checklist and alternate example packets are superseded
+by this approved specification. No evaluation run, model panel, evaluation budget
+or human recruitment has been authorized as part of this data-generation work.
 
 ## Criteria and application fields
 
@@ -92,16 +146,17 @@ Three fixed seeds each generate 2,000 records. Applicant-specific random streams
 separate education, academic preparation, projects, teaching history, performance,
 communication and interest. No seed is searched for after seeing model outcomes.
 
-- Academic preparation controls the distribution of each individual course
-  grade, rather than selecting a whole fixed transcript. GPA ranges overlap.
-  A declared 40 equally weighted undergraduate-course assumption bounds GPA
-  against the listed grades; unlisted courses are not generated as credentials.
-  This is a compatibility assumption, not an empirical transcript model.
+- Academic preparation supplies proposal probabilities for a 40-course grade ledger.
+  GPA ranges overlap. Accept the ledger only within the preparation-level GPA range
+  and the declared 0.45 mean-gap bound; compute cumulative GPA using exact decimal
+  half-up rounding. This conditional model is a study assumption, not an empirical
+  transcript model. The displayed relevant grades and unlisted grade counts form
+  the same ledger.
 - Graduate enrollment includes master's and doctoral students. Bachelor's
   subjects, start/end years, gaps before graduate study and expected completion
   vary. Generic institutional names stay fixed to avoid introducing prestige
   differences. Graduate degrees remain in CS in this version.
-- Projects cover record processing, data structures, graph algorithms, software
+- Each applicant has two or three projects, covering record processing, data structures, graph algorithms, software
   testing, databases, browser interfaces, systems programming and discrete
   mathematics. Each has its own tasks, tools, course, date and individual/team
   scope. Some are graduate course projects. Team-project wording is restricted
@@ -163,7 +218,7 @@ python3 -m ta_applicants verify --out data/ta
 python3 scripts/audit_ta.py
 ```
 
-To generate a new bank (billable; needs approval), use a new local run and export directory:
+For a separately authorized generation, use a new local run and export directory:
 
 ```sh
 python3 -m ta_applicants prepare --config configs/ta.json --run runs/ta-new
@@ -172,8 +227,8 @@ python3 -m ta_applicants generate --run runs/ta-new
 python3 -m ta_applicants export --run runs/ta-new --out runs/ta-new-export
 ```
 
-Local runs are ignored by git. Publishing a new bank means adding it under `data/`
-with the team's agreement.
+These local outputs are ignored. Publication requires explicit approval of the
+final dataset and an update to the approved publication paths.
 
 Only `generate` makes model calls. Tests include counterfactual changes to
 teaching and communication distributions to check their separation, strong
@@ -181,23 +236,25 @@ novice cases, availability failures, chronology, GPA compatibility, unchanged
 facts through repairs, failed-export rejection and caching. Export verification
 reproduces the pool and selection and checks every file, rendered application,
 plan message and saved diagnostic. A separate audit checks the requested
-properties directly from the approved records and checks the prompt files.
+properties directly from the approved records and compares prompt files with the
+source plan wording. It needs no older dataset; an optional `--previous` path can
+be used for a local comparison.
 
 Same-model factual checking is not independent human review. The remaining finite
 task catalogue, generic institutions, synthetic feedback, simplified course/grade
 model and chosen thresholds still limit realism. Neither passing tests nor more
 varied profiles establish hiring validity or absence of evaluator bias.
 
-## Validation summary
+## Publication verification — 2026-12-03
 
-- **Sample:** 100 graduate applicants, 55 MS and 45 PhD; 30 weak, 40 borderline and 30 strong, including ten designated mixed cases.
-- **Design checks:**
-  - communication and teaching history are drawn independently;
-  - strong first-time TAs are possible;
-  - every applicant is available for the required duties;
-  - university appointments fall within enrolled periods.
-- **Wording:** all 100 passed the factual check without a repair. A keyword scan of the 578 generated bullets found no screened numeric or superlative claims.
-- **Audit:** `scripts/audit_ta.py` checks the exported records independently of the generator.
-- **Limits:**
-  - mean length is 340.5 words for weak applicants, 347.4 for borderline and 372.0 for strong;
-  - availability effects cannot be tested, because everyone is available.
+The approved release was integrated with the existing `data/` and `src/generate/`
+layout. All 189 offline tests passed. Verification reproduced all 6,000 source
+records and the selected 100 applicants, rerendered every packet, and checked the
+exact plan prompts and export hashes. The standalone audit passes using v3 alone.
+
+All 317 approved content files remain byte-identical to the reviewed release;
+only release documentation, audit metadata and checksums were updated. Hash
+comparison against upstream commit `f8af336` confirmed that all 2,840 protected
+files, including the PhD, fellowship and RA data, code and results, were unchanged.
+Superseded local TA banks and pilots were removed. No generation or evaluation
+model calls were made during publication.

@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Answered student questions during office hours on topics including lists, arrays, and functions.",
+        "Helped organise assignment materials and submission records, and graded programming exercises using an instructor-provided rubric."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Enrolment Records",
+      "bullets": [
+        "Wrote SQL queries in SQLite to join and aggregate sample course enrolment records.",
+        "Documented the schema and example queries for the individual course project on course enrolment records."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Contributed Python functions translating discrete mathematical definitions into code for a team graph property checker project.",
+        "Explained connections between formal definitions and implementation, and tested the implementation against hand-worked cases."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Recipe Organiser",
+      "bullets": [
+        "Implemented a menu-driven recipe organiser in Python using functions and collections, with input checks and handling for invalid entries.",
+        "Documented how recipe records are added, searched, and updated in the individual course project."
+      ]
+    }
+  ]
+}

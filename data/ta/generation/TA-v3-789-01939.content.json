@@ -1,0 +1,46 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Helped organise assignment materials and submission records for programming work covering debugging and functions.",
+        "Answered student questions about debugging and functions during assigned office hours as a teaching assistant."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Facilitated discussion of common programming errors in peer mentoring work covering functions and debugging.",
+        "Helped peers trace short programs step by step while working through functions and debugging."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Buffer Management Exercise",
+      "bullets": [
+        "Checked array bounds and error paths in a buffer management exercise using C and Git.",
+        "Documented the program structure and test cases for the individual buffer management course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Date Parser Testing",
+      "bullets": [
+        "Documented expected behaviour and regression checks for a date parser project using Python and Git.",
+        "Designed boundary and invalid-input test cases for the date parser as an individual course project."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Course Enrolment Records",
+      "bullets": [
+        "Wrote SQL queries joining and aggregating sample course enrolment records using SQLite.",
+        "Checked missing values and duplicate records in the course enrolment data for an individual database course project."
+      ]
+    }
+  ]
+}

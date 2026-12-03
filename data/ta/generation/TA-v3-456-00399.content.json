@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Binary File Reader",
+      "bullets": [
+        "Checked array bounds and error paths in a binary file reader for an individual course project using C and Git.",
+        "Traced the binary file reader's program behaviour using a debugger as part of the Computer Systems course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Translated discrete mathematical definitions into Java program functions for an individual finite-state machine simulator course project.",
+        "Constructed examples and counterexamples for the rules represented in the finite-state machine simulator."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Study-Session Scheduler",
+      "bullets": [
+        "Contributed to a team course project by implementing a menu-driven study-session scheduler in Python using functions and collections.",
+        "Added input checks, handled invalid entries, tested representative inputs, and recorded expected outputs for the scheduler."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Represented course prerequisite connections using adjacency lists in an individual course project with Python and Git.",
+        "Tested connected, disconnected, and cyclic examples, and explained algorithm choices and computational complexity."
+      ]
+    }
+  ]
+}

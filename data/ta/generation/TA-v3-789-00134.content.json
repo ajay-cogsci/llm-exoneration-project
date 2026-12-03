@@ -1,0 +1,29 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Equipment Inventory Database",
+      "bullets": [
+        "Designed related tables and key constraints using SQL and SQLite as a contribution to a team equipment inventory project.",
+        "Checked missing values and duplicate records, and documented the equipment inventory schema and example queries."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Explained the connection between formal definitions and the Java implementation of a finite-state machine simulator.",
+        "Constructed examples and counterexamples for the represented rules in an individual finite-state machine simulator course project."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Represented campus connections using adjacency lists and implemented graph traversal and a route or ordering routine in Java.",
+        "Used Git for the campus route finder project and tested connected, disconnected, and cyclic examples."
+      ]
+    }
+  ]
+}

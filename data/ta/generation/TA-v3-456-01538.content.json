@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Explained worked examples involving loops, lists, and arrays under a course instructor's supervision.",
+        "Facilitated discussion of common programming errors involving loops, lists, and arrays as a peer programming mentor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Memory Allocation Exercise",
+      "bullets": [
+        "Implemented a small systems program with explicit memory handling for a memory allocation exercise using C and Git.",
+        "Checked array bounds and error paths, and traced program behaviour using a debugger."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Calculator Module Testing",
+      "bullets": [
+        "Contributed to a team calculator module project by isolating a defect using a minimal reproducing example.",
+        "Designed boundary and invalid-input test cases for the calculator module in a project using Python and Git."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Explained the connection between formal definitions and implementation for a team project involving a Python finite-state machine simulator.",
+        "Tested the finite-state machine simulator implementation against hand-worked cases as part of the team project."
+      ]
+    }
+  ]
+}

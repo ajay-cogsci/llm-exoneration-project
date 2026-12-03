@@ -82,6 +82,12 @@ runs/            local working folder for runs and raw replies (not in git)
 - **[docs/methods/](docs/methods/):** how each applicant bank was built and checked ([PhD](docs/methods/phd.md), [fellowship](docs/methods/fellowship.md), [TA](docs/methods/ta.md), [RA](docs/methods/ra.md)).
 - **[old/README.md](old/README.md):** what the archived material is, and how old paths map to new ones.
 
+The approved TA bank is **version 3** in [data/ta](data/ta/): 100 graduate
+applicants, with 30 weak, 40 borderline, 30 strong and ten designated mixed cases.
+It includes complete GPA ledgers, contextual supporting evidence and project-linked
+skills. The current tree contains only this TA release. See the
+[TA method](docs/methods/ta.md) and [dataset notes](data/ta/README.md).
+
 ## Ground rules
 
 - **API keys:** never commit or print them. Code reads keys from environment variables.

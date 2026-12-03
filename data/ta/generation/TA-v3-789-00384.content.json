@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Lab Assistance",
+      "bullets": [
+        "Assisted introductory programming lab sessions covering variables, conditionals, and loops as a teaching assistant.",
+        "Graded programming exercises on variables, conditionals, and loops using an instructor-provided rubric."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Peer Programming Mentoring",
+      "bullets": [
+        "Helped peers trace short programs step by step and supported beginner practice sessions covering loops and functions.",
+        "Explained worked examples involving loops and functions under a course instructor's supervision."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Calculator Module Testing",
+      "bullets": [
+        "Isolated a calculator module defect using a minimal reproducing example as a contribution to a team course project.",
+        "Designed boundary and invalid-input test cases for the calculator module; project tools included C++ and Git."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Local Book Search Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for book searches using JavaScript, HTML, and CSS in an individual course project.",
+        "Tested keyboard interaction and alternate input cases, and documented the interface and its local data flow."
+      ]
+    }
+  ]
+}

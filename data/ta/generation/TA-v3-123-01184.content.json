@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Equipment Inventory Database",
+      "bullets": [
+        "Designed related tables and key constraints for an equipment inventory database using SQLite.",
+        "Checked missing values and duplicate records, and wrote SQL queries joining and aggregating sample records."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Contact Index",
+      "bullets": [
+        "Documented operation costs and boundary cases for the contact index in a team course project.",
+        "Wrote tests for contact index insertion, lookup, and deletion using Python; project tools also included Git."
+      ]
+    }
+  ]
+}

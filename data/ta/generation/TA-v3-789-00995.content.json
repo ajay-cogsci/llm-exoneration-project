@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Facilitated discussion of common programming errors in debugging and functions, helping peers trace short programs step by step.",
+        "Explained worked examples on debugging and functions under a course instructor's supervision as a peer programming mentor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Library Catalogue Program",
+      "bullets": [
+        "Implemented a menu-driven library catalogue program in Python using functions and collections for an individual course project.",
+        "Documented how library catalogue records are added, searched and updated within the program."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Study Planner Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for a study planner using JavaScript, HTML and CSS.",
+        "Implemented event handling and input validation, and documented the study planner interface and its local data flow."
+      ]
+    }
+  ]
+}

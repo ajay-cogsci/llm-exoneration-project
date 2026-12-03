@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Helped peers trace short programs step by step while covering loops and debugging.",
+        "Supported beginner practice sessions on loops and debugging in a peer programming mentor role."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Constructed examples and counterexamples for the rules represented in a graph property checker using Python.",
+        "Explained the connection between formal definitions and implementation for the graph property checker course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Command-Line Text Utility",
+      "bullets": [
+        "Traced program behaviour using a debugger and checked array bounds and error paths in a command-line text utility.",
+        "Documented the program structure and test cases for the command-line text utility project, which used C and Git."
+      ]
+    }
+  ]
+}

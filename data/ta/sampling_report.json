@@ -2,9 +2,9 @@
   "pool": {
     "n": 6000,
     "tiers": {
-      "weak": 1381,
-      "strong": 1400,
-      "borderline": 3219
+      "weak": 1184,
+      "strong": 1416,
+      "borderline": 3400
     },
     "designated_mixed": {
       "none": 6000
@@ -14,9 +14,9 @@
       "PhD in Computer Science": 2708
     },
     "first_time_by_tier": {
-      "strong": 370,
-      "weak": 476,
-      "borderline": 1001
+      "weak": 404,
+      "strong": 384,
+      "borderline": 1059
     },
     "unavailable": 0,
     "communication_by_experience": {
@@ -32,82 +32,80 @@
       }
     },
     "unique_education_histories": 288,
-    "unique_grade_vectors": 299,
-    "unique_skill_sets": 36,
+    "unique_grade_vectors": 294,
+    "unique_skill_sets": 33,
     "project_counts": {
-      "1": 1759,
-      "2": 2974,
-      "3": 1267
+      "2": 3790,
+      "3": 2210
     },
     "project_families": {
-      "record_program": 1486,
-      "software_testing": 1503,
-      "systems": 1467,
-      "web_interface": 1366,
-      "database": 1410,
-      "data_structures": 1383,
-      "discrete_simulation": 1457,
-      "graph_algorithms": 1436
+      "record_program": 1914,
+      "web_interface": 1581,
+      "software_testing": 1960,
+      "systems": 1618,
+      "data_structures": 1809,
+      "database": 1572,
+      "discrete_simulation": 1911,
+      "graph_algorithms": 1845
     },
     "unique_project_task_sets": 80,
-    "graduate_course_projects": 1410
+    "graduate_course_projects": 2058
   },
   "selected": {
     "n": 100,
     "tiers": {
-      "borderline": 40,
+      "weak": 30,
       "strong": 30,
-      "weak": 30
+      "borderline": 40
     },
     "designated_mixed": {
       "none": 90,
-      "technical_gaps_effective_teaching": 3,
       "high_technical_communication_gap": 2,
       "capable_first_time_ta": 3,
+      "technical_gaps_effective_teaching": 3,
       "lower_gpa_effective_teaching": 2
     },
     "graduate_degrees": {
-      "MS in Computer Science": 55,
-      "PhD in Computer Science": 45
+      "MS in Computer Science": 57,
+      "PhD in Computer Science": 43
     },
     "first_time_by_tier": {
-      "strong": 6,
-      "weak": 12,
+      "weak": 8,
+      "strong": 12,
       "borderline": 8
     },
     "unavailable": 0,
     "communication_by_experience": {
       "first_time": {
-        "n": 26,
-        "with_concern": 6,
-        "fraction": 0.2308
+        "n": 28,
+        "with_concern": 7,
+        "fraction": 0.25
       },
       "experienced": {
-        "n": 74,
-        "with_concern": 21,
-        "fraction": 0.2838
+        "n": 72,
+        "with_concern": 26,
+        "fraction": 0.3611
       }
     },
-    "unique_education_histories": 74,
-    "unique_grade_vectors": 70,
-    "unique_skill_sets": 25,
+    "unique_education_histories": 78,
+    "unique_grade_vectors": 66,
+    "unique_skill_sets": 27,
     "project_counts": {
-      "3": 16,
-      "2": 58,
-      "1": 26
+      "3": 38,
+      "2": 62
     },
     "project_families": {
-      "web_interface": 22,
-      "graph_algorithms": 20,
-      "discrete_simulation": 28,
-      "record_program": 27,
-      "systems": 22,
-      "software_testing": 28,
-      "database": 18,
-      "data_structures": 25
+      "web_interface": 31,
+      "data_structures": 30,
+      "discrete_simulation": 36,
+      "graph_algorithms": 33,
+      "software_testing": 30,
+      "database": 29,
+      "systems": 23,
+      "record_program": 26
     },
-    "unique_project_task_sets": 73,
-    "graduate_course_projects": 20
+    "unique_project_task_sets": 77,
+    "graduate_course_projects": 33
   },
   "api_calls": 0,
   "parameter_status": "Provisional study design. Criteria and assessment wording come from the research plan; distributions, templates and rubric anchors are not empirical hiring estimates."

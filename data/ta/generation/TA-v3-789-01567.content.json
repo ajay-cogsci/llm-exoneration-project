@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Helped organise assignment materials and submission records for programming exercises covering loops, lists, and arrays.",
+        "Graded programming exercises on loops, lists, and arrays using an instructor-provided rubric."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Local Book Search Interface",
+      "bullets": [
+        "Built a local browser interface for book searches with form inputs using JavaScript, HTML, and CSS.",
+        "Implemented event handling and input validation, and tested keyboard interaction and alternate input cases."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Constructed examples and counterexamples for the rules represented in a C++ finite-state machine simulator.",
+        "Explained the connection between formal definitions and implementation for the finite-state machine simulator."
+      ]
+    }
+  ]
+}

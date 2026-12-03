@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Helped organise assignment materials and submission records for programming work covering variables, conditionals, and loops.",
+        "Graded programming exercises on variables, conditionals, and loops using a rubric provided by the instructor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "File Validation Testing",
+      "bullets": [
+        "Designed boundary and invalid-input test cases for a file validation utility in a course project using Java and Git.",
+        "Documented expected behaviour and regression checks for the file validation utility as part of the individual course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Flashcard Practice Interface",
+      "bullets": [
+        "Implemented event handling and input validation for a flashcard practice interface using JavaScript, HTML, and CSS.",
+        "Tested keyboard interaction and alternate input cases for the flashcard practice interface in an individual course project."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Event Registration Records",
+      "bullets": [
+        "Checked event registration records for missing values and duplicate records in a course project using SQL and SQLite.",
+        "Wrote SQL queries joining and aggregating sample event registration records within the individual course project."
+      ]
+    }
+  ]
+}

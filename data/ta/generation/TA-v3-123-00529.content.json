@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Supported beginner practice sessions on variables, conditionals, and debugging as a peer programming mentor.",
+        "Explained worked examples under a course instructor's supervision and helped peers trace short programs step by step."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Library Catalogue",
+      "bullets": [
+        "Documented how library catalogue records are added, searched, and updated in an individual C++ course project.",
+        "Added input checks, handled invalid entries, and tested representative inputs while recording expected outputs."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Quiz Practice Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for quiz practice using JavaScript, HTML, and CSS.",
+        "Tested keyboard interaction and alternate input cases for the local quiz practice interface."
+      ]
+    }
+  ]
+}

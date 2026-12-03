@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Prepared worked examples on loops and functions for review by the supervising instructor.",
+        "Graded programming exercises using an instructor-provided rubric and helped organise assignment materials and submission records."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Study-Session Scheduler",
+      "bullets": [
+        "Added input checks and handled invalid entries in a Python study-session scheduler course project.",
+        "Tested representative inputs for the study-session scheduler and recorded the expected outputs."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Enrolment Records",
+      "bullets": [
+        "Checked course enrolment records for missing values and duplicate records in an individual database course project.",
+        "Wrote SQL queries in SQLite to join and aggregate sample course enrolment records."
+      ]
+    }
+  ]
+}

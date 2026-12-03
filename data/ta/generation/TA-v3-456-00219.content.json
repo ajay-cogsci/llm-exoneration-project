@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutor",
+      "bullets": [
+        "Guided beginning programmers through practice exercises on loops and functions during tutoring sessions.",
+        "Asked learners to explain the steps in their solutions and discussed debugging approaches during tutoring sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Event Ordering Data Structures",
+      "bullets": [
+        "Compared alternative data structures for event ordering operations in an individual course project using Java and Git.",
+        "Implemented linked structures and traversal operations, and wrote tests for insertion, lookup and deletion."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Flashcard Practice Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for flashcard practice using JavaScript, HTML and CSS.",
+        "Documented the flashcard practice interface and its local data flow as part of the individual course project."
+      ]
+    }
+  ]
+}

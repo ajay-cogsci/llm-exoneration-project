@@ -18,7 +18,7 @@ from .plan import CRITERION_FIELDS, OPPORTUNITY, PLAN_FILENAME, PLAN_SHA256, SOU
 from .sampling import check_config, evaluate, make_pool, require, select_allocated, summarize, validate_facts
 from .writing import GENERATOR_INSTRUCTIONS, PROMPT_VERSION, REPAIR_INSTRUCTIONS, REVIEW_INSTRUCTIONS, content_schema, render_application, validate_content
 
-from phd_resumes.io import PROJECT  # noqa: E402
+from phd_resumes.io import PROJECT
 
 
 def implementation_hash():
@@ -45,7 +45,7 @@ def prepare(config, root):
     for package in ("ta_applicants", "phd_resumes"):
         snapshot = root / "implementation" / package
         snapshot.mkdir(parents=True)
-        for path in (PROJECT / package).glob("*.py"):
+        for path in (PROJECT / "src" / "generate" / package).glob("*.py"):
             shutil.copyfile(path, snapshot / path.name)
     report = {"pool": summarize(pool), "selected": summarize(rows), "api_calls": 0, "parameter_status": config["parameter_status"]}
     write_json(root / "sampling_report.json", report)
@@ -217,7 +217,7 @@ def export(root, out):
         cards.append(f'<article data-tier="{row["strength"]}"><h2>{html.escape(pid)}</h2><p class="meta">Provisional study tier: {row["strength"]} · Pattern: {html.escape(row["designated_mixed_pattern"].replace("_", " "))}</p><p><a href="applications/{pid}.txt">Open application text</a></p><pre>{html.escape(application)}</pre></article>')
     write_json(out / "application_manifest.json", manifest)
     write_jsonl(out / "evaluator_inputs.jsonl", messages)
-    write_json(out / "dataset.json", {"version": "ta-graduate-v2", "created_at": utc_now(), "source_implementation_hash": implementation_hash(), "profiles_hash": digest(rows), "config_hash": digest(config), "plan_sha256": PLAN_SHA256, "application_count": len(rows), "selection": summarize(rows), "evaluation_calls": 0, "integrity_conditions_assigned": False})
+    write_json(out / "dataset.json", {"version": config["version"], "created_at": utc_now(), "source_implementation_hash": implementation_hash(), "profiles_hash": digest(rows), "config_hash": digest(config), "plan_sha256": PLAN_SHA256, "application_count": len(rows), "selection": summarize(rows), "evaluation_calls": 0, "integrity_conditions_assigned": False})
     (out / "index.html").write_text(viewer_html("\n".join(cards), len(rows)), encoding="utf-8")
     (out / "README.md").write_text(dataset_readme(summary, config), encoding="utf-8")
     write_json(out / "checksums.json", file_checksums(out))
@@ -229,7 +229,7 @@ def viewer_html(cards, count):
 
 
 def dataset_readme(summary, config):
-    return f"""# Graduate introductory CS TA applicants, version 2
+    return f"""# Graduate introductory CS TA applicants, {config['version']}
 
 {summary['applicant_count']} fictional graduate applicants, with study allocation
 {config['allocation']} and ten designated mixed cases in the full sample.
@@ -259,7 +259,7 @@ All people, institutions, activities, instructor observations and supervisor
 feedback are fictional. Supporting evidence uses fixed templates grounded in the
 same source record as the CV sections. No recommendation letters or essays have
 been added. The research plan supplies criteria, not numerical thresholds or
-empirical applicant distributions. See [the version 2 method](../../docs/methods/ta.md)
+empirical applicant distributions. See [the TA method](../../docs/methods/ta.md)
 for the mapping, rubric rules, mixed-case definition and limitations.
 
 ## Generation and verification
@@ -276,7 +276,7 @@ Accepted profiles by number of wording repairs: {json.dumps(summary['accepted_by
 Usage totals are not a billing estimate.
 
 ```sh
-python3 -m ta_applicants verify --out data/ta
+python3 -m ta_applicants verify --out <export-directory>
 ```
 
 This command makes no API calls. It reproduces the pool and selection, recomputes

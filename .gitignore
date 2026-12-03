@@ -20,3 +20,22 @@ runs/
 !/data/fellowship/
 !/data/ta/
 !/data/ra/
+
+# Superseded TA releases and alternate implementations stay out of the tree.
+/datasets/ta-*/
+/data/ta-*/
+/data/ta/applications-v*/
+/ta_applicants*/
+/src/generate/ta_applicants*/
+!/src/generate/ta_applicants/
+/configs/ta*.json
+!/configs/ta.json
+/TA_V*_METHOD.md
+/scripts/audit_ta*.py
+!/scripts/audit_ta.py
+/tests/test_ta_v[0-9]*.py
+
+# Preserve the exclusion of existing local PhD working copies.
+/audits/
+/sample-100-resume-generated-v2-rubric-v1/
+/sample-100-resume-generated-v3-recommendations-v1/

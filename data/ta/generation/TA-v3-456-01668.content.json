@@ -1,0 +1,29 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Document Lookup",
+      "bullets": [
+        "Implemented linked structures and traversal operations for a document lookup course project using Java and Git.",
+        "Wrote tests for insertion, lookup and deletion operations on the project's linked structures."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Quiz Practice Interface",
+      "bullets": [
+        "Implemented event handling and input validation for a quiz practice interface using JavaScript, HTML and CSS.",
+        "Tested keyboard interaction and alternate input cases, and documented the interface and its local data flow."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Represented campus route finder connections using adjacency lists in a course project using Java and Git.",
+        "Tested connected, disconnected and cyclic examples, and explained algorithm choices and computational complexity."
+      ]
+    }
+  ]
+}

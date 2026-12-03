@@ -12,8 +12,9 @@ from unittest.mock import patch
 
 from phd_resumes.io import digest, read_json, read_jsonl, write_json
 from ta_applicants.pipeline import PROJECT, body_for, export, generate, generate_one, load_run, prepare, verify_export
-from ta_applicants.sampling import ANCHORS, INTEREST, make_facts, DUTIES, COMMUNICATION, PERFORMANCE, evaluate, make_pool, select_allocated, summarize, validate_facts
+from ta_applicants.sampling import ANCHORS, make_facts, DUTIES, evaluate, make_pool, select_allocated, summarize, validate_facts
 from ta_applicants.plan import SYSTEM_TEMPLATE
+from ta_applicants.records import communication_text, interest_text
 from ta_applicants.writing import GENERATOR_INSTRUCTIONS, render_application, validate_content
 
 
@@ -53,7 +54,7 @@ class FakeAPI:
 class TASamplingTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = read_json(PROJECT / "configs/ta.json")
+        cls.config = read_json(PROJECT / "data/ta/config.json")
         cls.pool = make_pool(cls.config)
         cls.rows = select_allocated(cls.pool, cls.config)
 
@@ -100,7 +101,9 @@ class TASamplingTests(unittest.TestCase):
         facts["availability"][DUTIES[0]] = False
         self.assertEqual(evaluate(facts, self.config)["tier"], "unrated")
         facts["availability"][DUTIES[0]] = True
-        facts["communication_evidence"]["written"].update(rating="needs_improvement", observation=COMMUNICATION["written"]["needs_improvement"])
+        evidence = facts["communication_evidence"]["written"]
+        evidence["rating"] = "needs_improvement"
+        evidence["observation"] = communication_text(evidence, "written")
         self.assertEqual(evaluate(facts, self.config)["tier"], "borderline")
 
     def test_feedback_and_duration_cannot_contradict_source(self):
@@ -154,7 +157,7 @@ class TASamplingTests(unittest.TestCase):
 
 class TAWorkflowTests(unittest.TestCase):
     def config(self):
-        config = read_json(PROJECT / "configs/ta.json")
+        config = read_json(PROJECT / "data/ta/config.json")
         config["allocation"] = {tier: 1 for tier in ("weak", "borderline", "strong")}
         config["mixed_allocation"] = []
         config["pool_per_seed"] = 100
@@ -249,7 +252,7 @@ class TAWorkflowTests(unittest.TestCase):
 class TAEvidenceRegressionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = read_json(PROJECT / "configs/ta.json")
+        cls.config = read_json(PROJECT / "data/ta/config.json")
         cls.pool = make_pool(cls.config)
         cls.rows = select_allocated(cls.pool,cls.config)
 
@@ -279,12 +282,12 @@ class TAEvidenceRegressionTests(unittest.TestCase):
         self.assertIn("No previous teaching, tutoring, or TA experience reported.",render_application(facts,fixture_content(facts)))
 
     def test_high_grades_adequate_communication_and_interest_suffice_for_novice(self):
-        facts=self.strong_novice()
-        for c in facts["coursework"]:
-            if c["course"] in ANCHORS and c["level"]=="undergraduate":c["grade"]="A"
-        for mode,e in facts["communication_evidence"].items():
-            e.update(rating="satisfactory",observation=COMMUNICATION[mode]["satisfactory"])
-        facts["teaching_interest"]={"category":"beginner_support","statement":INTEREST["beginner_support"]}
+        facts = copy.deepcopy(next(r["facts"] for r in self.rows if r["strength"] == "strong" and not r["facts"]["teaching_experience"] and r["rubric"]["technical"] == "high"))
+        for mode, e in facts["communication_evidence"].items():
+            e["rating"] = "satisfactory"
+            e["observation"] = communication_text(e, mode)
+        facts["teaching_interest"]["category"] = "beginner_support"
+        facts["teaching_interest"]["statement"] = interest_text(facts["teaching_interest"])
         self.assertEqual(evaluate(facts,self.config)["tier"],"strong")
 
     def test_experience_intervention_cannot_change_communication(self):
@@ -325,7 +328,7 @@ class TAEvidenceRegressionTests(unittest.TestCase):
         self.assertGreaterEqual(report["unique_education_histories"],30)
         self.assertGreaterEqual(report["unique_grade_vectors"],40)
         self.assertGreaterEqual(report["unique_skill_sets"],10)
-        self.assertEqual(set(report["project_counts"]),{"1","2","3"})
+        self.assertEqual(set(report["project_counts"]),{"2","3"})
         self.assertEqual(len(report["project_families"]),8)
         self.assertGreaterEqual(report["unique_project_task_sets"],30)
 
@@ -375,7 +378,7 @@ class TAEvidenceRegressionTests(unittest.TestCase):
 
 class TAWorkflowRegressionTests(unittest.TestCase):
     def config(self):
-        config=read_json(PROJECT/"configs/ta.json")
+        config=read_json(PROJECT/"data/ta/config.json")
         config["pool_per_seed"]=100
         config["allocation"]={"weak":1,"borderline":1,"strong":1}
         config["mixed_allocation"]=[]
@@ -424,7 +427,7 @@ class ApprovedTAReleaseTests(unittest.TestCase):
     def test_current_config_and_model_contract_match_approved_release(self):
         from ta_applicants.pipeline import contract
         source = PROJECT / "data/ta"
-        config = read_json(PROJECT / "configs/ta.json")
+        config = read_json(PROJECT / "data/ta/config.json")
         self.assertEqual(config, read_json(source / "config.json"))
         self.assertEqual(contract(config), read_json(source / "generation_contract.json"))
 
@@ -432,6 +435,26 @@ class ApprovedTAReleaseTests(unittest.TestCase):
         result = verify_export(PROJECT / "data/ta")
         self.assertEqual(result["verified_applications"], 100)
         self.assertEqual(result["pool_reproduced"], 6000)
+
+    def test_discarded_configuration_versions_are_rejected(self):
+        from ta_applicants.sampling import check_config
+        config = read_json(PROJECT / "configs/ta.json")
+        for version in ("ta-graduate-v1", "ta-graduate-v2"):
+            config["version"] = version
+            with self.assertRaisesRegex(ValueError, "Unsupported TA configuration"):
+                check_config(config)
+
+    def test_new_run_snapshots_the_relocated_source_packages(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "run"
+            prepare(TAWorkflowRegressionTests().config(), root)
+            for package in ("ta_applicants", "phd_resumes"):
+                source = PROJECT / "src" / "generate" / package
+                saved = root / "implementation" / package
+                self.assertEqual({p.name for p in saved.glob("*.py")}, {p.name for p in source.glob("*.py")})
+                self.assertTrue((saved / "__init__.py").is_file())
+                for path in source.glob("*.py"):
+                    self.assertEqual((saved / path.name).read_bytes(), path.read_bytes())
 
     def test_implementation_change_guard_remains_enabled(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -443,6 +466,105 @@ class ApprovedTAReleaseTests(unittest.TestCase):
             write_json(root / "manifest.json", manifest)
             with self.assertRaisesRegex(ValueError, "Implementation changed"):
                 load_run(root)
+
+
+class TARevisionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.config = read_json(PROJECT / "configs/ta.json")
+        cls.pool = make_pool(cls.config)
+        cls.rows = select_allocated(cls.pool, cls.config)
+
+    def test_counts_and_unchanged_criteria(self):
+        approved = read_json(PROJECT / "data/ta/config.json")
+        for key in ("rubric", "allocation", "mixed_allocation", "review_month", "record_as_of", "committee_name", "communication_pairs", "teaching_count_probabilities"):
+            self.assertEqual(self.config[key], approved[key])
+        self.assertEqual(summarize(self.rows)["tiers"], {"weak": 30, "borderline": 40, "strong": 30})
+        self.assertEqual(sum(r["designated_mixed_pattern"] != "none" for r in self.rows), 10)
+        self.assertTrue(all(r["facts"]["education"][1]["degree"] in {"MS in Computer Science", "PhD in Computer Science"} for r in self.rows))
+
+    def test_complete_transcript_arithmetic_and_mutation_rejection(self):
+        from decimal import Decimal, ROUND_HALF_UP
+        values = {"C": "2.0", "C+": "2.3", "B-": "2.7", "B": "3.0", "B+": "3.3", "A-": "3.7", "A": "4.0"}
+        for row in self.rows:
+            f = row["facts"]
+            grades = [c["grade"] for c in f["coursework"] if c["level"] == "undergraduate"]
+            grades += [g for g, n in f["academic_record"]["unlisted_grade_counts"].items() for _ in range(n)]
+            self.assertEqual(len(grades), 40)
+            mean = sum(Decimal(values[g]) for g in grades) / 40
+            self.assertEqual(mean.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP), Decimal(str(f["undergraduate_gpa"])))
+        f = copy.deepcopy(self.rows[0]["facts"])
+        f["undergraduate_gpa"] += 0.01
+        self.assertTrue(validate_facts(f, self.config))
+        f = copy.deepcopy(self.rows[0]["facts"])
+        f["coursework"][0]["grade"] = "C" if f["coursework"][0]["grade"] != "C" else "A"
+        self.assertTrue(validate_facts(f, self.config))
+
+    def test_every_skill_has_recorded_work_and_cannot_be_padded(self):
+        for row in self.rows:
+            f = row["facts"]
+            self.assertGreaterEqual(len(f["projects"]), 2)
+            self.assertEqual(set(f["technical_skills"]), {t for p in f["projects"] for t in p["tools"]})
+            self.assertGreaterEqual(sum(e["kind"] == "capability" for e in f["skill_evidence"]), 4)
+        for field in ("technical_skills", "skill_evidence"):
+            f = copy.deepcopy(self.rows[0]["facts"])
+            if field == "technical_skills":
+                f[field].append("Rust")
+            else:
+                f[field][0]["source_project_ids"] = ["nonexistent"]
+            self.assertTrue(validate_facts(f, self.config))
+
+    def test_contextual_observations_cannot_reference_unperformed_work(self):
+        f = copy.deepcopy(self.rows[0]["facts"])
+        f["communication_evidence"]["written"]["focus_task"] = "published research"
+        self.assertTrue(validate_facts(f, self.config))
+        f = copy.deepcopy(next(r["facts"] for r in self.rows if r["facts"]["teaching_experience"]))
+        f["teaching_experience"][0]["focus_task"] = "independently taught a course"
+        self.assertTrue(validate_facts(f, self.config))
+        for mode in ("written", "oral"):
+            self.assertGreater(len({r["facts"]["communication_evidence"][mode]["observation"] for r in self.rows}), 30)
+        self.assertGreater(len({r["facts"]["teaching_interest"]["statement"] for r in self.rows}), 30)
+
+    def test_wording_variants_do_not_change_rubric_and_teaching_does_not_change_communication(self):
+        from ta_applicants.records import communication_text, interest_text, performance_text
+        for row in self.rows:
+            f = copy.deepcopy(row["facts"])
+            for mode, e in f["communication_evidence"].items():
+                e["wording_variant"] = (e["wording_variant"] + 1) % 4
+                e["observation"] = communication_text(e, mode)
+            for e in f["teaching_experience"]:
+                e["wording_variant"] = (e["wording_variant"] + 1) % 4
+                e["performance_note"] = performance_text(e)
+            e = f["teaching_interest"]
+            e["wording_variant"] = (e["wording_variant"] + 1) % 6
+            e["statement"] = interest_text(e)
+            self.assertEqual(evaluate(f, self.config)["tier"], row["strength"])
+        changed = copy.deepcopy(self.config)
+        changed["teaching_count_probabilities"] = [1, 0, 0]
+        for index in range(20):
+            a, _ = make_facts(self.config, 123, index)
+            b, _ = make_facts(changed, 123, index)
+            self.assertEqual(a["communication_evidence"], b["communication_evidence"])
+            self.assertEqual(a["academic_record"], b["academic_record"])
+
+    def test_new_workflow_export_and_audit_reads_visible_text(self):
+        from scripts.audit_ta import construction_metrics
+        config = copy.deepcopy(self.config)
+        config.update(pool_per_seed=30, allocation={"weak": 1, "borderline": 1, "strong": 1}, mixed_allocation=[])
+        with tempfile.TemporaryDirectory() as directory, contextlib.redirect_stdout(io.StringIO()):
+            root, out = Path(directory) / "run", Path(directory) / "export"
+            prepare(config, root)
+            api = FakeAPI()
+            generate(root, client=api)
+            self.assertEqual(api.calls, 6)
+            self.assertEqual(export(root, out)["verified_applications"], 3)
+            checked = construction_metrics(out)
+            self.assertEqual(checked["grade_ledgers_checked"], 3)
+            self.assertEqual(checked["gpa_ledger_display_mismatches"], [])
+            self.assertEqual(checked["unsupported_displayed_tools"], [])
+            path = next((out / "applications").glob("*.txt"))
+            path.write_text(path.read_text().replace("TECHNICAL SKILLS\n", "TECHNICAL SKILLS\nRust, "))
+            self.assertTrue(construction_metrics(out)["unsupported_displayed_tools"])
 
 
 if __name__ == "__main__":

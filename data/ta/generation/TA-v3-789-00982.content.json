@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Helped peers trace short programs step by step while working on lists, arrays, and debugging.",
+        "Explained worked examples involving lists, arrays, and debugging under a course instructor's supervision."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Programming Tutor",
+      "bullets": [
+        "Guided beginning programmers through practice exercises covering debugging, variables, and conditionals during tutoring sessions.",
+        "Discussed debugging approaches during tutoring sessions and prepared practice questions for individual tutoring sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Study Planner Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for a study planner using JavaScript, HTML, and CSS.",
+        "Implemented event handling and input validation, and documented the interface and its local data flow."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Recipe Organiser",
+      "bullets": [
+        "Implemented a menu-driven recipe organiser in Python using functions and collections for the program.",
+        "Added input checks, handled invalid entries, tested representative inputs, and recorded the expected outputs."
+      ]
+    }
+  ]
+}

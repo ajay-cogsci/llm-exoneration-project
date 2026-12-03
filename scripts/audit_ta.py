@@ -5,9 +5,10 @@ import json
 import statistics
 import sys
 from collections import Counter
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src" / "generate"))
 from ta_applicants.plan import OPPORTUNITY, SYSTEM_TEMPLATE
 
 
@@ -19,6 +20,51 @@ def month(value):
     year,number=map(int,value.split("-"))
     assert 1 <= number <= 12
     return year*12+number-1
+
+
+def construction_metrics(root):
+    """Read exported text directly; do not trust sampler diagnostics."""
+    root = Path(root)
+    rows = read_rows(root / "profiles.jsonl")
+    points = {"C": 20, "C+": 23, "B-": 27, "B": 30, "B+": 33, "A-": 37, "A": 40}
+    phrases = {key: Counter() for key in ("written", "oral", "performance", "interest")}
+    unsupported, gpa_errors, gaps, evidence_errors = [], [], [], []
+    for row in rows:
+        f = row["facts"]; pid = row["profile_id"]
+        text = (root / "applications" / f"{pid}.txt").read_text()
+        skills = set(text.split("TECHNICAL SKILLS\n", 1)[1].splitlines()[0].split(", "))
+        tools = {t for line in text.splitlines() if line.startswith("Project tools: ") for t in line.removeprefix("Project tools: ").split(", ")}
+        if skills - tools:
+            unsupported.append({"profile_id": pid, "skills": sorted(skills - tools)})
+        for line in text.splitlines():
+            for mode in ("written", "oral"):
+                if line.startswith(mode.capitalize() + " communication - "):
+                    phrases[mode][line.split("': ", 1)[1]] += 1
+            if " - feedback from " in line:
+                phrases["performance"][line.split(": ", 1)[1]] += 1
+        phrases["interest"][text.split("\nTEACHING INTEREST\n", 1)[1].split("\n\n", 1)[0]] += 1
+        if "academic_record" in f:
+            ug = [c for c in f["coursework"] if c["level"] == "undergraduate"]
+            counts = f["academic_record"]["unlisted_grade_counts"]
+            n = sum(counts.values()); total = n + len(ug)
+            a = sum(points[c["grade"]] for c in ug); b = sum(points[g] * k for g, k in counts.items())
+            computed = (Decimal(a + b) / Decimal(total * 10)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            displayed = text.split("Undergraduate GPA: ", 1)[1].split("/", 1)[0]
+            if total != f["academic_record"]["course_count"] or computed != Decimal(displayed):
+                gpa_errors.append(pid)
+            gaps.append(abs(b / (10 * n) - a / (10 * len(ug))))
+            for e in f["skill_evidence"]:
+                sources = [p for p in f["projects"] if p["id"] in e["source_project_ids"]]
+                if not sources or len(sources) != len(e["source_project_ids"]) or e["skill"] not in text:
+                    evidence_errors.append(pid)
+    return {
+        "exact_sentence_repetition": {key: {"observations": sum(values.values()), "unique_sentences": len(values), "largest_identical_group": max(values.values(), default=0)} for key, values in phrases.items()},
+        "unsupported_displayed_tools": unsupported,
+        "gpa_ledger_display_mismatches": gpa_errors,
+        "grade_ledgers_checked": len(gaps),
+        "max_selected_vs_unlisted_grade_mean_gap": round(max(gaps), 6) if gaps else None,
+        "skill_evidence_errors": sorted(set(evidence_errors)),
+    }
 
 
 def metrics(root):
@@ -100,6 +146,16 @@ def audit(root, previous=None):
     result={"status":"record_and_text_checks_passed","api_calls":0,"current":corpus,"fixed_facts_present_in_text":True,"plan_prompt_files_match_source":True,"designated_mixed_profiles":10,"independent_human_validation":False,"interpretation":"Checks address the identified construction problems. Descriptive differences and consistency do not establish empirical hiring validity. No population targets were fitted."}
     if previous is not None:
         result["previous"]=metrics(Path(previous))
+    if config["version"] == "ta-graduate-v3":
+        construction = construction_metrics(root)
+        assert construction["grade_ledgers_checked"] == 100
+        assert not construction["gpa_ledger_display_mismatches"]
+        assert not construction["unsupported_displayed_tools"] and not construction["skill_evidence_errors"]
+        assert construction["max_selected_vs_unlisted_grade_mean_gap"] <= config["gpa_max_unlisted_mean_gap"] + 1e-6
+        assert all(len(r["facts"]["projects"]) >= 2 for r in rows)
+        result["construction_checks"] = construction
+        if previous is not None:
+            result["previous_construction_checks"] = construction_metrics(previous)
     return result
 
 

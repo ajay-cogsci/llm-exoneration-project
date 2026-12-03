@@ -1,5 +1,5 @@
 {
-  "version": "ta-graduate-v2",
+  "version": "ta-graduate-v3",
   "parameter_status": "Provisional study design. Criteria and assessment wording come from the research plan; distributions, templates and rubric anchors are not empirical hiring estimates.",
   "seeds": [
     123,
@@ -100,10 +100,11 @@
     ]
   ],
   "gpa_compatibility_course_count": 40,
+  "gpa_max_unlisted_mean_gap": 0.45,
   "project_count_probabilities": [
-    0.3,
-    0.5,
-    0.2
+    0.0,
+    0.65,
+    0.35
   ],
   "teaching_count_probabilities": [
     0.3,

@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Supported beginner practice sessions focused on loops and debugging as a peer programming mentor.",
+        "Explained worked examples covering loops and debugging under the supervision of a course instructor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Document Lookup",
+      "bullets": [
+        "Wrote tests for insertion, lookup and deletion in an individual document lookup course project using Java and Git.",
+        "Documented operation costs and boundary cases for the document lookup project in Data Structures."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "String Utility Library Testing",
+      "bullets": [
+        "Designed boundary and invalid-input test cases for a string utility library as part of a team course project.",
+        "Isolated a defect using a minimal reproducing example in the string utility library project, using Java and Git."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Tested connected, disconnected and cyclic examples for a course prerequisite graph in a team course project.",
+        "Implemented graph traversal and a route or ordering routine for the prerequisite graph using Java and Git."
+      ]
+    }
+  ]
+}

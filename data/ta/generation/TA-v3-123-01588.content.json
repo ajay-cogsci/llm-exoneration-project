@@ -1,0 +1,29 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Tested the Java graph property checker implementation against hand-worked cases for an individual course project.",
+        "Constructed examples and counterexamples for the rules represented by the graph property checker."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Event Ordering",
+      "bullets": [
+        "Implemented linked structures and traversal operations in Java for an event ordering course project using Git.",
+        "Documented operation costs and boundary cases for linked structures and traversal operations in the event ordering project."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Course Planner",
+      "bullets": [
+        "Tested representative inputs and recorded expected outputs for a course planner implemented in Java.",
+        "Documented how records are added, searched, and updated within the course planner as part of an individual course project."
+      ]
+    }
+  ]
+}

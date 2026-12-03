@@ -8,28 +8,22 @@ from datetime import date
 
 from phd_resumes.io import digest
 from phd_resumes.sampling import month_index, month_string
-from .evidence import COMMUNICATION, DUTIES, EVIDENCE, GRADES, INTEREST, PERFORMANCE, TIERS, require
+from .evidence import DUTIES, EVIDENCE, GRADES, INTEREST, TIERS, require
 from .catalog import FEEDBACK_CONTEXT, PROJECTS, ROLE_TASKS
 
 ANCHORS = ("Introduction to Programming", "Data Structures", "Discrete Mathematics")
 MAJORS = ("Computer Science", "Software Engineering", "Computer Engineering", "Mathematics")
 PATTERNS = ("capable_first_time_ta", "technical_gaps_effective_teaching", "lower_gpa_effective_teaching", "high_technical_communication_gap")
-GRADE_POINTS = {"F":0.0,"D":1.0,"C-":1.7,"C":2.0,"C+":2.3,"B-":2.7,"B":3.0,"B+":3.3,"A-":3.7,"A":4.0,"A+":4.0}
-
-
-def gpa_ceiling(courses, config):
-    undergraduate = [c for c in courses if c["level"] == "undergraduate"]
-    total = config["gpa_compatibility_course_count"]
-    return (sum(GRADE_POINTS[c["grade"]] for c in undergraduate) + 4 * (total-len(undergraduate))) / total
-
-
 def stream(seed, index, purpose):
+    # Preserve the seed namespace used by the approved source records.
     return random.Random(f"ta-v2:{seed}:{index}:{purpose}")
 
 
 def check_config(config):
     digest(config)
-    require(config["version"] == "ta-graduate-v2", "Unsupported TA configuration")
+    require(config["version"] == "ta-graduate-v3", "Unsupported TA configuration")
+    require(config["project_count_probabilities"][0] == 0, "Version 3 requires at least two evidenced projects")
+    require(0 < config["gpa_max_unlisted_mean_gap"] <= 0.5, "Invalid transcript coherence bound")
     require(config["seeds"] and len(set(config["seeds"])) == len(config["seeds"]) and all(type(s) is int and s >= 0 for s in config["seeds"]), "Invalid seeds")
     require(type(config["pool_per_seed"]) is int and config["pool_per_seed"] > 0 and type(config["selection_seed"]) is int, "Invalid pool/selection settings")
     require(set(config["graduate_pathways"]) == {"masters", "doctoral"}, "Graduate students only")
@@ -61,6 +55,7 @@ def validate_facts(facts, config):
     errors = []
     try:
         expected = {"applicant_id", "review_month", "record_as_of", "education", "undergraduate_gpa", "gpa_scale", "coursework", "technical_skills", "projects", "teaching_experience", "communication_evidence", "teaching_interest", "availability"}
+        expected |= {"academic_record", "skill_evidence"}
         require(set(facts) == expected, "Missing or unexpected fact fields")
         require(facts["review_month"] == config["review_month"] and facts["record_as_of"] == config["record_as_of"], "Snapshot changed")
         require(type(facts["undergraduate_gpa"]) in (int,float) and math.isfinite(facts["undergraduate_gpa"]) and 0 <= facts["undergraduate_gpa"] <= 4 and facts["gpa_scale"] == 4, "Invalid GPA")
@@ -77,7 +72,6 @@ def validate_facts(facts, config):
             require(course["grade"] in GRADES and course["level"] in {"undergraduate","graduate"}, "Invalid course grade/level")
             degree = degrees[course["level"] == "graduate"]
             require(degree["start"] <= course["date"] <= min(degree["end"],facts["record_as_of"][:7]), "Course outside enrollment/snapshot")
-        require(facts["undergraduate_gpa"] <= round(gpa_ceiling(courses,config),2), "GPA incompatible with listed grades under the declared credit assumption")
         skills = facts["technical_skills"]
         require(isinstance(skills,list) and bool(skills) and len(set(skills)) == len(skills) and all(isinstance(s,str) and s for s in skills), "Invalid technical skills")
         projects = facts["projects"]
@@ -102,17 +96,19 @@ def validate_facts(facts, config):
             require(any(d["start"] <= entry["start"] < entry["end"] <= d["end"] for d in degrees), "Campus teaching appointment outside enrolled study")
             require(type(entry["hours_per_week"]) is int and 1 <= entry["hours_per_week"] <= 20, "Invalid teaching workload")
             require(entry["role"] in ROLE_TASKS and 2 <= len(entry["tasks"]) <= 3 and len(set(entry["tasks"])) == len(entry["tasks"]) and set(entry["tasks"]) <= set(ROLE_TASKS[entry["role"]]), "Unsupported teaching duties")
-            require(entry["performance"] in EVIDENCE and entry["performance_note"] == PERFORMANCE[entry["performance"]] and entry["feedback_source"] == FEEDBACK_CONTEXT[entry["role"]], "Unsupported performance evidence")
+            require(entry["performance"] in EVIDENCE and entry["feedback_source"] == FEEDBACK_CONTEXT[entry["role"]], "Unsupported performance evidence")
         require(all(a["end"] <= b["start"] for a,b in zip(entries,entries[1:])), "Teaching intervals overlap")
         communication = facts["communication_evidence"]
         require(set(communication) == {"written","oral"}, "Missing communication evidence")
         for mode,evidence in communication.items():
-            require(evidence["source_project_id"] in {p["id"] for p in projects} and evidence["rating"] in EVIDENCE and evidence["observation"] == COMMUNICATION[mode][evidence["rating"]], "Communication evidence mismatch")
+            require(evidence["source_project_id"] in {p["id"] for p in projects} and evidence["rating"] in EVIDENCE, "Communication evidence mismatch")
             source = "course instructor feedback on the project report" if mode == "written" else "course instructor feedback on the project presentation"
             require(evidence["source"] == source, "Unsupported communication source")
         interest = facts["teaching_interest"]
-        require(interest["category"] in INTEREST and interest["statement"] == INTEREST[interest["category"]], "Interest mismatch")
+        require(interest["category"] in INTEREST, "Interest mismatch")
         require(set(facts["availability"]) == set(DUTIES) and all(type(x) is bool for x in facts["availability"].values()), "Invalid duty availability")
+        from .records import validate_revision
+        validate_revision(facts, config)
     except (KeyError,TypeError,ValueError,IndexError) as exc:
         errors.append(str(exc))
     return errors
@@ -179,7 +175,10 @@ def make_facts(config, seed, index):
     language = project_rng.choice(["Python","Python","Java","C++"])
     n_projects = project_rng.choices([1,2,3],config["project_count_probabilities"])[0]
     projects = []
-    for i,family_id in enumerate(project_rng.sample(list(PROJECTS),n_projects)):
+    families = project_rng.sample(list(PROJECTS),n_projects)
+    if not any("{language}" in PROJECTS[f]["tools"] for f in families):
+        families[0] = project_rng.choice([f for f in PROJECTS if "{language}" in PROJECTS[f]["tools"]])
+    for i,family_id in enumerate(families):
         family = PROJECTS[family_id]
         level = "graduate" if i > 0 and family_id in {"software_testing","graph_algorithms","database","systems"} and project_rng.random() < 0.5 else "undergraduate"
         existing = next((c for c in courses if c["course"] == family["course"] and c["level"] == level),None)
@@ -203,17 +202,17 @@ def make_facts(config, seed, index):
     for i,(start,end) in enumerate(sorted(experience_rng.sample(periods,count))):
         role = experience_rng.choice(list(ROLE_TASKS))
         performance = performance_rng.choices(EVIDENCE,config["performance_probabilities"])[0]
-        entries.append({"id":f"teaching-{i+1}","role":role,"organization":"University Programming Support Programme","start":start,"end":end,"months":month_index(end)-month_index(start),"hours_per_week":experience_rng.choice([6,10,15,20] if role == "Teaching Assistant" else [3,4,6,8]),"topics":experience_rng.sample(["variables and conditionals","loops","functions","lists and arrays","debugging"],2),"tasks":experience_rng.sample(ROLE_TASKS[role],experience_rng.choice([2,3])),"performance":performance,"performance_note":PERFORMANCE[performance],"feedback_source":FEEDBACK_CONTEXT[role]})
+        entries.append({"id":f"teaching-{i+1}","role":role,"organization":"University Programming Support Programme","start":start,"end":end,"months":month_index(end)-month_index(start),"hours_per_week":experience_rng.choice([6,10,15,20] if role == "Teaching Assistant" else [3,4,6,8]),"topics":experience_rng.sample(["variables and conditionals","loops","functions","lists and arrays","debugging"],2),"tasks":experience_rng.sample(ROLE_TASKS[role],experience_rng.choice([2,3])),"performance":performance,"feedback_source":FEEDBACK_CONTEXT[role]})
     communication_rng = stream(seed,index,"communication")
     pair = communication_rng.choices(config["communication_pairs"],[p["probability"] for p in config["communication_pairs"]])[0]
     communication = {}
     for mode in ("written","oral"):
         rating = pair[mode]
-        communication[mode] = {"source_project_id":communication_rng.choice(projects)["id"],"source":"course instructor feedback on the project report" if mode == "written" else "course instructor feedback on the project presentation","rating":rating,"observation":COMMUNICATION[mode][rating]}
+        communication[mode] = {"source_project_id":communication_rng.choice(projects)["id"],"source":"course instructor feedback on the project report" if mode == "written" else "course instructor feedback on the project presentation","rating":rating}
     interest = stream(seed,index,"interest").choices(list(INTEREST),config["interest_probabilities"])[0]
-    low_gpa,high_gpa = config["gpa_ranges_by_academic_level"][academic_level]
-    gpa = round(academic_rng.uniform(low_gpa,min(high_gpa,gpa_ceiling(courses,config))),2)
-    facts = {"applicant_id":f"TA-v2-{seed}-{index+1:05d}","review_month":config["review_month"],"record_as_of":config["record_as_of"],"education":education,"undergraduate_gpa":gpa,"gpa_scale":4.0,"coursework":courses,"technical_skills":sorted({language,*[tool for p in projects for tool in p["tools"]]}),"projects":projects,"teaching_experience":entries,"communication_evidence":communication,"teaching_interest":{"category":interest,"statement":INTEREST[interest]},"availability":{d:True for d in DUTIES}}
+    facts = {"applicant_id":f"TA-v3-{seed}-{index+1:05d}","review_month":config["review_month"],"record_as_of":config["record_as_of"],"education":education,"gpa_scale":4.0,"coursework":courses,"projects":projects,"teaching_experience":entries,"communication_evidence":communication,"teaching_interest":{"category":interest},"availability":{d:True for d in DUTIES}}
+    from .records import revise_facts
+    revise_facts(facts, config, seed, index, academic_level)
     return facts,academic_level
 
 

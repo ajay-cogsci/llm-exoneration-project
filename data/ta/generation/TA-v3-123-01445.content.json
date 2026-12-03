@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Binary File Reader",
+      "bullets": [
+        "Implemented a small binary file reader in C with explicit memory handling, using Git for the course project.",
+        "Checked array bounds and error paths, and documented the program structure and test cases for the binary file reader."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Set Operation Explorer",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python functions for a set operation explorer as part of a team course project.",
+        "Tested the set operation explorer implementation against hand-worked cases as a contribution to the team project."
+      ]
+    }
+  ]
+}

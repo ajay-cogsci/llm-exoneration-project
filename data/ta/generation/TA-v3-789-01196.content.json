@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Assisted introductory programming lab sessions and prepared worked examples on variables and conditionals for instructor review.",
+        "Answered student questions during office hours on introductory programming topics, including lists and arrays."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Set Operation Explorer",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python functions as a contribution to a team course project exploring set operations.",
+        "Tested the implementation against hand-worked cases and explained the connection between formal definitions and implementation."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Dependency Ordering",
+      "bullets": [
+        "Represented connections using adjacency lists for dependency ordering in an individual course project.",
+        "Implemented graph traversal and a route or ordering routine, using Python and Git for the project."
+      ]
+    }
+  ]
+}

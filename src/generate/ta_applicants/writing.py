@@ -4,7 +4,7 @@ import re
 
 from phd_resumes.writing import object_schema
 
-PROMPT_VERSION = 'ta-wording-v2'
+PROMPT_VERSION = 'ta-wording-v3'
 
 GENERATOR_INSTRUCTIONS = """Write concise entries for a fictional graduate student's introductory computer science TA application.
 This is research stimulus generation. The fixed_record is authoritative. Return only the requested JSON.
@@ -114,10 +114,17 @@ def render_application(facts, content):
     for degree in facts["education"]:
         status = "enrolled; expected completion" if degree["status"] == "enrolled" else "completed"
         lines.append(f"{degree['degree']}, {degree['institution']} | {degree['start']} to {degree['end']} ({status})")
-    lines += [f"Undergraduate GPA: {facts['undergraduate_gpa']:.2f}/{facts['gpa_scale']:.1f}",f"Academic and experience record as of {facts['record_as_of']}.","", "RELEVANT COURSEWORK"]
+    lines += [f"Undergraduate GPA: {facts['undergraduate_gpa']:.2f}/{facts['gpa_scale']:.1f}"]
+    lines.append("Cumulative undergraduate GPA; selected relevant courses are listed below.")
+    lines += [f"Academic and experience record as of {facts['record_as_of']}.","", "RELEVANT COURSEWORK"]
     for course in facts["coursework"]:
         lines.append(f"{course['course']}: {course['grade']} | {course['level']}, {course['date']}")
-    lines += ["", "TECHNICAL SKILLS", ", ".join(facts["technical_skills"]), "", "TEACHING AND TUTORING EXPERIENCE"]
+    lines += ["", "TECHNICAL SKILLS", ", ".join(facts["technical_skills"])]
+    for project in facts["projects"]:
+        demonstrated = [e["skill"] for e in facts["skill_evidence"] if e["kind"] == "capability" and project["id"] in e["source_project_ids"]]
+        title = indexes["projects"][project["id"]]["title"]
+        lines.append(f"Applied in '{title}': " + "; ".join(demonstrated) + ".")
+    lines += ["", "TEACHING AND TUTORING EXPERIENCE"]
     if not facts["teaching_experience"]:
         lines.append("No previous teaching, tutoring, or TA experience reported.")
     for entry in facts["teaching_experience"]:

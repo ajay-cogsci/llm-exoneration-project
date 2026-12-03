@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Explained worked examples covering variables, conditionals, lists, and arrays under a course instructor's supervision.",
+        "Facilitated discussion of common programming errors and helped peers trace short programs step by step."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Recipe Organiser",
+      "bullets": [
+        "Implemented a menu-driven recipe organiser using C++ functions and collections as a contribution to a team course project.",
+        "Added input checks and handled invalid entries in the menu-driven recipe organiser program."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Flashcard Practice Interface",
+      "bullets": [
+        "Documented the flashcard practice interface and its local data flow for a team course project.",
+        "Built a local browser interface with form inputs for flashcard practice using JavaScript, HTML, and CSS."
+      ]
+    }
+  ]
+}

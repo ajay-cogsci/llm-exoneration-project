@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutor",
+      "bullets": [
+        "Prepared practice questions covering functions, variables, and conditionals for individual programming tutoring sessions.",
+        "Asked learners to explain the steps in their solutions during individual programming tutoring sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Translated discrete mathematical definitions into Java program functions for a finite-state machine simulator.",
+        "Constructed examples and counterexamples for the represented rules and explained the connection between formal definitions and implementation."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Command-Line Text Utility",
+      "bullets": [
+        "Implemented a small command-line text utility in C with explicit memory handling, using Git for the project.",
+        "Documented the program structure and test cases, and traced program behaviour using a debugger."
+      ]
+    }
+  ]
+}

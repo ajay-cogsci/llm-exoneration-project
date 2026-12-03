@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Helped peers trace short programs step by step during beginner practice with loops, lists, and arrays.",
+        "Supported beginner practice sessions and explained worked examples under a course instructor's supervision."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Programming Tutor",
+      "bullets": [
+        "Discussed approaches to debugging programs involving lists and arrays during programming tutoring sessions.",
+        "Asked learners to explain the steps in their solutions during tutoring on lists, arrays, and debugging."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Date Parser Testing",
+      "bullets": [
+        "Documented expected behaviour and regression checks for a date parser in an individual course project.",
+        "Isolated a date parser defect using a minimal reproducing example, working with Python and Git."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Enrolment Database",
+      "bullets": [
+        "Wrote SQL queries joining and aggregating sample course enrolment records in SQLite.",
+        "Designed related tables and key constraints for course enrolment records in an individual course project."
+      ]
+    }
+  ]
+}

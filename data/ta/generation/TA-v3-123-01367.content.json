@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Lab Support",
+      "bullets": [
+        "Prepared worked examples covering functions and loops for instructor review as part of introductory programming support.",
+        "Assisted introductory programming lab sessions and helped organise assignment materials and submission records."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Calculator Module Testing",
+      "bullets": [
+        "Contributed to a team calculator module project using Python and Git, isolating a defect with a minimal reproducing example.",
+        "Wrote automated tests for the small calculator module and designed boundary and invalid-input test cases."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python program functions for a team graph property checker project.",
+        "Tested the implementation against hand-worked cases and constructed examples and counterexamples for the represented rules."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Buffer Management Exercise",
+      "bullets": [
+        "Implemented a small systems program in C with explicit memory handling for an individual buffer management exercise.",
+        "Used a debugger to trace program behaviour in the buffer management exercise; project tools included Git."
+      ]
+    }
+  ]
+}

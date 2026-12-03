@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Assisted introductory programming lab sessions covering debugging, variables, and conditionals, and answered student questions during office hours.",
+        "Helped organise assignment materials and submission records as part of assigned introductory programming teaching assistant duties."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Explained worked examples on functions and debugging under a course instructor's supervision during peer programming mentoring.",
+        "Helped peers trace short programs step by step and supported beginner programming practice sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Command-Line Text Utility",
+      "bullets": [
+        "Implemented a small command-line text utility in C with explicit memory handling for an individual course project.",
+        "Documented the utility's program structure and test cases; used Git for the course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Event Ordering",
+      "bullets": [
+        "Implemented linked structures and traversal operations in Java for an individual course project on event ordering.",
+        "Used Git in the event ordering project and documented operation costs and boundary cases."
+      ]
+    }
+  ]
+}

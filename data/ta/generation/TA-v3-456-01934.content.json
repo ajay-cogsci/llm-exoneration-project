@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Explained worked examples involving lists, arrays, variables, and conditionals under a course instructor's supervision.",
+        "Helped peers trace short programs step by step and supported beginner practice sessions."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Graded programming exercises on loops, variables, and conditionals using an instructor-provided rubric.",
+        "Helped organise assignment materials and submission records for programming exercises involving loops, variables, and conditionals."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Flashcard Practice Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for flashcard practice using JavaScript, HTML, and CSS.",
+        "Tested keyboard interaction and alternate input cases for the local flashcard practice interface."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Explained the connection between formal definitions and implementation for a graph property checker using Java.",
+        "Tested the implementation against hand-worked cases and constructed examples and counterexamples for the represented rules."
+      ]
+    }
+  ]
+}

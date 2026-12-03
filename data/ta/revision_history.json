@@ -1,29 +1,69 @@
 {
-  "version": "ta-graduate-v2",
-  "production_run": "runs/ta-applicants-v2-final",
-  "superseded_pilot": {
-    "run": "runs/ta-applicants-v2",
-    "accepted_in_final_dataset": false,
-    "applicants": 3,
-    "reason": "Campus appointment outside enrollment was found during pilot inspection. Corrected before full generation; frozen source data and responses retained separately.",
-    "saved_api_responses": 6,
-    "reported_usage": {
-      "input_tokens": 8547,
-      "output_tokens": 1419,
-      "total_tokens": 9966
+  "version": "ta-graduate-v3",
+  "previous_approved_version": "ta-graduate-v2",
+  "publication_status": "approved_for_publication",
+  "source_run": "runs/ta-applicants-v3-generation",
+  "changes": [
+    "Full cumulative grade ledger with exact decimal rounding and a provisional coherence bound.",
+    "Two or three source-recorded projects, supported tools only, and project-linked applied capabilities.",
+    "Context-specific deterministic communication, performance and interest templates."
+  ],
+  "preserved": [
+    "100 graduate CS applicants",
+    "30 weak / 40 borderline / 30 strong",
+    "10 designated mixed profiles",
+    "Exact plan assessment prompts and TA criteria",
+    "Existing rubric rules, snapshot and review dates",
+    "Approved TA v3 applicant content and PhD, fellowship and RA files"
+  ],
+  "generation": {
+    "final_saved_responses": 200,
+    "final_total_tokens": 410517,
+    "earlier_style_pilot_saved_responses": 6,
+    "earlier_style_pilot_total_tokens": 12862,
+    "combined_saved_responses": 206,
+    "combined_total_tokens": 423379,
+    "evaluation_calls": 0
+  },
+  "verification": {
+    "full_suite_before_final_topic_formatting_fix": 186,
+    "ta_suite_after_final_topic_formatting_fix": 55,
+    "protected_file_hash_check": {
+      "protected_files": 3038,
+      "changed": []
     }
   },
-  "production_saved_api_responses": 200,
-  "production_reported_usage": {
-    "input_tokens": 269908,
-    "output_tokens": 41339,
-    "total_tokens": 311247
-  },
-  "total_saved_api_responses": 206,
-  "total_reported_usage": {
-    "input_tokens": 278455,
-    "output_tokens": 42758,
-    "total_tokens": 321213
-  },
-  "usage_interpretation": "Saved-response token totals, not a billing estimate."
+  "publication": {
+    "date": "2026-12-03",
+    "dataset_path": "data/ta",
+    "only_ta_release_in_current_tree": true,
+    "discarded_ta_data_removed": [
+      "datasets/ta-applicants-v2",
+      "runs/ta-applicants-v1",
+      "runs/ta-applicants-v2",
+      "runs/ta-applicants-v2-final",
+      "runs/ta-v3-review-audit/pilot-before-wording-cleanup"
+    ],
+    "applicant_content_regenerated": false,
+    "canonical_pipeline_supports": "ta-graduate-v3",
+    "source_implementation_hash_policy": "Historical generation provenance retained; canonical cleanup preserves exact facts, labels, model contract and rendered content.",
+    "upstream_base": "f8af336",
+    "layout": "Existing data/ and src/generate/ layout retained.",
+    "verification": {
+      "offline_tests_passed": 189,
+      "verified_applications": 100,
+      "source_pool_reproduced": 6000,
+      "standalone_audit_passed": true,
+      "upstream_base": "f8af336",
+      "protected_upstream_files": 2840,
+      "unexpected_changes": [],
+      "v3_content_files_unchanged": 317,
+      "v3_changed_documentation_and_metadata": [
+        "audit.json",
+        "revision_history.json",
+        "README.md",
+        "checksums.json"
+      ]
+    }
+  }
 }

@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutor",
+      "bullets": [
+        "Guided beginning programmers through practice exercises on lists, arrays, variables, and conditionals during tutoring sessions.",
+        "Prepared practice questions for individual tutoring sessions and discussed debugging approaches with beginning programmers."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Contact Index",
+      "bullets": [
+        "Implemented linked structures and traversal operations for a contact index using C++ and Git.",
+        "Documented operation costs and boundary cases for the contact index as an individual course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Date Parser Testing",
+      "bullets": [
+        "Contributed automated tests for a small date parser module in a team course project using C++ and Git.",
+        "Designed boundary and invalid-input test cases and documented expected behaviour and regression checks for the date parser."
+      ]
+    }
+  ]
+}

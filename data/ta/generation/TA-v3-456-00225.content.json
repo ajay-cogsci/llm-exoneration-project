@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Supported beginner practice sessions on loops and debugging, explaining worked examples under a course instructor's supervision.",
+        "Facilitated discussion of common programming errors involving loops and debugging during beginner practice sessions."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Answered student questions during office hours on lists and arrays, as well as variables and conditionals.",
+        "Helped organise assignment materials and submission records, and graded programming exercises using an instructor-provided rubric."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Translated discrete mathematical definitions into C++ program functions for an individual graph property checker course project.",
+        "Tested the graph property checker implementation against hand-worked cases for the discrete mathematics course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Study Planner Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for a study planner using JavaScript, HTML, and CSS.",
+        "Documented the study planner interface and its local data flow as part of the individual course project."
+      ]
+    }
+  ]
+}

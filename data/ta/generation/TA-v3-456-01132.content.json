@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Helped organise assignment materials and submission records for programming topics covering variables, conditionals, and functions.",
+        "Answered student questions during office hours about variables, conditionals, and functions in introductory programming."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Beginning Programming Tutor",
+      "bullets": [
+        "Asked learners to explain the steps in their solutions to exercises involving variables, conditionals, and functions.",
+        "Guided beginning programmers through practice exercises on variables and conditionals, as well as functions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Maze Traversal",
+      "bullets": [
+        "Represented maze connections using adjacency lists in Python for an individual course project using Git.",
+        "Tested connected, disconnected, and cyclic examples, and explained algorithm choices and computational complexity for maze traversal."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Set Operation Explorer",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python program functions for an individual set operation explorer project.",
+        "Explained the connection between formal definitions and their implementation in the set operation explorer."
+      ]
+    }
+  ]
+}

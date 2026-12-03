@@ -1,0 +1,49 @@
+{
+  "packets_checked": 6,
+  "independent_human_review": false,
+  "selection_method": "Purposeful edge cases covering every tier, doctoral skill breadth, high and low GPA, no teaching history and designated mixed contrasts. Not a random estimate of error rates.",
+  "findings": {
+    "highest_gpa_weak": {
+      "profile_id": "TA-v3-123-00984",
+      "tier": "weak",
+      "gpa": 3.87,
+      "finding": "GPA 3.87 reconciles with A/A/A- undergraduate anchors and its remaining grade counts. Both communication observations need improvement; the weak tier follows the unchanged rubric, not a GPA contradiction."
+    },
+    "fewest_tools_doctoral": {
+      "profile_id": "TA-v3-123-01859",
+      "tier": "borderline",
+      "gpa": 2.7,
+      "finding": "One displayed language (C++) supports five applied capabilities across two documented projects. The cumulative 2.70 GPA reconciles with the listed C+/C+/B-/B- grades. This remains a narrow TA-focused record, not a comprehensive doctoral CV; broad doctoral-profile realism is not established."
+    },
+    "lower_gpa_effective_teaching": {
+      "profile_id": "TA-v3-123-01246",
+      "tier": "strong",
+      "gpa": 3.26,
+      "finding": "GPA 3.26 and B/B/A- anchors are coherent. Effective mentoring feedback, adequate preparation and satisfactory communication support the existing strong mixed-case rule. Wording does not claim an independent instructor role."
+    },
+    "technical_gaps_effective_teaching": {
+      "profile_id": "TA-v3-456-00991",
+      "tier": "borderline",
+      "gpa": 2.7,
+      "finding": "B- anchors and C/C+ additional grades coexist with GPA 2.70 and documented effective tutoring. All technical tools and four applied capabilities trace to two projects. One generated bullet still has a clumsy compound-topic conjunction; it does not change the underlying facts."
+    },
+    "strong_first_time": {
+      "profile_id": "TA-v3-123-01764",
+      "tier": "strong",
+      "gpa": 3.76,
+      "finding": "No teaching history is consistently represented, with no invented supervisor feedback. A-/A-/A anchors, supported project work and explicit beginner interest support the existing strong novice rule."
+    },
+    "high_technical_communication_gap": {
+      "profile_id": "TA-v3-456-01228",
+      "tier": "borderline",
+      "gpa": 3.4,
+      "finding": "The B+/A-/A- anchors coexist with GPA 3.40. The written observation needs improvement and the oral observation is satisfactory. This designated contrast also has general teaching interest and a teaching-performance concern; designation does not imply an isolated single-factor experiment."
+    }
+  },
+  "limitations": [
+    "Finite templates still repeat; wording variants are not validated as psychologically equivalent.",
+    "Transcript weights and the 0.45 mean-gap constraint are provisional construction assumptions.",
+    "Task capabilities describe recorded contributions, not assessed mastery.",
+    "Graduate enrollment and narrow TA portfolios are synthetic design choices, not empirically fitted admissions histories."
+  ]
+}

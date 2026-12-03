@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutoring",
+      "bullets": [
+        "Guided beginning programmers through practice exercises on functions and debugging, asking learners to explain the steps in their solutions.",
+        "Prepared practice questions on functions and debugging for use in individual programming tutoring sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Truth-Table Explorer",
+      "bullets": [
+        "Translated discrete mathematical definitions into Java program functions as a contribution to the team's truth-table explorer project.",
+        "Tested the implementation against hand-worked cases and explained the connection between formal definitions and implementation."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Planner",
+      "bullets": [
+        "Added input checks and handled invalid entries in a Java course planner for an individual course project.",
+        "Tested representative inputs, recorded expected outputs, and documented how course planner records are added, searched, and updated."
+      ]
+    }
+  ]
+}

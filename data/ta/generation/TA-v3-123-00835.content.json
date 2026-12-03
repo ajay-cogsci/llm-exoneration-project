@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Debugging, Lists and Arrays Support",
+      "bullets": [
+        "Answered student questions during office hours on programming topics covering debugging, lists and arrays.",
+        "Prepared worked examples for instructor review and helped organise assignment materials and submission records."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Loops and Debugging Support",
+      "bullets": [
+        "Graded programming exercises on loops and debugging using a rubric provided by the instructor.",
+        "Answered student questions during office hours and helped organise assignment materials and submission records."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Recipe Organiser",
+      "bullets": [
+        "Documented how recipe records are added, searched and updated for a team course project using Java.",
+        "Added input checks, handled invalid entries, tested representative inputs and recorded expected outputs for the recipe organiser."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Event Ordering",
+      "bullets": [
+        "Implemented linked structures and traversal operations for a team event ordering course project using Java and Git.",
+        "Documented operation costs and boundary cases, and compared alternative data structures for the recorded operations."
+      ]
+    }
+  ]
+}

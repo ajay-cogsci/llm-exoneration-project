@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "File Validation Utility",
+      "bullets": [
+        "Documented expected behaviour and regression checks for a team file validation utility project using Java and Git.",
+        "Isolated a defect in the file validation utility using a minimal reproducing example as part of the team project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Truth-Table Explorer",
+      "bullets": [
+        "Translated discrete mathematical definitions into Java program functions for an individual truth-table explorer course project.",
+        "Tested the implementation against hand-worked cases and constructed examples and counterexamples for the represented rules."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Recipe Organiser",
+      "bullets": [
+        "Implemented a menu-driven recipe organiser in Python using functions and collections; added input checks and handled invalid entries.",
+        "Tested representative inputs for the recipe organiser and recorded the expected outputs."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Memory Allocation Exercise",
+      "bullets": [
+        "Implemented a small systems program in C with explicit memory handling for a memory allocation exercise, using Git.",
+        "Checked array bounds and error paths, and documented the program structure and test cases."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Facilitated discussion of common programming errors related to debugging and loops as a peer programming mentor.",
+        "Explained worked examples covering debugging and loops under the supervision of a course instructor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Study Planner Interface",
+      "bullets": [
+        "Implemented event handling and input validation for a study planner interface using JavaScript, HTML, and CSS.",
+        "Tested keyboard interaction and alternate input cases, and documented the interface and its local data flow."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Calculator Module Testing",
+      "bullets": [
+        "Documented expected behaviour and regression checks for a calculator module in a course project using Python and Git.",
+        "Isolated a defect in the calculator module using a minimal reproducing example."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Memory Allocation Exercise",
+      "bullets": [
+        "Implemented a small systems program in C with explicit memory handling for a memory allocation exercise, using Git.",
+        "Traced program behaviour using a debugger and checked array bounds and error paths."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Prepared worked examples covering variables, conditionals, and loops for review by the course instructor.",
+        "Graded programming exercises on variables, conditionals, and loops using a rubric provided by the instructor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Event Ordering",
+      "bullets": [
+        "Implemented linked structures and traversal operations for an individual event ordering course project using Python and Git.",
+        "Documented operation costs and boundary cases for the linked structures and traversal operations used in event ordering."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Study Planner Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for a study planner using JavaScript, HTML, and CSS.",
+        "Implemented event handling and input validation, and documented the study planner interface and its local data flow."
+      ]
+    }
+  ]
+}

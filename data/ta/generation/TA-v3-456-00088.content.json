@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Answered student questions during office hours on programming topics covering variables, conditionals, and loops.",
+        "Helped organise assignment materials and submission records, and prepared worked examples for instructor review."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Local Book Search Interface",
+      "bullets": [
+        "Built a local book search interface with browser form inputs using JavaScript, HTML, and CSS.",
+        "Implemented event handling and input validation, and tested keyboard interaction and alternate input cases."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Truth-Table Explorer",
+      "bullets": [
+        "Contributed to a team truth-table explorer by translating discrete mathematical definitions into Python program functions.",
+        "Tested the implementation against hand-worked cases and explained the connection between formal definitions and implementation."
+      ]
+    }
+  ]
+}

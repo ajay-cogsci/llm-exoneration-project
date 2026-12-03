@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Facilitated discussion of common programming errors involving loops, variables, and conditionals in peer mentoring activities.",
+        "Explained worked examples under a course instructor's supervision and helped peers trace short programs step by step."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Implemented graph traversal and a route or ordering routine for a campus route finder using Python and Git.",
+        "Explained algorithm choices and computational complexity, and tested connected, disconnected, and cyclic examples."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Book Lending Records",
+      "bullets": [
+        "Contributed schema and example query documentation to a team course project on book lending records using SQL and SQLite.",
+        "Checked for missing values and duplicate records as part of the book lending project's assigned tasks."
+      ]
+    }
+  ]
+}

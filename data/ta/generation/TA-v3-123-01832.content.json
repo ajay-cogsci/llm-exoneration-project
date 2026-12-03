@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Answered student questions during office hours on programming topics including variables, conditionals, and debugging.",
+        "Helped organise assignment materials and submission records as part of assigned teaching assistant duties."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Introductory Programming Lab Assistant",
+      "bullets": [
+        "Assisted introductory programming lab sessions covering debugging and programming topics involving lists and arrays.",
+        "Helped organise assignment materials and submission records, and prepared worked examples for instructor review."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Flashcard Practice Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for flashcard practice, using HTML and CSS.",
+        "Implemented event handling and input validation using JavaScript for the local flashcard practice interface."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "File Validation Utility",
+      "bullets": [
+        "Used C++ and Git while isolating a defect with a minimal reproducing example for a file validation utility.",
+        "Designed boundary and invalid-input test cases, and documented expected behaviour and regression checks for the utility."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "String Utility Library Testing",
+      "bullets": [
+        "Contributed automated Python tests for a small string utility module in a team course project using Git.",
+        "Designed boundary and invalid-input test cases and isolated a defect using a minimal reproducing example."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Enrolment Records",
+      "bullets": [
+        "Checked missing values and duplicate records in course enrolment data for an individual course project.",
+        "Wrote SQL queries in SQLite to join and aggregate sample course enrolment records."
+      ]
+    }
+  ]
+}

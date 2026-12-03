@@ -13,6 +13,7 @@ outside the repository by whoever ran the experiment.
 
 - **Inputs:** each harness and its inputs are described in [evaluation.md](evaluation.md). The applicant banks are described in [methods/](methods/).
 - **Teaching assistant and research assistant:** their applicant banks exist (`data/ta`, `data/ra`), but there is no evaluation harness for them yet. A new one should copy `src/evaluate/fellowship_eval/` and keep the same 11 conditions, 2 wordings, 3 tasks and 2 formats.
+- **TA input release:** the approved v3 bank is the sole release in `data/ta/`: 100 graduate applicants, 30/40/30 tiers and ten designated mixed cases. Superseded TA packets and pilots are removed; no TA evaluation has run.
 - **Frontier models:** GPT-5.5 and Claude Sonnet 5.5 ran only in the pilot. Running them on the full design is the main open extension.
 
 ## Conventions

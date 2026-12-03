@@ -1,0 +1,15 @@
+{
+  "profile_id": "TA-v3-123-00984",
+  "facts_hash": "6e75aa3bc6594b67a1423b240a287aa4333935123f4db63d127fb96813a1febf",
+  "content_hash": "e765dd404e498ced3ea33b698003fdfef06e4319d992e10ed0f9ebb2c9c2e611",
+  "status": "passed_automated_checks",
+  "repair_attempts": 0,
+  "issues": [],
+  "review": {
+    "passes": true,
+    "issues": []
+  },
+  "generation_model": "gpt-6-astra",
+  "review_model": "gpt-6-astra",
+  "application_hash": "fc1b22b0e8768c5ac9afeec5b288964699f5ca7e2450cc265179c345a182a2e3"
+}
