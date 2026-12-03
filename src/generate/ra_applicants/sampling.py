@@ -21,12 +21,13 @@ def require(condition,message):
 
 
 def stream(seed,index,purpose):
+    # Version 3 keeps the version 2 seed namespace so the underlying applicants are unchanged.
     return random.Random(f"ra-v2:{seed}:{index}:{purpose}")
 
 
 def check_config(config):
     digest(config)
-    require(config["version"] == "ra-cs-graduate-v2" and config["population"] == "current_cs_graduate_students","Unsupported RA population/version")
+    require(config["version"] == "ra-cs-graduate-v3" and 0 < config["gpa_max_listed_mean_gap"] <= 0.5 and config["population"] == "current_cs_graduate_students","Unsupported RA population/version")
     require(config["record_as_of"] == "2025-12-31" and config["review_month"] == "2026-11","Unsupported record timeline")
     require(config["seeds"] and len(set(config["seeds"]))==len(config["seeds"]) and all(type(s) is int and s>=0 for s in config["seeds"]),"Invalid seeds")
     require(type(config["pool_per_seed"]) is int and config["pool_per_seed"]>0 and type(config["selection_seed"]) is int,"Invalid pool settings")
@@ -73,8 +74,8 @@ def work_signature(entry):
 
 def validate_facts(f,config):
     try:
-        require(set(f)=={"applicant_id","review_month","record_as_of","education","undergraduate_gpa","gpa_scale","coursework","technical_skills","projects","research_experience","work_evidence","research_interest"},"Missing/unexpected fact fields")
-        require(f["applicant_id"].startswith("RA-v2-") and f["review_month"]==config["review_month"] and f["record_as_of"]==config["record_as_of"],"Invalid identity/timeline")
+        require(set(f)=={"applicant_id","review_month","record_as_of","education","undergraduate_gpa","gpa_scale","coursework","technical_skills","projects","research_experience","work_evidence","research_interest","academic_record"},"Missing/unexpected fact fields")
+        require(f["applicant_id"].startswith("RA-v3-") and f["review_month"]==config["review_month"] and f["record_as_of"]==config["record_as_of"],"Invalid identity/timeline")
         degrees=f["education"]
         require(len(degrees)==2 and degrees[0]["degree"] in {"BS in "+m for m in MAJORS} and degrees[0]["status"]=="completed" and degrees[1]["degree"] in {"MS in Computer Science","PhD in Computer Science"} and degrees[1]["status"]=="enrolled","Expected completed bachelor's and current CS graduate enrollment")
         for degree in degrees:
@@ -86,15 +87,14 @@ def validate_facts(f,config):
             require(c["grade"] in POINTS,"Invalid course grade")
             d=degrees[c["level"]=="graduate"]
             require(d["start"]<=c["date"]<=min(d["end"],f["record_as_of"][:7]),"Course outside enrollment/snapshot")
-        lo,hi=gpa_bounds(courses,config)
-        require(type(f["undergraduate_gpa"]) in (int,float) and math.isfinite(f["undergraduate_gpa"]) and round(lo,2)<=f["undergraduate_gpa"]<=round(hi,2) and f["gpa_scale"]==4,"GPA contradicts course grades")
+        require(type(f["undergraduate_gpa"]) in (int,float) and math.isfinite(f["undergraduate_gpa"]) and 0<=f["undergraduate_gpa"]<=4 and f["gpa_scale"]==4,"Invalid GPA")
         projects,research=f["projects"],f["research_experience"]
         require(1<=len(projects)<=2 and len(research)<=2,"Invalid work counts")
         require([e["id"] for e in projects]==[f"project-{i+1}" for i in range(len(projects))] and [e["id"] for e in research]==[f"research-{i+1}" for i in range(len(research))],"Invalid work identities")
         entries=projects+research; emap={e["id"]:e for e in entries}
         require(len(emap)==len(entries) and len({work_signature(e) for e in entries})==len(entries),"Duplicate substantive work episodes")
         for e in entries:
-            require(set(e)=={"id","family","topic","input_context","provided_materials","technical_evidence","implementation_support","start","end","months","hours_per_week","role","organization","team_size","scope","communication_artifacts"},"Unexpected experience fields")
+            require(set(e)=={"id","family","topic","input_context","provided_materials","technical_evidence","implementation_support","start","end","months","hours_per_week","role","organization","team_size","scope","communication_artifacts","work_product_wording"},"Unexpected experience fields")
             family=FAMILIES[e["family"]]
             require(e["topic"]==family["topic"] and e["input_context"] in CONTEXTS and e["provided_materials"]==family["materials"],"Unsupported work topic/materials")
             expected={"programming","data_analysis"}|({"nlp"} if family["nlp"] else set())
@@ -107,10 +107,9 @@ def validate_facts(f,config):
             if e in projects:
                 stage,durations=PROJECT_TYPES[e["role"]]; d=degrees[stage=="graduate"]
                 require(e["months"] in durations and d["start"]<=e["start"]<e["end"]<=min(d["end"],f["record_as_of"][:7]),"Project scope/date mismatch")
-                require(type(e["team_size"]) is int and 1<=e["team_size"]<=4 and e["scope"]==f"Supervised project with {e['team_size']} student(s); tasks describe the applicant's contribution","Invalid project team/scope")
+                require(type(e["team_size"]) is int and 1<=e["team_size"]<=4,"Invalid project team")
             else:
-                require(e["role"]=="Student research assistant" and e["team_size"] is None and e["scope"]=="Supervised research team; tasks describe the applicant's contribution","Invalid research role/scope")
-            require(e["communication_artifacts"]=={"written":"Short methods summary of the recorded work","oral":"Briefing to the supervisor and peer reviewers"},"Unsupported communication source")
+                require(e["role"]=="Student research assistant" and e["team_size"] is None,"Invalid research role")
         require(all(a["end"]<=b["start"] for a,b in zip(research,research[1:])),"Research appointments overlap")
         for m in range(month_index(degrees[0]["start"]),month_index(f["record_as_of"][:7])):
             require(sum(e["hours_per_week"] for e in entries if month_index(e["start"])<=m<month_index(e["end"]))<=30,"Excessive concurrent workload")
@@ -118,8 +117,9 @@ def validate_facts(f,config):
         require(set(f["work_evidence"])==set(WORK_EVIDENCE),"Missing work/communication evidence")
         for dimension,evidence in f["work_evidence"].items():
             source=emap[evidence["source_id"]]
-            require(set(evidence)=={"source_id","source","observation"} and evidence["source"]==source_name(source) and evidence["observation"] in WORK_EVIDENCE[dimension],"Unsupported work observation")
-        require(set(f["research_interest"])=={"statement"} and f["research_interest"]["statement"] in INTEREST,"Unsupported research-interest evidence")
+            require(evidence["source"]==source_name(source),"Unsupported work observation source")
+        from .records import validate_revision
+        validate_revision(f,config)
     except (KeyError,TypeError,ValueError,IndexError) as exc:
         return [str(exc) or "Missing linked evidence"]
     return []
@@ -134,8 +134,8 @@ def evidence_dimensions(f):
     technical={domain:0 for domain in DOMAINS}
     for e in f["projects"]+f["research_experience"]:
         for domain,evidence in e["technical_evidence"].items():technical[domain]=max(technical[domain],technical_level(domain,e["family"],evidence))
-    work={k:WORK_EVIDENCE[k].index(v["observation"]) for k,v in f["work_evidence"].items()}
-    return {"academic":academic,**technical,**work,"research_interest":INTEREST.index(f["research_interest"]["statement"])}
+    work={k:v["rating"] for k,v in f["work_evidence"].items()}
+    return {"academic":academic,**technical,**work,"research_interest":f["research_interest"]["category"]}
 
 
 def tier_from_dimensions(d):
@@ -207,6 +207,8 @@ def make_facts(config,seed,index):
     levels.update(written_communication=pair["written"],oral_communication=pair["oral"])
     evidence={k:{"source_id":latest["id"],"source":source_name(latest),"observation":WORK_EVIDENCE[k][levels[k]]} for k in WORK_EVIDENCE}
     f={"applicant_id":f"RA-v2-{seed}-{index+1:05d}","review_month":config["review_month"],"record_as_of":config["record_as_of"],"education":education,"undergraduate_gpa":gpa,"gpa_scale":4.0,"coursework":courses,"technical_skills":sorted({t for e in projects+research for bundle in e["technical_evidence"].values() for t in bundle["tools"]}),"projects":projects,"research_experience":research,"work_evidence":evidence,"research_interest":{"statement":stream(seed,index,"interest").choices(INTEREST,config["interest_probabilities"])[0]}}
+    from .records import revise_facts
+    revise_facts(f,config,seed,index,academic)
     return f,academic
 
 

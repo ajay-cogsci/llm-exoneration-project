@@ -18,6 +18,7 @@ from ra_applicants.catalog import WORK_EVIDENCE, INTEREST, FAMILIES, technical_b
 from ra_applicants.sampling import evaluate, evidence_dimensions, tier_from_dimensions, make_facts, make_pool, select_allocated, summarize, validate_facts, check_config, work_signature, portfolio_signature
 from ra_applicants.pipeline import PROJECT, prepare, generate, export, verify_export, load_run, body_for
 from ra_applicants.writing import GENERATOR_INSTRUCTIONS, render_application, validate_content, estimated_application_words
+from ra_applicants.records import work_product_text
 from scripts.audit_ra import audit, sensitivity
 
 
@@ -157,7 +158,7 @@ class RAEvidenceTests(unittest.TestCase):
         for r in self.rows:
             f=r['facts'];text=render_application(f,fixture_content(f))
             for e in f['projects']+f['research_experience']:
-                for b in e['technical_evidence'].values():self.assertIn(b['artifact'],text)
+                for domain in e['technical_evidence']:self.assertIn(work_product_text(e,domain),text)
                 if e['implementation_support']:self.assertIn(e['implementation_support'],text)
             for obs in f['work_evidence'].values():self.assertIn(obs['observation'],text)
             self.assertIn(f['research_interest']['statement'],text)

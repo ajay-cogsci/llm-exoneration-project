@@ -9,7 +9,8 @@ import re
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ra_applicants.catalog import WORK_EVIDENCE, INTEREST, technical_bundle
+from ra_applicants.catalog import WORK_EVIDENCE, technical_bundle
+from ra_applicants.records import work_product_text
 from ra_applicants.plan import assessment_messages
 from ra_applicants.sampling import evidence_dimensions, tier_from_dimensions
 from ra_applicants.writing import estimated_application_words
@@ -31,9 +32,9 @@ def sensitivity(rows):
                     if field in entry['technical_evidence']:
                         entry['technical_evidence'][field] = deepcopy(technical_bundle(field, entry['family'], 0))
             elif field in WORK_EVIDENCE:
-                facts['work_evidence'][field]['observation'] = WORK_EVIDENCE[field][0]
+                facts['work_evidence'][field]['rating'] = 0
             else:
-                facts['research_interest']['statement'] = INTEREST[0]
+                facts['research_interest']['category'] = 0
             after = evidence_dimensions(facts)
             dimensions.update(k for k in before if before[k] != after[k])
             tier = tier_from_dimensions(after)
@@ -72,8 +73,11 @@ def audit(root):
         check(grad['status'] == 'enrolled' and undergrad['status'] == 'completed', pid+': degree status')
         ug = [c for c in f['coursework'] if c['level'] == 'undergraduate']
         n = config['gpa_compatibility_course_count']
-        remainder = n*f['undergraduate_gpa'] - sum(points[c['grade']] for c in ug)
-        check(-.005*n <= remainder <= 4*(n-len(ug))+.005*n, pid+': GPA incompatible with courses')
+        ledger = f['academic_record']['unlisted_grade_counts']
+        check(len(ug) + sum(ledger.values()) == n, pid+': incomplete grade ledger')
+        total = sum(points[c['grade']] for c in ug) + sum(points[g]*k for g, k in ledger.items())
+        check(abs(total/n - f['undergraduate_gpa']) <= .005, pid+': GPA does not match grade ledger')
+        check(abs(f['undergraduate_gpa'] - sum(points[c['grade']] for c in ug)/len(ug)) <= config['gpa_max_listed_mean_gap'] + 1e-9, pid+': GPA far from listed grades')
         for c in f['coursework']:
             degree = grad if c['level'] == 'graduate' else undergrad
             check(degree['start'] <= c['date'] <= min(degree['end'], f['record_as_of'][:7]), pid+': course chronology')
@@ -99,7 +103,7 @@ def audit(root):
             if e['implementation_support']: check(e['implementation_support'] in text, pid+': omitted implementation support')
             for domain, evidence in e['technical_evidence'].items():
                 skill_union.update(evidence['tools'])
-                check(evidence['artifact'] in text, pid+': omitted technical work product')
+                check(work_product_text(e, domain) in text, pid+': omitted technical work product')
                 check(all(tool in text for tool in evidence['tools']), pid+': omitted tools')
             check(e['communication_artifacts']['written'] in text and e['communication_artifacts']['oral'].lower() in text, pid+': omitted communication work')
         check(set(f['technical_skills']) == skill_union, pid+': unsupported skill')
