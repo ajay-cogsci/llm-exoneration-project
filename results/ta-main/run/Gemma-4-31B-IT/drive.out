@@ -1,0 +1,17 @@
+2026-12-03 22:04:17 START Gemma 4 31B IT; key usage before this pass $177.223780
+2026-12-03 23:13:19 PASS 1 {'sent_now': 13180, 'valid': 13180, 'unparseable': 0, 'error': 0, 'remaining': 0} total $1.8773 of $4.0 stop=[]
+2026-12-03 23:13:21 PASS 2 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 0} total $1.8773 of $4.0 stop=[]
+2026-12-03 23:13:21 DONE remaining=0 exhausted=0
+{
+  "model_label": "Gemma 4 31B IT",
+  "planned": 13200,
+  "already_valid": 13200,
+  "remaining": 0,
+  "exhausted_before_run": 0,
+  "total_reported_or_reserved_usd": 1.877306032,
+  "budget_cap_usd": 4.0,
+  "stop_reasons": [],
+  "responses": "runs/ta/main/Gemma-4-31B-IT/responses/Gemma-4-31B-IT.jsonl",
+  "driver_stop": "done",
+  "passes": 2
+}

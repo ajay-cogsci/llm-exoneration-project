@@ -1,0 +1,17 @@
+2026-12-03 22:04:17 START Gemini 3.8 Flash; key usage before this pass $177.223780
+2026-12-03 23:29:32 PASS 1 {'sent_now': 13180, 'valid': 13180, 'unparseable': 0, 'error': 0, 'remaining': 0} total $38.3950 of $55.0 stop=[]
+2026-12-03 23:29:34 PASS 2 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 0} total $38.3950 of $55.0 stop=[]
+2026-12-03 23:29:35 DONE remaining=0 exhausted=0
+{
+  "model_label": "Gemini 3.8 Flash",
+  "planned": 13200,
+  "already_valid": 13200,
+  "remaining": 0,
+  "exhausted_before_run": 0,
+  "total_reported_or_reserved_usd": 38.39497575,
+  "budget_cap_usd": 55.0,
+  "stop_reasons": [],
+  "responses": "runs/ta/main/Gemini-3.8-Flash/responses/Gemini-3.8-Flash.jsonl",
+  "driver_stop": "done",
+  "passes": 2
+}
