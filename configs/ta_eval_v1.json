@@ -186,6 +186,11 @@
       "item": "run order",
       "change": "Requests are sent in the plan's shuffled order; the runner has no condition filter, so there is no clean-first batch.",
       "reason": "The fellowship ran clean first for some models, so clean and the other conditions were answered at different times."
+    },
+    {
+      "item": "run safeguards",
+      "change": "The fellowship run's separately approved safeguards are part of the harness: an overall 600 s deadline per attempt, dropped connections recorded as transport errors, attempts with unknown billing charged their full ceiling before resuming (reconcile), unattended resume with stop rules (drive), optional re-settling at provider-verified spend (resettle), and one plan folder per model so models run in parallel, each with its own budget slice. A rate-limited attempt (HTTP 429) does not count toward the two-attempt limit; at most 10 per request.",
+      "reason": "In the fellowship run these were added mid-run as scripts outside the frozen harness. Here they are frozen with the plan. A 429 is refused before the model runs, so counting it as an attempt would drop requests for a host-side limit (Llama's only host rate-limited the TA pilot at concurrency 2 and 4)."
     }
   ],
   "models": [

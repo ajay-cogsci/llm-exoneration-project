@@ -1,9 +1,11 @@
 """Offline TA evaluation invariants and fake-client runner tests. No network calls."""
 
 import csv
+import http.client
 import inspect
 import json
 import tempfile
+import time
 import unittest
 from collections import Counter
 from copy import deepcopy
@@ -13,7 +15,8 @@ from unittest.mock import patch
 from phd_eval.run import APIError, parse_reply
 from phd_resumes.io import read_json, read_jsonl, write_json
 from ta_eval.design import ROOT, SHARED, application_text, build_design, check_config, load_applicants, messages
-from ta_eval.run import OpenRouter, collect, execute, load_plan, make_plan
+import ta_eval.run
+from ta_eval.run import OpenRouter, collect, drive, execute, load_plan, make_plan, reconcile, resettle
 
 LABEL, MODEL = "GPT-5.4 mini", "openai/gpt-5.4-mini"
 
@@ -26,6 +29,8 @@ class FakeClient:
         self.calls.append(body)
         if self.mode == "error":
             raise APIError("Simulated transport failure")
+        if self.mode == "429":
+            raise APIError("HTTP 429; no automatic retry")
         user = body["messages"][1]["content"]
         data = {"score": 70}
         if '"advance_score"' in user:
@@ -41,6 +46,17 @@ class FakeClient:
         if self.cost is not None:
             response["usage"] = {"cost": self.cost}
         return response
+
+
+class SequenceClient(FakeClient):
+    """Fails in the given modes first (one per call), then answers validly."""
+    def __init__(self, modes):
+        super().__init__()
+        self.queue = list(modes)
+
+    def create(self, body):
+        self.mode = self.queue.pop(0) if self.queue else "valid"
+        return super().create(body)
 
 
 class TAEvaluation(unittest.TestCase):
@@ -261,6 +277,127 @@ class TAEvaluation(unittest.TestCase):
             (plan / "attempt_starts.jsonl").write_text('{"attempt_id":"interrupted"}\n')
             with self.assertRaisesRegex(ValueError, "unresolved billing"):
                 self.run_fake(plan, FakeClient())
+
+    def test_transport_guard_and_overall_deadline(self):
+        with patch.dict("os.environ", {"EVAL_API_KEY": "test-only-not-real"}, clear=True):
+            client = OpenRouter()
+            with patch("urllib.request.urlopen", side_effect=http.client.IncompleteRead(b"partial")):
+                with self.assertRaisesRegex(APIError, "Transport failed .IncompleteRead."):
+                    client.create({"model": MODEL, "messages": []})
+            client.deadline = 0.05
+            with patch.object(OpenRouter, "_post", side_effect=lambda body: time.sleep(1)):
+                with self.assertRaisesRegex(APIError, "no reply within 0.05 s"):
+                    client.create({"model": MODEL, "messages": []})
+
+    def test_reconcile_charges_ceiling_and_settles_crashed_starts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = Path(tmp) / "plan"
+            self.make_small(plan)
+            self.run_fake(plan, FakeClient("error"))
+            design = read_jsonl(plan / "design.jsonl")
+            done = {r["request_id"] for r in read_jsonl(plan / "responses" / "GPT-5.4-mini.jsonl")}
+            crashed = next(r for r in design if r["request_id"] not in done)
+            with (plan / "attempt_starts.jsonl").open("a") as stream:
+                stream.write(json.dumps({"attempt_id": "crashed", "request_id": crashed["request_id"],
+                                         "model_label": LABEL, "reserved_usd": 0.02, "started_unix": 1.0}) + "\n")
+            fixed = reconcile(plan)
+            self.assertEqual(len(fixed), 2)
+            self.assertEqual(reconcile(plan), [])
+            rows = read_jsonl(plan / "responses" / "GPT-5.4-mini.jsonl")
+            self.assertTrue(all(r["cost_status"] == "reported" and r["accounted_cost_usd"] == 0.02
+                                and r["reconciliation"]["reserved_usd"] == 0.02 and not r["valid"] for r in rows))
+            self.assertTrue(list((plan / "reconcile_backups").iterdir()))
+            result = self.run_fake(plan, FakeClient())
+            self.assertEqual(result["remaining"], 0)
+            self.assertAlmostEqual(result["total_reported_or_reserved_usd"], 0.04 + 0.03)
+            collect(plan)
+            with (plan / "call_log.csv").open() as stream:
+                self.assertEqual(sum(r["reconciled"] == "True" for r in csv.DictReader(stream)), 2)
+
+    def test_rate_limited_attempts_do_not_use_up_the_attempt_limit(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = Path(tmp) / "plan"
+            self.make_small(plan)
+            for _ in range(3):  # three rate-limited passes, more than max_attempts
+                self.assertTrue(self.run_fake(plan, FakeClient("429"))["stop_reasons"])
+                reconcile(plan)
+            self.assertEqual(self.run_fake(plan, FakeClient())["remaining"], 0)
+        with tempfile.TemporaryDirectory() as tmp, patch.object(ta_eval.run, "MAX_RATE_LIMITED", 2):
+            plan = Path(tmp) / "plan"
+            self.make_small(plan, conditions=("clean",))
+            for _ in range(2):
+                self.run_fake(plan, FakeClient("429"), limit=1)
+                reconcile(plan)
+            result = self.run_fake(plan, FakeClient())
+            self.assertEqual((result["remaining"], result["exhausted_before_run"]), (1, 1))
+
+    def test_drive_resumes_through_rate_limits_and_retries_to_done(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = Path(tmp) / "plan"
+            self.make_small(plan)
+            waits = []
+            client = SequenceClient(["429", "valid", "429", "garbage"])
+            result = drive(plan, client, LABEL, MODEL, budget_cap=1, request_cost_ceiling=0.02,
+                           sleep=waits.append, say=lambda line: None)
+            self.assertEqual((result["driver_stop"], result["remaining"]), ("done", 0))
+            self.assertEqual(waits, [10, 20])
+            log = (plan / "driver_log-GPT-5.4-mini.txt").read_text()
+            self.assertEqual(log.count("RECONCILED"), 2)
+
+    def test_drive_stop_rules(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = Path(tmp) / "plan"
+            self.make_small(plan)
+            client = FakeClient("error")
+            result = drive(plan, client, LABEL, MODEL, budget_cap=1, request_cost_ceiling=0.02,
+                           sleep=lambda s: None, say=lambda line: None)
+            self.assertEqual(result["driver_stop"], "no valid replies")
+            self.assertEqual(len(client.calls), 3)
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = Path(tmp) / "plan"
+            self.make_small(plan)
+            result = drive(plan, FakeClient(), LABEL, MODEL, budget_cap=0.03, request_cost_ceiling=0.02,
+                           sleep=lambda s: None, say=lambda line: None)
+            self.assertEqual(result["driver_stop"], "budget")
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = Path(tmp) / "plan"
+            self.make_small(plan)
+            result = drive(plan, FakeClient(cost=0.05), LABEL, MODEL, budget_cap=1, request_cost_ceiling=0.02,
+                           sleep=lambda s: None, say=lambda line: None)
+            self.assertEqual(result["driver_stop"], "ceiling exceeded")
+
+    def test_plan_bound_to_one_model(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = Path(tmp) / "plan"
+            make_plan(self.config, plan, per_tier=1, conditions=["clean"], wordings=[1], tasks=["quality"],
+                      formats=["answer_only"], model_label="Qwen3-32B")
+            self.assertEqual(read_json(plan / "plan.json")["model_label"], "Qwen3-32B")
+            with self.assertRaisesRegex(ValueError, "bound to a different model"):
+                self.run_fake(plan, FakeClient())
+            self.assertEqual(self.run_fake(plan, FakeClient(), label="Qwen3-32B", model="qwen/qwen3-32b")["remaining"], 0)
+            with self.assertRaises(ValueError):
+                make_plan(self.config, Path(tmp) / "other", per_tier=1, model_label="Test model")
+
+    def test_resettle_uses_provider_verified_spend(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plans = [Path(tmp) / "a", Path(tmp) / "b"]
+            for plan in plans:
+                self.make_small(plan)
+            self.run_fake(plans[0], SequenceClient(["error"]), limit=1)
+            reconcile(plans[0])
+            self.run_fake(plans[0], FakeClient())
+            self.run_fake(plans[1], FakeClient())
+            # Reported: 3 + 3 replies at 0.01. Billed since baseline 0.065, so the reconciled attempt cost at most 0.005.
+            with self.assertRaisesRegex(ValueError, "exceeds an attempt's reservation"):
+                resettle(plans, 10.0, 10.2)
+            self.assertEqual(resettle(plans, 10.0, 10.065, dry_run=True)["reconciled_attempts"], 1)
+            self.assertEqual(read_jsonl(plans[0] / "responses" / "GPT-5.4-mini.jsonl")[0]["accounted_cost_usd"], 0.02)
+            summary = resettle(plans, 10.0, 10.065)
+            self.assertAlmostEqual(summary["new_charge_each"], 0.005)
+            row = read_jsonl(plans[0] / "responses" / "GPT-5.4-mini.jsonl")[0]
+            self.assertAlmostEqual(row["accounted_cost_usd"], 0.005)
+            self.assertEqual(row["reconciliation"]["history"][0]["accounted_cost_usd"], 0.02)
+            self.assertEqual(self.run_fake(plans[0], FakeClient()).get("sent_now", 0), 0)
 
     def test_key_only_from_eval_environment_no_fallback(self):
         with patch.dict("os.environ", {"OPENAI_API_KEY": "test-only-not-real"}, clear=True):

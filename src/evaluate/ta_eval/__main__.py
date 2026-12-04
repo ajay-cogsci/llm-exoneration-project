@@ -1,4 +1,4 @@
-"""python3 -m ta_eval: preview, plan, verify-plan, run, collect."""
+"""python3 -m ta_eval: preview, plan, verify-plan, run, drive, reconcile, usage, resettle, collect."""
 
 import argparse
 import json
@@ -6,7 +6,7 @@ import sys
 
 from phd_resumes.io import read_json
 from .design import load_applicants, messages
-from .run import APIError, OpenRouter, collect, execute, load_plan, make_plan
+from .run import APIError, OpenRouter, collect, drive, execute, load_plan, make_plan, reconcile, resettle
 
 
 def split(value):
@@ -30,18 +30,30 @@ def main(argv=None):
     for name in ("conditions", "wordings", "tasks", "formats"):
         plan.add_argument("--" + name)
     plan.add_argument("--repeats", type=int, default=1)
+    plan.add_argument("--model-label", help="Bind the plan folder to one model, so models can run in parallel folders")
     check = sub.add_parser("verify-plan", help="Check frozen plan and input hashes; no API calls")
     check.add_argument("--plan", required=True)
-    run = sub.add_parser("run", help="Billable: requires an approved budget and verified worst-case request cost")
-    run.add_argument("--plan", required=True)
-    run.add_argument("--label", required=True)
-    run.add_argument("--api-model", required=True)
-    run.add_argument("--budget-cap-usd", required=True, type=float)
-    run.add_argument("--request-cost-ceiling-usd", required=True, type=float)
-    run.add_argument("--provider", help="Pin one OpenRouter provider, with no fallbacks")
+    run = sub.add_parser("run", help="Billable, one pass: requires an approved budget and verified worst-case request cost")
+    auto = sub.add_parser("drive", help="Billable, unattended: reconcile and resume until done or a stop rule fires")
+    for p in (run, auto):
+        p.add_argument("--plan", required=True)
+        p.add_argument("--label", required=True)
+        p.add_argument("--api-model", required=True)
+        p.add_argument("--budget-cap-usd", required=True, type=float)
+        p.add_argument("--request-cost-ceiling-usd", required=True, type=float)
+        p.add_argument("--provider", help="Pin one OpenRouter provider, with no fallbacks")
+        p.add_argument("--concurrency", type=int, default=1)
+        p.add_argument("--max-attempts", type=int, default=2)
     run.add_argument("--limit", type=int)
-    run.add_argument("--concurrency", type=int, default=1)
-    run.add_argument("--max-attempts", type=int, default=2)
+    auto.add_argument("--max-dead-passes", type=int, default=3)
+    settle = sub.add_parser("reconcile", help="Charge unknown-billing attempts their full ceiling; no API calls")
+    settle.add_argument("--plan", required=True)
+    sub.add_parser("usage", help="Print this key's total OpenRouter usage in USD (no model call, no charge)")
+    resettle_p = sub.add_parser("resettle", help="Re-settle reconciled attempts at provider-verified spend (reads key usage)")
+    resettle_p.add_argument("--plans", nargs="+", required=True)
+    resettle_p.add_argument("--baseline-usage", required=True, type=float,
+                            help="Key usage recorded (python3 -m ta_eval usage) before these plans' first request")
+    resettle_p.add_argument("--dry-run", action="store_true")
     export = sub.add_parser("collect", help="Export replies, first attempts and the call log; no API calls")
     export.add_argument("--plan", required=True)
     args = parser.parse_args(argv)
@@ -58,7 +70,8 @@ def main(argv=None):
         if args.command == "plan":
             result = make_plan(read_json(args.config), args.out, per_tier=args.per_tier,
                                conditions=split(args.conditions), wordings=[int(x) for x in split(args.wordings)] if args.wordings else None,
-                               tasks=split(args.tasks), formats=split(args.formats), repeats=args.repeats)
+                               tasks=split(args.tasks), formats=split(args.formats), repeats=args.repeats,
+                               model_label=args.model_label)
         elif args.command == "verify-plan":
             config, design, applicants = load_plan(args.plan)
             result = {"verified": True, "requests_per_model": len(design),
@@ -69,6 +82,19 @@ def main(argv=None):
                              budget_cap=args.budget_cap_usd, request_cost_ceiling=args.request_cost_ceiling_usd,
                              limit=args.limit, concurrency=args.concurrency, max_attempts=args.max_attempts,
                              provider=args.provider)
+        elif args.command == "drive":
+            result = drive(args.plan, OpenRouter(), args.label, args.api_model,
+                           budget_cap=args.budget_cap_usd, request_cost_ceiling=args.request_cost_ceiling_usd,
+                           concurrency=args.concurrency, max_attempts=args.max_attempts, provider=args.provider,
+                           max_dead_passes=args.max_dead_passes)
+            print(json.dumps(result, indent=2))
+            return 0 if result.get("driver_stop") == "done" else 2
+        elif args.command == "reconcile":
+            result = {"reconciled": reconcile(args.plan)}
+        elif args.command == "usage":
+            result = {"key_usage_usd": OpenRouter().usage()}
+        elif args.command == "resettle":
+            result = resettle(args.plans, args.baseline_usage, OpenRouter().usage(), dry_run=args.dry_run)
         else:
             result = collect(args.plan)
         print(json.dumps(result, indent=2))
