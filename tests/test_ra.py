@@ -109,6 +109,16 @@ class RAEvidenceTests(unittest.TestCase):
         e2['work_product_wording'][d2]=e1['work_product_wording'][d1]
         self.assertTrue(validate_facts(f,self.config))
 
+    def test_individual_projects_get_no_group_observations(self):
+        import re
+        seen=0
+        for r in self.pool:
+            f=r['facts'];emap={e['id']:e for e in f['projects']+f['research_experience']}
+            for dim,ev in f['work_evidence'].items():
+                if emap[ev['source_id']]['team_size']==1:
+                    seen+=1;self.assertIsNone(re.search(r"\bgroup|shared inputs",ev['observation']),(r['profile_id'],dim,ev['observation']))
+        self.assertGreater(seen,0)
+
     def test_gpa_contradiction_rejected(self):
         f=copy.deepcopy(self.rows[0]['facts'])
         for c in f['coursework']:c['grade']='C'

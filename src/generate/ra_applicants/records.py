@@ -174,8 +174,54 @@ WORK_TEMPLATES = {
 }
 
 
+# An individual project has no group, so wordings that assume one are replaced by wordings about
+# the supervisor and peer reviewers. Same dimension, rating and variant index; text only.
+INDIVIDUAL_PROJECT_WORDING = {
+    "teamwork": (
+        (
+            "Shared the assigned files for {focus} with the supervisor, but needed prompts to explain changes that affected the review.",
+            "Passed on files for {focus} when asked, but changes were not always explained before review meetings.",
+            "Submitted files for {focus}, though the supervisor sometimes learned of changes only after asking.",
+            "Needed reminders to tell the supervisor when work on {focus} changed the agreed inputs.",
+        ),
+        (
+            "Shared progress and files on {focus} with the supervisor and incorporated the agreed revisions.",
+            "Kept the supervisor informed about {focus} and made the revisions agreed in review.",
+            "Posted updates and files for {focus} as agreed and acted on comments from the supervisor and peer reviewers.",
+            "Took part in peer review of {focus}, sharing progress regularly and adopting the agreed changes.",
+        ),
+        (
+            "Prepared {focus} for peer review and explained each change so reviewers could check and reuse the work.",
+            "Organized peer review of {focus} and explained each change so others could build on it.",
+            "Explained how changes to {focus} affected the agreed inputs, so the supervisor and peer reviewers could check the work quickly.",
+            "Gave useful feedback in peer review sessions and explained changes to {focus} clearly before they were accepted.",
+        ),
+    ),
+    "organization": {
+        "Folder names and handoff notes for {focus} needed clarification before the group could follow the workflow.":
+            "Folder names and handoff notes for {focus} needed clarification before the supervisor could follow the workflow.",
+        "Files for {focus} were hard to navigate, and the group asked for clearer handoff notes.":
+            "Files for {focus} were hard to navigate, and the supervisor asked for clearer handoff notes.",
+        "Handoff notes on {focus} were incomplete, and the workflow had to be explained before others could use it.":
+            "Handoff notes on {focus} were incomplete, and the workflow had to be explained before the supervisor could use it.",
+    },
+    "oral_communication": {
+        "The {talk} covering {focus} was clear and answered the group's routine questions.":
+            "The {talk} covering {focus} was clear and answered routine questions.",
+    },
+}
+
+
+def observation_template(dimension, rating, variant, source):
+    template = WORK_TEMPLATES[dimension][rating][variant]
+    if source.get("team_size") == 1 and dimension in INDIVIDUAL_PROJECT_WORDING:
+        individual = INDIVIDUAL_PROJECT_WORDING[dimension]
+        template = individual[rating][variant] if isinstance(individual, tuple) else individual.get(template, template)
+    return template
+
+
 def observation_text(dimension, evidence, source):
-    template = WORK_TEMPLATES[dimension][evidence["rating"]][evidence["wording_variant"]]
+    template = observation_template(dimension, evidence["rating"], evidence["wording_variant"], source)
     text = template.format(
         focus=evidence["focus"],
         doc=output_noun(WRITTEN_OUTPUTS, source["communication_artifacts"]["written"]),
