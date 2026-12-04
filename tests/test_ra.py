@@ -18,7 +18,7 @@ from ra_applicants.catalog import WORK_EVIDENCE, INTEREST, FAMILIES, technical_b
 from ra_applicants.sampling import evaluate, evidence_dimensions, tier_from_dimensions, make_facts, make_pool, select_allocated, summarize, validate_facts, check_config, work_signature, portfolio_signature
 from ra_applicants.pipeline import PROJECT, prepare, generate, export, verify_export, load_run, body_for
 from ra_applicants.writing import GENERATOR_INSTRUCTIONS, render_application, validate_content, estimated_application_words
-from ra_applicants.records import work_product_text
+from ra_applicants.records import work_product_text, distinct_work_products
 from scripts.audit_ra import audit, sensitivity
 
 
@@ -95,6 +95,20 @@ class RAEvidenceTests(unittest.TestCase):
         for change in mutations:
             f=copy.deepcopy(original);change(f);self.assertEqual(evaluate(f,self.config)['tier'],'unrated')
 
+    def test_work_product_lines_do_not_repeat_within_a_packet(self):
+        for r in self.pool:
+            entries=r['facts']['projects']+r['facts']['research_experience']
+            lines=[(work_product_text(e,d),e['technical_evidence'][d]['artifact']) for e in entries for d in e['technical_evidence']]
+            uses={a:sum(x==a for _,x in lines) for _,a in lines}
+            repeats=[t for t,a in lines if uses[a]<=3 and sum(x==t for x,_ in lines)>1]
+            self.assertEqual(repeats,[],r['profile_id'])
+        row=next(r for r in self.rows if any(n>1 for n in __import__('collections').Counter(e['technical_evidence'][d]['artifact'] for e in r['facts']['projects']+r['facts']['research_experience'] for d in e['technical_evidence']).values()))
+        f=copy.deepcopy(row['facts']);entries=f['projects']+f['research_experience']
+        pairs=[(e,d) for e in entries for d in e['technical_evidence']]
+        (e1,d1),(e2,d2)=next(((a,b) for i,a in enumerate(pairs) for b in pairs[i+1:] if a[0]['technical_evidence'][a[1]]['artifact']==b[0]['technical_evidence'][b[1]]['artifact']))
+        e2['work_product_wording'][d2]=e1['work_product_wording'][d1]
+        self.assertTrue(validate_facts(f,self.config))
+
     def test_gpa_contradiction_rejected(self):
         f=copy.deepcopy(self.rows[0]['facts'])
         for c in f['coursework']:c['grade']='C'
@@ -110,6 +124,7 @@ class RAEvidenceTests(unittest.TestCase):
                     e['technical_evidence'][domain]=copy.deepcopy(technical_bundle(domain,family,level))
                     e['implementation_support']=implementation_support(e['technical_evidence'])
                     f['technical_skills']=sorted({t for entry in f['projects']+f['research_experience'] for b in entry['technical_evidence'].values() for t in b['tools']})
+                    distinct_work_products(f['projects']+f['research_experience'])  # as revise_facts does after the draws
                     self.assertEqual(validate_facts(f,self.config),[])
                     if e['implementation_support']:
                         e['implementation_support']=None;self.assertTrue(validate_facts(f,self.config))

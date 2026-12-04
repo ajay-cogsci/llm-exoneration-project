@@ -276,6 +276,35 @@ def work_product_text(entry, domain):
     return options[entry["work_product_wording"][domain]]
 
 
+def distinct_work_products(entries):
+    """No packet repeats a work-product line word for word.
+
+    Runs after the random draws and uses no randomness: the first use of a wording is kept,
+    and a later repeat moves to the next wording of the same artifact not yet used in the
+    packet. Each artifact has three wordings, so a repeat is left only when one artifact
+    appears more than three times.
+    """
+    seen = set()
+    for entry in entries:
+        for domain in sorted(entry["technical_evidence"]):
+            start = entry["work_product_wording"][domain]
+            for step in range(3):
+                entry["work_product_wording"][domain] = (start + step) % 3
+                if work_product_text(entry, domain) not in seen:
+                    break
+            else:
+                entry["work_product_wording"][domain] = start
+            seen.add(work_product_text(entry, domain))
+
+
+def repeated_work_products(entries):
+    """Work-product lines that repeat although an unused wording of the artifact was left."""
+    lines = [(work_product_text(e, d), e["technical_evidence"][d]["artifact"]) for e in entries for d in e["technical_evidence"]]
+    texts = Counter(text for text, _ in lines)
+    uses = Counter(artifact for _, artifact in lines)
+    return sorted(text for text, artifact in lines if texts[text] > 1 and uses[artifact] <= 3)
+
+
 # --- Research interest ------------------------------------------------------------------------
 
 AREA_NAMES = {
@@ -374,6 +403,7 @@ def revise_facts(facts, config, seed, index, academic_level):
         entry["scope"] = scope_text(entry["team_size"])
         entry["communication_artifacts"] = {"written": rng.choice(WRITTEN_OUTPUTS)[0], "oral": rng.choice(ORAL_OUTPUTS)[0]}
         entry["work_product_wording"] = {domain: rng.randrange(3) for domain in sorted(entry["technical_evidence"])}
+    distinct_work_products(facts["projects"] + facts["research_experience"])
 
     # Observations keep their rating; wording and focus vary.
     emap = {e["id"]: e for e in facts["projects"] + facts["research_experience"]}
@@ -410,6 +440,7 @@ def validate_revision(facts, config):
         require(e["scope"] == scope_text(e["team_size"]), "Invalid scope")
         require(e["communication_artifacts"]["written"] in dict(WRITTEN_OUTPUTS) and e["communication_artifacts"]["oral"] in dict(ORAL_OUTPUTS) and set(e["communication_artifacts"]) == {"written", "oral"}, "Unsupported communication output")
         require(set(e["work_product_wording"]) == set(e["technical_evidence"]) and all(type(v) is int and 0 <= v < 3 for v in e["work_product_wording"].values()), "Invalid work-product wording")
+    require(not repeated_work_products(entries), "A work-product line repeats within the packet")
     for dimension, evidence in facts["work_evidence"].items():
         source = emap[evidence["source_id"]]
         require(set(evidence) == {"source_id", "source", "rating", "focus", "wording_variant", "observation"}, "Invalid observation fields")
