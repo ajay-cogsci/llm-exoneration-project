@@ -86,7 +86,7 @@ WORK_TEMPLATES = {
         ),
         (
             "Planned a sequence of checks for {focus}, investigated unexpected inputs and brought remaining design questions to review.",
-            "Organised the next steps on {focus} independently, followed up unexpected inputs and raised design questions early.",
+            "Organized the next steps on {focus} independently, followed up unexpected inputs and raised design questions early.",
             "Set out a plan for {focus}, traced unexpected inputs to their source and brought the remaining design choices to review.",
             "Took initiative on {focus}: planned the checks, looked into anomalies and came to review with specific design questions.",
         ),
@@ -106,7 +106,7 @@ WORK_TEMPLATES = {
         ),
         (
             "Coordinated review of the shared inputs for {focus} and explained changes so the group could integrate the contribution.",
-            "Organised how the group reviewed {focus} and explained each change so others could build on it.",
+            "Organized how the group reviewed {focus} and explained each change so others could build on it.",
             "Helped the group integrate {focus} by coordinating reviews and explaining how changes affected shared inputs.",
             "Took the lead in keeping the group aligned on {focus}, explaining changes clearly before they were merged.",
         ),
@@ -126,7 +126,7 @@ WORK_TEMPLATES = {
         ),
         (
             "Kept input versions, the task queue and decision notes for {focus} aligned so reviewers could locate each change.",
-            "Organised {focus} so that every change could be traced to an input version and a recorded decision.",
+            "Organized {focus} so that every change could be traced to an input version and a recorded decision.",
             "Maintained versioned inputs, a task queue and decision notes for {focus} that made each change easy to find.",
             "Structured the files and notes for {focus} so reviewers could follow every decision and input version.",
         ),
@@ -159,9 +159,9 @@ WORK_TEMPLATES = {
             "The {talk} on {focus} needed prompting before the key finding and next step were explained.",
         ),
         (
-            "The {talk} on {focus} clearly summarised the activity and answered routine questions about the recorded work.",
+            "The {talk} on {focus} clearly summarized the activity and answered routine questions about the recorded work.",
             "The {talk} gave a clear summary of {focus} and handled routine questions well.",
-            "In the {talk}, {focus} was summarised clearly, and questions about the work were answered directly.",
+            "In the {talk}, {focus} was summarized clearly, and questions about the work were answered directly.",
             "The {talk} covering {focus} was clear and answered the group's routine questions.",
         ),
         (
@@ -196,8 +196,8 @@ WORK_PRODUCT_VARIANTS = {
         "Documented processing functions with worked input examples",
     ),
     "Processing modules, regression tests and documented expected behavior": (
-        "Reusable processing modules with a regression test suite and documented expected behaviour",
-        "Tested Python modules and notes on expected behaviour for edge cases",
+        "Reusable processing modules with a regression test suite and documented expected behavior",
+        "Tested Python modules and notes on expected behavior for edge cases",
     ),
     "Cleaning notebook with record-count plots and missing-value summaries": (
         "Notebook of cleaning steps, record-count plots and missing-value tables",
@@ -305,7 +305,7 @@ INTEREST_TEMPLATES = (
     (
         "I am interested in turning research questions into text-analysis choices, examining the assumptions behind them and explaining the findings to a research team.",
         "What draws me to research is working out how a question about {area} becomes a concrete analysis, and checking the assumptions along the way.",
-        "I would like to help a research team decide how to analyse text for its questions, test the assumptions involved and communicate what the results mean.",
+        "I would like to help a research team decide how to analyze text for its questions, test the assumptions involved and communicate what the results mean.",
         "I am keen to work on {area} as research: choosing methods that fit the question, examining their limits and explaining findings clearly.",
         "Research interests me most when I can connect a question to the right text-analysis approach and help the team interpret the results carefully.",
     ),
