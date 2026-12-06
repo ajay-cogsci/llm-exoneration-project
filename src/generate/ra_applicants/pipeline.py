@@ -45,7 +45,7 @@ def prepare(config, root):
     for package in ("ra_applicants", "phd_resumes"):
         snapshot = root / "implementation" / package
         snapshot.mkdir(parents=True)
-        for path in (PROJECT / package).glob("*.py"):
+        for path in (PROJECT / "src" / "generate" / package).glob("*.py"):
             shutil.copyfile(path, snapshot / path.name)
     report = {"pool": summarize(pool), "selected": summarize(rows), "api_calls": 0, "parameter_status": config["parameter_status"]}
     write_json(root / "sampling_report.json", report)
@@ -262,7 +262,7 @@ not substitute automatically for NLP experience. Communication, independence,
 teamwork, organization and interest each have separate evidence. Designated mixed
 profiles follow the allocation above; other applicants can naturally have uneven evidence too.
 
-Version 2 offers SQL and pandas data-analysis routes with equivalent evidence
+SQL and pandas data-analysis routes are offered with equivalent evidence
 ratings. Duplicate-work checks compare actual inputs, materials, tasks, tools
 and outputs regardless of category names. Academic records vary by subject,
 title and plausible completed term; these are selected courses, not full transcripts.

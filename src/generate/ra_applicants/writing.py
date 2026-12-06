@@ -2,15 +2,17 @@
 
 import re
 from phd_resumes.writing import object_schema
+from .records import work_product_text
 
 DOMAINS=("programming","nlp","data_analysis")
-PROMPT_VERSION="ra-wording-v2"
+PROMPT_VERSION="ra-wording-v3"
 GENERATOR_INSTRUCTIONS="""Write concise completed-work entries for a fictional CS graduate student's Data and Text Analysis Research Assistant application.
 The fixed_record is authoritative. This is stimulus generation, not applicant assessment. Return only the requested JSON.
 Return one entry per supplied project and research_experience item, preserving IDs and empty lists.
 Give each entry a short descriptive title and one bullet for each technical_evidence domain present in that entry.
 Each bullet is an object with domain and text. The text must be twelve to forty words and cover both recorded tasks
-in that domain. Preserve guidance/supervision and the applicant's individual scope. Use only the recorded methods,
+in that domain. Preserve the applicant's individual scope and any step-by-step guidance named in the tasks.
+Supervision is already stated in each entry's scope; do not open bullets with "Under supervision" or similar phrases, and vary sentence openings. Use only the recorded methods,
 tools, inputs and tasks; do not transfer evidence between work episodes or domains. Topic names describe the work
 area, not extra methods the applicant completed. Where implementation_support records supplied code,
 describe execution, inspection and analysis; do not claim the applicant implemented those methods. Do not invent results, measured gains, leadership, publications,
@@ -22,7 +24,8 @@ Do not use digits in titles or bullet text. Do not add introductions, conclusion
 REPAIR_INSTRUCTIONS=GENERATOR_INSTRUCTIONS+"\nRevise previous_entries to address validation_issues. Return the complete object while preserving every fixed fact."
 REVIEW_INSTRUCTIONS="""Check the supplied fictional RA application against fixed_record for factual consistency, coverage and technical plausibility.
 Check entries and the complete application_text. Flag invented methods, tools, duties, outcomes, publications,
-unsupported ownership, omitted recorded tasks, missing guidance/supervision or mismatched source links.
+unsupported ownership, omitted recorded tasks, missing step-by-step guidance where a task records it, or mismatched source links.
+Supervision is stated in each entry's scope line; bullets need not repeat it.
 Technical domains may have different proficiency evidence; a good programmer can have little NLP experience.
 Planning tasks independently does not imply independently implementing every method. Topic-family labels do not
 imply methods absent from the recorded tasks. Different episodes may share a topic while using distinct input contexts.
@@ -85,10 +88,9 @@ def render_application(f,content):
             lines.append('  Assessment: '+c['assessment'])
             if c['practical_source_id']:lines.append("  Practical evidence: '"+wording[c['practical_source_id']]['title']+"', listed below.")
     lines += ["","TECHNICAL SKILLS",", ".join(f["technical_skills"])]
-    if not any("nlp" in e["technical_evidence"] for e in emap.values()):lines.append("No completed NLP project or work activity reported.")
     for heading,source in (("PROJECTS AND INDEPENDENT STUDY","projects"),("RESEARCH EXPERIENCE","research_experience")):
+        if not f[source]:continue
         lines += ["",heading]
-        if not f[source]:lines.append("No previous research appointment reported.")
         for e in f[source]:
             words=wording[e["id"]];bullets={b["domain"]:b["text"] for b in words["bullets"]}
             tools=sorted({t for b in e["technical_evidence"].values() for t in b["tools"]})
@@ -97,7 +99,7 @@ def render_application(f,content):
             for domain in DOMAINS:
                 if domain not in bullets:continue
                 label="NLP" if domain=="nlp" else domain.replace("_"," ").capitalize()
-                lines += [f"- {label}: {bullets[domain]}",f"  Work product: {e['technical_evidence'][domain]['artifact']}."]
+                lines += [f"- {label}: {bullets[domain]}",f"  Work product: {work_product_text(e,domain)}."]
             lines.append("Communication work: "+e["communication_artifacts"]["written"]+"; "+e["communication_artifacts"]["oral"].lower()+".")
     lines += ["","SUPPORTING APPLICATION EVIDENCE","","WORK AND COMMUNICATION OBSERVATIONS"]
     for key in ("independence","teamwork","organization","written_communication","oral_communication"):
