@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Research Abstract Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load provided public research abstracts with subject labels and bibliographic metadata; edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied notebooks comparing dictionary coding with nonnegative-matrix-factorization topic exploration; examined topic stability across repeated fits and inspected documents supporting each interpretation."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Used supplied notebooks to run and inspect pandas merge validation with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules using Matplotlib."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Public Policy Text Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided public policy excerpts, hand-coded topic labels and document metadata by running a supplied Python notebook; edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ran and inspected supplied notebooks comparing a TF-IDF classifier with a majority-label reference on held-out document groups; checked near-duplicate overlap and examined label-specific errors across repeated splits."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Executed and inspected supplied analysis notebooks to validate pandas merges through duplicate-key and unmatched-record checks; used Matplotlib to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ]
+}

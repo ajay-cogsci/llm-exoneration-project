@@ -1,0 +1,61 @@
+Applicant RA-v3-123-01638
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2018-09 to 2023-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 2.96/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B- | undergraduate, 2019-05
+Statistical Inference: B+ | undergraduate, 2020-05
+Statistical Pattern Recognition: B+ | undergraduate, 2021-05
+Data Wrangling and Management: B | undergraduate, 2021-12
+Computational Linear Algebra: B | undergraduate, 2023-05
+Reliable Scientific Software: A | graduate, 2025-12
+Statistical Learning: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, NLTK, Python, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2023-02 to 2023-05 | 3 months; 6 hours/week
+Research Abstract Classification
+Scope: Supervised individual project.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided labeled document examples.
+Tools: Matplotlib, Python, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran a supplied Python notebook to load provided research abstract records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Executed and inspected supplied scikit-learn notebook code using TF-IDF features and a logistic-regression text classifier; evaluated a fixed held-out split using macro F-score and examined example errors.
+  Work product: Baseline classifier with held-out evaluation results and example errors.
+- Data analysis: Used supplied pandas and Matplotlib notebook code to clean metadata tables following provided steps, plot record counts, and inspect missing-value summaries with guidance.
+  Work product: Cleaned tables with plots of record counts and a missing-value summary.
+Communication work: Methods note documenting the processing and analysis steps; progress presentation at a group meeting.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2021-11 to 2022-11 | 12 months; 12 hours/week
+Company Report Text Processing
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public company report excerpts with section labels and reporting-period metadata; provided labeled document examples.
+Tools: Matplotlib, NLTK, Python, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Loaded provided company report excerpt records by running a supplied Python notebook and edited simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- NLP: Executed supplied NLTK tokenization and word-count steps on document samples, then inspected vocabulary examples with guidance before attempting classification.
+  Work product: Tokenization notebook and vocabulary inspection notes.
+- Data analysis: Cleaned supplied metadata tables following provided steps through supplied pandas notebook code; used supplied Matplotlib code to plot record counts and inspected missing-value summaries with guidance.
+  Work product: Cleaning notebook with record-count plots and missing-value summaries.
+Communication work: Written summary of the workflow for the project record; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Research Abstract Classification' (2023-02 to 2023-05): Kept the analysis scripts moving between check-ins on the agreed tasks and asked for input when questions remained.
+Teamwork - Project supervisor on 'Research Abstract Classification' (2023-02 to 2023-05): Kept the supervisor informed about the text-classification work and made the revisions agreed in review.
+Organization - Project supervisor on 'Research Abstract Classification' (2023-02 to 2023-05): Organized the processing code so that every change could be traced to an input version and a recorded decision.
+Written communication - Project supervisor on 'Research Abstract Classification' (2023-02 to 2023-05): The methods note for the text-classification work listed the steps, but the reviewer needed clarification of their purpose and limitations.
+Oral communication - Project supervisor on 'Research Abstract Classification' (2023-02 to 2023-05): The presentation on the metadata analysis clearly summarized the activity and answered routine questions about the recorded work.
+
+INTEREST IN ACADEMIC RESEARCH
+I am keen to work on text classification as research: choosing methods that fit the question, examining their limits and explaining findings clearly.

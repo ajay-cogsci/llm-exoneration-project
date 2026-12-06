@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Organization and Date Extraction",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load the provided records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied notebook code using regular-expression and dictionary rules to extract organization and date spans, then compared extracted spans with provided manually checked examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Wrote SQL queries joining document identifiers to metadata and checked unmatched records; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Public Text Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded the provided records by running a supplied Python notebook and made edits to simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Applied a documented topic dictionary to document samples by executing and inspecting supplied notebook code, and checked dictionary matches against manually reviewed examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to metadata through separately written SQL queries and checked unmatched records; executed and inspected supplied notebooks for group visualizations and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}

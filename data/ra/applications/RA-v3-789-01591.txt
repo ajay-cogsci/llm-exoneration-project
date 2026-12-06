@@ -1,0 +1,74 @@
+Applicant RA-v3-789-01591
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2020-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2024-09 to 2030-09 (enrolled; expected completion)
+Undergraduate GPA: 3.03/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B | undergraduate, 2020-12
+Statistical Inference: B+ | undergraduate, 2020-12
+Data Wrangling and Management: B+ | undergraduate, 2023-05
+Introduction to Machine Learning: B+ | undergraduate, 2024-05
+Introduction to Text Analysis: B- | undergraduate, 2024-05
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Computational Linguistics: B | graduate, 2025-05
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Graduate Data Analysis: C+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, Python, pandas, scikit-learn, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-09 to 2024-05 | 8 months; 8 hours/week
+News Summary Classification
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided labeled document examples.
+Tools: Matplotlib, Python, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran a supplied Python notebook to load the provided news records and edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Executed and inspected supplied scikit-learn notebook code using TF-IDF features and logistic regression; examined fixed held-out evaluation through macro F-score and example errors.
+  Work product: Baseline classifier with held-out evaluation results and example errors.
+- Data analysis: Ran and inspected supplied pandas and Matplotlib notebook code to validate merges through duplicate-key and unmatched-record checks and examine visualized group comparisons under alternative cleaning rules.
+  Work product: Validated pandas merges, sensitivity checks and figures showing the effect of each cleaning rule.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2023-07 to 2024-01 | 6 months; 12 hours/week
+Research Abstract Classification
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided labeled document examples.
+Tools: Matplotlib, Python, pandas, scikit-learn, unittest
+- Programming: Wrote Python functions to parse the provided research abstract records and tested transformations on hand-checked input examples using unittest.
+  Work product: Processing functions with checked examples and usage instructions.
+- NLP: Used TF-IDF features and a logistic-regression classifier in scikit-learn for research abstracts, evaluating a fixed held-out split with macro F-score and example errors.
+  Work product: Classifier notebook, held-out macro F-score results and a set of error examples.
+- Data analysis: Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Merge validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 10 hours/week
+Programming Question Classification
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided labeled document examples.
+Tools: Matplotlib, Python, pandas, scikit-learn, unittest
+- Programming: Developed Python parsing functions for the provided programming question records and used unittest to test transformations on hand-checked input examples.
+  Work product: Parsing functions, hand-checked test examples and short usage notes.
+- NLP: Applied TF-IDF features and a logistic-regression text classifier using scikit-learn, then evaluated a fixed held-out split of programming questions through macro F-score and example errors.
+  Work product: Baseline classifier notebook, held-out evaluation and error examples.
+- Data analysis: Joined document identifiers to post metadata using pandas merges and checked unmatched records; visualized group comparisons with Matplotlib and documented missing-data handling.
+  Work product: Dataframe merge code, checked analysis tables and annotated comparison figures.
+Communication work: Methods note documenting the processing and analysis steps; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Programming Question Classification' (2025-09 to 2025-12): Worked through the planned steps for the data preparation between meetings and raised open questions at the next check-in.
+Teamwork - Research supervisor on 'Programming Question Classification' (2025-09 to 2025-12): Shared progress and files on the data preparation with the review group and incorporated the agreed revisions.
+Organization - Research supervisor on 'Programming Question Classification' (2025-09 to 2025-12): Kept the files for the metadata analysis in order, with dated notes and a list of checks still to do.
+Written communication - Research supervisor on 'Programming Question Classification' (2025-09 to 2025-12): The methods note for the analysis scripts explained why each step was chosen, what it could not show, and how reviewer feedback was addressed.
+Oral communication - Research supervisor on 'Programming Question Classification' (2025-09 to 2025-12): The briefing gave a clear summary of the data preparation and handled routine questions well.
+
+INTEREST IN ACADEMIC RESEARCH
+I am keen to work on text classification as research: choosing methods that fit the question, examining their limits and explaining findings clearly.

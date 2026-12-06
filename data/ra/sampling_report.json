@@ -46,8 +46,8 @@
       "weak": {
         "n": 2085,
         "gpa_range": [
-          2.7,
-          3.97
+          2.32,
+          3.89
         ],
         "first_time_ra": 891,
         "no_completed_nlp_work": 719,
@@ -55,8 +55,8 @@
         "dimensions": {
           "academic": {
             "0": 1025,
-            "1": 964,
-            "2": 96
+            "1": 928,
+            "2": 132
           },
           "programming": {
             "1": 731,
@@ -108,17 +108,17 @@
       "borderline": {
         "n": 3365,
         "gpa_range": [
-          2.7,
-          3.99
+          2.34,
+          3.89
         ],
         "first_time_ra": 1083,
         "no_completed_nlp_work": 467,
         "limited_nlp": 727,
         "dimensions": {
           "academic": {
-            "1": 2524,
+            "1": 2302,
             "0": 438,
-            "2": 403
+            "2": 625
           },
           "programming": {
             "1": 1606,
@@ -170,16 +170,16 @@
       "strong": {
         "n": 550,
         "gpa_range": [
-          2.7,
-          3.97
+          2.43,
+          3.89
         ],
         "first_time_ra": 135,
         "no_completed_nlp_work": 0,
         "limited_nlp": 0,
         "dimensions": {
           "academic": {
-            "1": 434,
-            "2": 116
+            "1": 369,
+            "2": 181
           },
           "programming": {
             "2": 443,
@@ -253,31 +253,31 @@
       "capable_first_time_ra": 2
     },
     "graduate_degrees": {
-      "PhD in Computer Science": 47,
-      "MS in Computer Science": 53
+      "PhD in Computer Science": 44,
+      "MS in Computer Science": 56
     },
     "project_roles": {
-      "Undergraduate course project": 47,
+      "Undergraduate course project": 48,
       "Undergraduate capstone": 35,
       "Undergraduate independent study": 34,
       "Graduate course project": 20
     },
     "project_counts": {
-      "1": 64,
-      "2": 36
+      "1": 63,
+      "2": 37
     },
     "research_counts": {
-      "2": 24,
-      "1": 48,
+      "2": 26,
+      "1": 46,
       "0": 28
     },
     "work_families": {
       "visual_reporting": 40,
-      "text_retrieval": 38,
+      "text_retrieval": 39,
       "corpus_exploration": 37,
-      "entity_extraction": 35,
-      "text_classification": 46,
-      "data_integration": 36
+      "text_classification": 52,
+      "entity_extraction": 32,
+      "data_integration": 35
     },
     "work_observation_sources": {
       "Research supervisor": 46,
@@ -289,37 +289,37 @@
       "weak": {
         "n": 30,
         "gpa_range": [
-          2.72,
-          3.94
+          2.45,
+          3.77
         ],
-        "first_time_ra": 11,
-        "no_completed_nlp_work": 8,
-        "limited_nlp": 14,
+        "first_time_ra": 10,
+        "no_completed_nlp_work": 7,
+        "limited_nlp": 13,
         "dimensions": {
           "academic": {
-            "0": 11,
-            "1": 17,
-            "2": 2
+            "0": 10,
+            "1": 19,
+            "2": 1
           },
           "programming": {
             "2": 7,
-            "0": 13,
-            "1": 10
+            "0": 12,
+            "1": 11
           },
           "nlp": {
-            "1": 9,
-            "0": 14,
+            "1": 10,
+            "0": 13,
             "2": 7
           },
           "data_analysis": {
-            "2": 13,
+            "2": 14,
             "0": 11,
-            "1": 6
+            "1": 5
           },
           "independence": {
             "1": 18,
-            "0": 2,
-            "2": 10
+            "0": 3,
+            "2": 9
           },
           "teamwork": {
             "1": 12,
@@ -337,8 +337,8 @@
             "2": 7
           },
           "oral_communication": {
-            "0": 9,
-            "1": 14,
+            "0": 8,
+            "1": 15,
             "2": 7
           },
           "research_interest": {
@@ -351,16 +351,16 @@
       "borderline": {
         "n": 40,
         "gpa_range": [
-          2.91,
-          3.95
+          2.56,
+          3.86
         ],
         "first_time_ra": 11,
         "no_completed_nlp_work": 7,
         "limited_nlp": 13,
         "dimensions": {
           "academic": {
-            "1": 28,
-            "2": 7,
+            "1": 26,
+            "2": 9,
             "0": 5
           },
           "programming": {
@@ -413,52 +413,52 @@
       "strong": {
         "n": 30,
         "gpa_range": [
-          2.72,
-          3.93
+          2.7,
+          3.83
         ],
-        "first_time_ra": 6,
+        "first_time_ra": 7,
         "no_completed_nlp_work": 0,
         "limited_nlp": 0,
         "dimensions": {
           "academic": {
-            "1": 26,
-            "2": 4
+            "1": 25,
+            "2": 5
           },
           "programming": {
-            "2": 26,
-            "1": 4
+            "2": 27,
+            "1": 3
           },
           "nlp": {
-            "1": 5,
-            "2": 25
+            "2": 25,
+            "1": 5
           },
           "data_analysis": {
-            "2": 21,
-            "1": 9
+            "1": 9,
+            "2": 21
           },
           "independence": {
-            "2": 11,
-            "1": 19
+            "1": 20,
+            "2": 10
           },
           "teamwork": {
-            "1": 15,
-            "2": 15
+            "2": 16,
+            "1": 14
           },
           "organization": {
-            "1": 18,
-            "2": 12
-          },
-          "written_communication": {
-            "2": 9,
-            "1": 21
-          },
-          "oral_communication": {
             "1": 19,
             "2": 11
           },
+          "written_communication": {
+            "1": 22,
+            "2": 8
+          },
+          "oral_communication": {
+            "2": 10,
+            "1": 20
+          },
           "research_interest": {
-            "2": 11,
-            "1": 19
+            "2": 10,
+            "1": 20
           }
         }
       }
@@ -466,19 +466,19 @@
     "course_area_sets": 86,
     "course_title_sets": 99,
     "graduate_course_dates": {
-      "2025-12": 170,
-      "2025-05": 20,
-      "2024-12": 10
+      "2025-12": 175,
+      "2025-05": 16,
+      "2024-12": 9
     },
     "nlp_course_assessments": {
-      "practical": 30,
-      "written": 50
+      "written": 49,
+      "practical": 30
     },
     "no_nlp_course": 34,
     "without_sql_by_tier": {
       "weak": 19,
       "borderline": 18,
-      "strong": 15
+      "strong": 13
     }
   },
   "api_calls": 0,

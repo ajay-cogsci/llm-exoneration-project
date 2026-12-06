@@ -1,0 +1,56 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Product Review Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided product review records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks, and used Matplotlib to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Organization and Date Extraction",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Implemented reusable Python modules for the recorded extraction workflow and wrote pytest regression tests for malformed and edge-case inputs."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared rule-based and pretrained spaCy extraction on held-out annotated research abstract excerpts, checked span precision and recall, and analyzed errors by entity type."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked SQL joins for duplicate keys and unmatched records, then visualized changes in group comparisons under alternative cleaning rules using Matplotlib."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Research Abstract Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed Python functions for parsing the provided research abstract records and tested transformations against hand-checked input examples using unittest."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared dictionary coding with nonnegative-matrix-factorization topic exploration, examined topic stability across repeated fits, and inspected documents supporting each interpretation."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins through duplicate-key and unmatched-record checks, and visualized how alternative cleaning rules changed group comparisons using Matplotlib."
+        }
+      ]
+    }
+  ]
+}

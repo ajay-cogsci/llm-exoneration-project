@@ -1,0 +1,57 @@
+Applicant RA-v3-456-00385
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2018-09 to 2023-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-08 to 2031-08 (enrolled; expected completion)
+Undergraduate GPA: 2.72/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B- | undergraduate, 2019-12
+Statistical Inference: C+ | undergraduate, 2019-12
+Data Management: B | undergraduate, 2021-05
+Natural Language Processing: B- | undergraduate, 2022-05
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Algorithms and Data Structures: B- | undergraduate, 2022-12
+Data Engineering: A- | graduate, 2025-12
+Reliable Scientific Software: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, Python, pandas, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2022-12 to 2023-05 | 5 months; 4 hours/week
+Programming Question Metadata Integration
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas
+Implementation support: Worked from Python notebooks provided for the analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran and inspected a supplied Python notebook to load the provided records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- Data analysis: Using supplied analysis notebooks, validated pandas merges through duplicate-key and unmatched-record checks and inspected Matplotlib visualizations of how group comparisons changed under alternative cleaning rules.
+  Work product: Validated dataframe merges, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Methods note documenting the processing and analysis steps; walkthrough of the workflow for the supervisor.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 12 hours/week
+Policy Document Metadata Integration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas, unittest
+- Programming: Wrote Python functions to parse the provided policy records and tested transformations on hand-checked input examples using unittest.
+  Work product: Documented processing functions with worked input examples.
+- Data analysis: Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Merge validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Methods note documenting the processing and analysis steps; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Policy Document Metadata Integration' (2025-08 to 2025-12): Handled the agreed tasks on the metadata analysis without prompting and saved unresolved points for supervisor review.
+Teamwork - Research supervisor on 'Policy Document Metadata Integration' (2025-08 to 2025-12): Took the lead in keeping the group aligned on the metadata analysis, explaining changes clearly before they were merged.
+Organization - Research supervisor on 'Policy Document Metadata Integration' (2025-08 to 2025-12): Kept input versions, the task queue and decision notes for the metadata analysis aligned so reviewers could locate each change.
+Written communication - Research supervisor on 'Policy Document Metadata Integration' (2025-08 to 2025-12): The methods note for the processing code listed the steps, but the reviewer needed clarification of their purpose and limitations.
+Oral communication - Research supervisor on 'Policy Document Metadata Integration' (2025-08 to 2025-12): The walkthrough on the processing code covered the activity, but follow-up questions were needed to clarify the main result and next step.
+
+INTEREST IN ACADEMIC RESEARCH
+I enjoy the practical side of research and would like to help a group with data preparation and text analysis for integrating document metadata.

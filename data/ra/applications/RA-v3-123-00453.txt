@@ -1,0 +1,46 @@
+Applicant RA-v3-123-00453
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2018-09 to 2023-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-09 to 2030-09 (enrolled; expected completion)
+Undergraduate GPA: 3.49/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Statistical Inference: A- | undergraduate, 2018-12
+Scientific Programming: A- | undergraduate, 2019-12
+Introduction to Machine Learning: B- | undergraduate, 2021-05
+Data Structures and Algorithms: B | undergraduate, 2022-05
+Computational Linear Algebra: B+ | undergraduate, 2023-05
+Graduate Text Mining: A- | graduate, 2025-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Reliable Scientific Software: B+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, NLTK, Python, pandas, pytest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2023-01 to 2023-05 | 4 months; 4 hours/week
+Public Research Abstract Retrieval
+Scope: Supervised individual project.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided query examples and document-relevance judgments.
+Tools: Git, Matplotlib, NLTK, Python, pandas, pytest
+- Programming: Implemented reusable Python modules for the individual project's processing workflow and wrote pytest regression tests for malformed and edge-case inputs.
+  Work product: Processing modules, regression tests and documented expected behavior.
+- NLP: Ran supplied NLTK tokenization steps on the public research abstract collection and inspected query terms and example matches with guidance.
+  Work product: Tokenized collection and notes on inspected query matches.
+- Data analysis: Using pandas and Matplotlib, cleaned supplied bibliographic metadata tables following provided steps, then plotted record counts and inspected missing-value summaries with guidance.
+  Work product: Notebook of cleaning steps, record-count plots and missing-value tables.
+Communication work: Methods note documenting the processing and analysis steps; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Public Research Abstract Retrieval' (2023-01 to 2023-05): Set out a plan for the analysis scripts, traced unexpected inputs to their source and brought the remaining design choices to review.
+Teamwork - Project supervisor on 'Public Research Abstract Retrieval' (2023-01 to 2023-05): Posted updates and files for the metadata analysis as agreed and acted on comments from the supervisor and peer reviewers.
+Organization - Project supervisor on 'Public Research Abstract Retrieval' (2023-01 to 2023-05): Tracked progress on the metadata analysis in dated notes stored with the working files.
+Written communication - Project supervisor on 'Public Research Abstract Retrieval' (2023-01 to 2023-05): The reviewer found the methods note for the processing code hard to follow and requested a clearer account of its purpose and limits.
+Oral communication - Project supervisor on 'Public Research Abstract Retrieval' (2023-01 to 2023-05): The briefing on the analysis scripts needed prompting before the key finding and next step were explained.
+
+INTEREST IN ACADEMIC RESEARCH
+I want to support academic research with careful data preparation and text analysis, and to take part in discussing findings.

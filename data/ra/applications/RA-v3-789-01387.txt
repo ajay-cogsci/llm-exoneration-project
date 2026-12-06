@@ -1,0 +1,45 @@
+Applicant RA-v3-789-01387
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2019-09 to 2024-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.45/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: A- | undergraduate, 2020-12
+Software Engineering: A- | undergraduate, 2021-05
+Statistical Inference: A- | undergraduate, 2021-05
+Data Wrangling and Management: B+ | undergraduate, 2024-05
+Linear Algebra: A- | undergraduate, 2024-05
+Advanced Algorithms: B+ | graduate, 2025-12
+Numerical Linear Algebra: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, Python, SQL, SQLite, pandas, pytest, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2023-11 to 2024-05 | 6 months; 4 hours/week
+Public News Summary Classification
+Scope: Supervised individual project.
+Inputs: public news summaries with topic labels and publication metadata; provided labeled document examples.
+Tools: Git, Matplotlib, Python, SQL, SQLite, pandas, pytest, scikit-learn
+- Programming: Implemented reusable Python modules for the supervised individual project workflow and wrote pytest regression tests for malformed and edge-case inputs.
+  Work product: Reusable processing modules with a regression test suite and documented expected behavior.
+- NLP: Used TF-IDF features and a logistic-regression classifier in scikit-learn for public news summaries with topic labels; evaluated a fixed held-out split using macro F-score and example errors.
+  Work product: Baseline classifier notebook, held-out evaluation and error examples.
+- Data analysis: Validated SQL joins with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules using Matplotlib.
+  Work product: Validated SQL joins, sensitivity checks and figures showing the effect of each cleaning rule.
+Communication work: Methods note documenting the processing and analysis steps; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Public News Summary Classification' (2023-11 to 2024-05): Kept the processing code moving between check-ins on the agreed tasks and asked for input when questions remained.
+Teamwork - Project supervisor on 'Public News Summary Classification' (2023-11 to 2024-05): Took part in peer review of the data preparation, sharing progress regularly and adopting the agreed changes.
+Organization - Project supervisor on 'Public News Summary Classification' (2023-11 to 2024-05): Maintained dated task notes for the analysis scripts and tracked pending checks alongside the working files.
+Written communication - Project supervisor on 'Public News Summary Classification' (2023-11 to 2024-05): The methods note for the data preparation explained the recorded steps and separated observations from interpretations.
+Oral communication - Project supervisor on 'Public News Summary Classification' (2023-11 to 2024-05): The presentation gave a clear summary of the processing code and handled routine questions well.
+
+INTEREST IN ACADEMIC RESEARCH
+I enjoy the practical side of research and would like to help a group with data preparation and text analysis for text classification.

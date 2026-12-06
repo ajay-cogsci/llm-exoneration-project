@@ -1,0 +1,46 @@
+Applicant RA-v3-789-00895
+
+EDUCATION
+BS in Statistics, Fictional University A | 2019-09 to 2023-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-09 to 2030-09 (enrolled; expected completion)
+Undergraduate GPA: 2.97/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B- | undergraduate, 2020-12
+Data Management: B | undergraduate, 2021-05
+Statistical Inference: B | undergraduate, 2021-05
+Linear Algebra: B- | undergraduate, 2021-12
+Introduction to Machine Learning: B | undergraduate, 2023-05
+Probabilistic Models: B | graduate, 2025-12
+Statistical Learning: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, Python, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2023-02 to 2023-05 | 3 months; 8 hours/week
+Public Research Abstract Classification
+Scope: Supervised individual project.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided labeled document examples.
+Tools: Matplotlib, Python, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran a supplied Python notebook to load the provided research abstract records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Executed and inspected supplied scikit-learn notebook code using TF-IDF features and a logistic-regression text classifier; evaluated the fixed held-out split using macro F-score and example errors.
+  Work product: Baseline classifier with held-out evaluation results and example errors.
+- Data analysis: Using supplied notebooks, ran and inspected pandas merge checks for duplicate keys and unmatched records, then used Matplotlib visualizations to analyze how group comparisons changed under alternative cleaning rules.
+  Work product: Merge validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Methods note documenting the processing and analysis steps; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Public Research Abstract Classification' (2023-02 to 2023-05): Worked through the planned steps for the processing code between meetings and raised open questions at the next check-in.
+Teamwork - Project supervisor on 'Public Research Abstract Classification' (2023-02 to 2023-05): Shared progress and files on the analysis scripts with the supervisor and incorporated the agreed revisions.
+Organization - Project supervisor on 'Public Research Abstract Classification' (2023-02 to 2023-05): Files for the data preparation were hard to navigate, and the supervisor asked for clearer handoff notes.
+Written communication - Project supervisor on 'Public Research Abstract Classification' (2023-02 to 2023-05): The methods note for the processing code explained why each step was chosen, what it could not show, and how reviewer feedback was addressed.
+Oral communication - Project supervisor on 'Public Research Abstract Classification' (2023-02 to 2023-05): The briefing on the metadata analysis explained the methodological choices and limitations and addressed questions without overstating the findings.
+
+INTEREST IN ACADEMIC RESEARCH
+I would like to build my coding skills, and research work such as text classification is one of several options I am exploring.

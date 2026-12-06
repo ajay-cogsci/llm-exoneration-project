@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Organization and Date Extraction from Public Reviews",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load the provided review records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed supplied NLTK tokenization steps on document excerpts and inspected provided organization-name and date examples with guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks; ran and inspected supplied analysis notebooks to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Visual Analysis of Company Report Metadata",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided company report records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked SQL joins for duplicate keys and unmatched records, and visualized how group comparisons changed under alternative cleaning rules using pandas and Matplotlib."
+        }
+      ]
+    }
+  ]
+}

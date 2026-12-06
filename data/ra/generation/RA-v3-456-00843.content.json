@@ -1,0 +1,56 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Policy Document Metadata Preparation",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load provided policy document records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Cleaned supplied metadata tables using provided steps in supplied pandas notebooks; executed Matplotlib plotting steps for record counts and inspected missing-value summaries with guidance."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Product Review Text Preparation",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided product review records by running a supplied Python notebook, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed supplied NLTK tokenization and word-count steps on product review samples and inspected vocabulary examples with guidance before attempting classification."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Used supplied pandas notebooks to clean product metadata tables following provided steps, then ran Matplotlib record-count plotting steps and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "News Summary Text Preparation",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Executed a supplied Python notebook to load provided news summary records and made edits to simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Processed news summary samples by running supplied NLTK tokenization and word-count steps, then inspected vocabulary examples with guidance before attempting classification."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Following provided cleaning steps, cleaned supplied publication metadata tables in supplied pandas notebooks; ran Matplotlib record-count plotting steps and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+Applicant RA-v3-789-01476
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2018-09 to 2023-05 (completed)
+PhD in Computer Science, Fictional University B | 2024-08 to 2030-08 (enrolled; expected completion)
+Undergraduate GPA: 2.49/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Linear Algebra: B- | undergraduate, 2020-05
+Scientific Programming: B- | undergraduate, 2020-05
+Probability and Statistics: C+ | undergraduate, 2020-05
+Software Engineering: C+ | undergraduate, 2021-12
+Statistical Pattern Recognition: C | undergraduate, 2022-12
+Numerical Linear Algebra: A | graduate, 2025-05
+Reliable Scientific Software: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, Python, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2022-12 to 2023-05 | 5 months; 4 hours/week
+News Document Metadata Analysis
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas
+Implementation support: Worked from Python notebooks provided for the analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran a supplied Python notebook to load provided news records and edited simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- Data analysis: Using supplied pandas and Matplotlib notebooks, cleaned metadata tables following provided steps, plotted record counts, and inspected missing-value summaries with guidance.
+  Work product: Notebook of cleaning steps, record-count plots and missing-value tables.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+Graduate course project, Fictional University B | 2025-09 to 2025-12 | 3 months; 8 hours/week
+Product Review Retrieval
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Loaded provided product review records by running a supplied Python notebook, then edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Executed supplied scikit-learn notebook code to rank documents for provided queries using TF-IDF similarity and checked retrieved documents against a small judged query set.
+  Work product: Ranked retrieval examples checked against the judged queries.
+- Data analysis: Cleaned supplied metadata tables following provided steps in supplied pandas notebooks; used supplied Matplotlib code to plot record counts and inspected missing-value summaries with guidance.
+  Work product: Cleaning notebook with record-count plots and missing-value summaries.
+Communication work: Written summary of the workflow for the project record; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): Kept the data preparation moving between check-ins on the agreed tasks and asked for input when questions remained.
+Teamwork - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): Passed on files for the metadata analysis when asked, but changes were not always communicated to the rest of the group.
+Organization - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): Tracked progress on the data preparation in dated notes stored with the working files.
+Written communication - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): The written summary on the processing code gave a clear account of the steps and kept observations apart from interpretation.
+Oral communication - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): The presentation on the data preparation clearly summarized the activity and answered routine questions about the recorded work.
+
+INTEREST IN ACADEMIC RESEARCH
+I would like to contribute to a research group by preparing data, carrying out text analysis and discussing what the results show.

@@ -1,0 +1,47 @@
+Applicant RA-v3-789-01461
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2019-09 to 2024-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.46/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Statistical Inference: A | undergraduate, 2020-05
+Programming Fundamentals: A- | undergraduate, 2020-12
+Data Structures and Algorithms: B+ | undergraduate, 2022-05
+Data Management: A- | undergraduate, 2024-05
+Introduction to Text Analysis: A- | undergraduate, 2024-05
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Public News Document Retrieval', listed below.
+Advanced Algorithms: A- | graduate, 2025-12
+Machine Learning: B+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, Python, pandas, pytest, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2024-02 to 2024-05 | 3 months; 8 hours/week
+Public News Document Retrieval
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided query examples and document-relevance judgments.
+Tools: Git, Matplotlib, Python, pandas, pytest, scikit-learn
+- Programming: Implemented reusable Python modules for the retrieval workflow and wrote pytest regression tests for malformed and edge-case inputs.
+  Work product: Reusable processing modules with a regression test suite and documented expected behavior.
+- NLP: Ranked public news summaries for provided queries using TF-IDF similarity in scikit-learn and checked retrieved documents against a small judged query set.
+  Work product: TF-IDF ranking notebook with example results and relevance-check notes.
+- Data analysis: Cleaned supplied metadata tables in pandas using provided steps, then plotted record counts with Matplotlib and inspected missing-value summaries with guidance.
+  Work product: Cleaning notebook with record-count plots and missing-value summaries.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Public News Document Retrieval' (2024-02 to 2024-05): Completed the agreed routine tasks on the processing code between check-ins and brought unresolved questions to review.
+Teamwork - Project supervisor on 'Public News Document Retrieval' (2024-02 to 2024-05): Posted updates and files for the analysis scripts as agreed and acted on the group's review comments.
+Organization - Project supervisor on 'Public News Document Retrieval' (2024-02 to 2024-05): Kept input versions, the task queue and decision notes for the metadata analysis aligned so reviewers could locate each change.
+Written communication - Project supervisor on 'Public News Document Retrieval' (2024-02 to 2024-05): The methods summary covering the analysis scripts was clear about the steps taken and did not overstate the observations.
+Oral communication - Project supervisor on 'Public News Document Retrieval' (2024-02 to 2024-05): The presentation on the metadata analysis clearly summarized the activity and answered routine questions about the recorded work.
+
+INTEREST IN ACADEMIC RESEARCH
+Working on document retrieval would give me hands-on coding experience; academic research is one of the directions I am considering.

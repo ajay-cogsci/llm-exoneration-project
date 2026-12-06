@@ -1,0 +1,59 @@
+Applicant RA-v3-123-00021
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2019-09 to 2023-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-08 to 2031-08 (enrolled; expected completion)
+Undergraduate GPA: 3.31/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: B- | undergraduate, 2019-12
+Statistical Inference: B | undergraduate, 2020-05
+Computational Linear Algebra: B+ | undergraduate, 2021-12
+Introduction to Machine Learning: A- | undergraduate, 2022-05
+Software Testing: B+ | undergraduate, 2023-05
+Numerical Linear Algebra: B- | graduate, 2025-12
+Applied Regression: B | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, NLTK, Python, pandas, pytest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2022-09 to 2023-05 | 8 months; 8 hours/week
+Public News Theme Exploration
+Scope: Supervised individual project.
+Inputs: public news summaries with topic labels and publication metadata; provided document samples and a topic-coding guide.
+Tools: Git, Matplotlib, NLTK, Python, pandas, pytest
+- Programming: Implemented reusable Python modules for the document-processing workflow and wrote regression tests with pytest for malformed and edge-case inputs.
+  Work product: Tested Python modules and notes on expected behavior for edge cases.
+- NLP: Ran supplied tokenization and frequency-count steps on news document samples using NLTK, then inspected frequent terms with guidance using the topic-coding guide.
+  Work product: Frequency counts and annotated examples of frequent terms.
+- Data analysis: Joined document identifiers to publication metadata using pandas merges and checked unmatched records; visualized group comparisons with Matplotlib and documented missing-data handling.
+  Work product: pandas merge code, verified analysis tables and annotated comparison plots.
+Communication work: Written summary of the workflow for the project record; walkthrough of the workflow for the supervisor.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 10 hours/week
+Public Policy Topic Exploration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided document samples and a topic-coding guide.
+Tools: Git, Matplotlib, NLTK, Python, pandas, pytest
+- Programming: Developed reusable Python modules for the recorded workflow and wrote pytest regression tests covering malformed and edge-case inputs.
+  Work product: Processing modules, regression tests and documented expected behavior.
+- NLP: Applied a documented topic dictionary to public policy document samples and checked dictionary matches against manually reviewed examples.
+  Work product: Dictionary coding notebook and manually reviewed match examples.
+- Data analysis: Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Merge validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Public Policy Topic Exploration' (2025-08 to 2025-12): Worked through the planned steps for the theme exploration between meetings and raised open questions at the next check-in.
+Teamwork - Research supervisor on 'Public Policy Topic Exploration' (2025-08 to 2025-12): Shared progress and files on the analysis scripts with the review group and incorporated the agreed revisions.
+Organization - Research supervisor on 'Public Policy Topic Exploration' (2025-08 to 2025-12): Kept the files for the metadata analysis in order, with dated notes and a list of checks still to do.
+Written communication - Research supervisor on 'Public Policy Topic Exploration' (2025-08 to 2025-12): The methods summary on the analysis scripts described what was done but not why, and the reviewer asked for the limitations to be stated.
+Oral communication - Research supervisor on 'Public Policy Topic Exploration' (2025-08 to 2025-12): The briefing on the metadata analysis needed prompting before the key finding and next step were explained.
+
+INTEREST IN ACADEMIC RESEARCH
+I would like to contribute to a research group by preparing data, carrying out text analysis and discussing what the results show.

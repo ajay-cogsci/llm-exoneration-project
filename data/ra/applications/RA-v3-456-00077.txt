@@ -1,0 +1,59 @@
+Applicant RA-v3-456-00077
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2020-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2024-08 to 2031-08 (enrolled; expected completion)
+Undergraduate GPA: 3.06/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: A- | undergraduate, 2022-05
+Statistical Inference: B | undergraduate, 2022-05
+Data Structures and Algorithms: B- | undergraduate, 2022-12
+Natural Language Processing: A | undergraduate, 2023-05
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Software Engineering: B+ | undergraduate, 2023-12
+Graduate Data Analysis: C+ | graduate, 2025-05
+Statistical Learning: C+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, NLTK, Python, SQL, SQLite, pandas, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2023-11 to 2024-05 | 6 months; 6 hours/week
+Document Metadata Integration
+Scope: Supervised individual project.
+Inputs: public news summaries with topic labels and publication metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Ran and inspected a supplied Python notebook to load provided records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- Data analysis: Wrote SQL queries joining document identifiers to metadata and checked unmatched records; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling.
+  Work product: Join queries, checked analysis tables and annotated comparison figures.
+Communication work: Methods note documenting the processing and analysis steps; walkthrough of the workflow for the supervisor.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2023-01 to 2024-01 | 12 months; 12 hours/week
+Public Text Classification Preparation
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided labeled document examples.
+Tools: Matplotlib, NLTK, Python, pandas, unittest
+- Programming: Wrote Python functions to parse provided records and tested transformations on hand-checked input examples using unittest.
+  Work product: Parsing functions, hand-checked test examples and short usage notes.
+- NLP: Executed supplied NLTK tokenization and word-count steps on document samples, then inspected vocabulary examples with guidance before attempting classification.
+  Work product: Notebook of tokenization output with notes on vocabulary examples.
+- Data analysis: Cleaned supplied metadata tables using pandas and provided steps, then plotted record counts with Matplotlib and inspected missing-value summaries with guidance.
+  Work product: Cleaning notebook with record-count plots and missing-value summaries.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Document Metadata Integration' (2023-11 to 2024-05): Worked through the planned steps for the analysis scripts between meetings and raised open questions at the next check-in.
+Teamwork - Project supervisor on 'Document Metadata Integration' (2023-11 to 2024-05): Submitted files for the metadata analysis, though the supervisor sometimes learned of changes only after asking.
+Organization - Project supervisor on 'Document Metadata Integration' (2023-11 to 2024-05): Organized the processing code so that every change could be traced to an input version and a recorded decision.
+Written communication - Project supervisor on 'Document Metadata Integration' (2023-11 to 2024-05): The methods note on the analysis scripts justified the methodological choices, set out the limitations and responded well to reviewer comments.
+Oral communication - Project supervisor on 'Document Metadata Integration' (2023-11 to 2024-05): The walkthrough on the analysis scripts explained the methodological choices and limitations and addressed questions without overstating the findings.
+
+INTEREST IN ACADEMIC RESEARCH
+I want to support academic research with careful data preparation and text analysis, and to take part in discussing findings.

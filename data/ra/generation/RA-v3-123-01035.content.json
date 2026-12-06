@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Policy Document Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran and inspected a supplied Python notebook to load provided policy records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Wrote SQL queries joining document identifiers to metadata and checked unmatched records; used supplied analysis notebooks to visualize group comparisons, inspected the outputs, and documented missing-data handling."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Company Report Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided company report records by running and inspecting a supplied Python notebook, and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to metadata through separately written SQL queries and checked unmatched records; ran supplied notebooks to visualize group comparisons, inspected the outputs, and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}

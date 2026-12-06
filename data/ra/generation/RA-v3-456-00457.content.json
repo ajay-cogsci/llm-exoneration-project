@@ -1,0 +1,70 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Question Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran and inspected a supplied Python notebook to load provided records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied notebook code using TF-IDF features and logistic-regression text classification; evaluated the fixed held-out split using macro F-score and example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Wrote SQL queries joining document identifiers to metadata and checked unmatched records; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Public Policy Document Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided records and tested transformations on hand-checked input examples."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ranked public policy excerpts for provided queries using TF-IDF similarity and checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Cleaned supplied metadata tables using provided steps, then plotted record counts and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Document Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided records by running and inspecting a supplied Python notebook, and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to metadata through separately written SQL queries and checked unmatched records; executed and inspected supplied notebooks to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Company Report Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Executed and inspected a supplied Python notebook to load provided company report records; edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked unmatched records after joining document identifiers to metadata using separately written SQL queries; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}

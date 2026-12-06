@@ -1,0 +1,41 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Organization and Date Extraction from Programming Questions",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Implemented reusable Python modules for the processing workflow and wrote regression tests for malformed and edge-case inputs."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used regular-expression and dictionary rules to extract organization and date spans from public programming questions, then compared extracted spans with provided manually checked examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated pandas merges with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules using Matplotlib."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Organization and Date Extraction from Policy Excerpts",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions for parsing the provided records and tested transformations on hand-checked input examples as an individual contribution to the team project."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared rule-based and pretrained spaCy extraction on held-out annotated policy excerpts, checked span precision and recall, and analyzed errors by entity type."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked pandas merges for duplicate keys and unmatched records, and used Matplotlib to visualize changes in group comparisons under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": []
+}

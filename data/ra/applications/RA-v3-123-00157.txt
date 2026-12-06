@@ -1,0 +1,56 @@
+Applicant RA-v3-123-00157
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.20/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B | undergraduate, 2022-12
+Statistical Inference: C+ | undergraduate, 2023-05
+Data Structures and Algorithms: B+ | undergraduate, 2023-12
+Natural Language Processing: B- | undergraduate, 2023-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Introduction to Machine Learning: B+ | undergraduate, 2024-05
+Machine Learning: A | graduate, 2025-12
+Computational Linguistics: A | graduate, 2025-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+
+TECHNICAL SKILLS
+Matplotlib, Python, pandas, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-11 to 2025-05 | 6 months; 8 hours/week
+Document Metadata Visual Analysis
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas, unittest
+- Programming: Wrote Python functions to parse provided research abstract records and tested transformations on hand-checked input examples using unittest.
+  Work product: Parsing functions, hand-checked test examples and short usage notes.
+- Data analysis: Cleaned supplied metadata tables using pandas and provided steps, then plotted record counts with Matplotlib and inspected missing-value summaries with guidance.
+  Work product: Cleaning notebook with record-count plots and missing-value summaries.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+Graduate course project, Fictional University B | 2025-09 to 2025-12 | 3 months; 8 hours/week
+Document Metadata Table Integration
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas
+Implementation support: Worked from Python notebooks provided for the analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran and inspected a supplied Python notebook to load provided policy excerpt records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- Data analysis: Executed and inspected supplied pandas and Matplotlib notebook code to clean metadata tables using provided steps, plot record counts, and inspect missing-value summaries with guidance.
+  Work product: Notebook of cleaning steps, record-count plots and missing-value tables.
+Communication work: Methods note documenting the processing and analysis steps; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Document Metadata Table Integration' (2025-09 to 2025-12): Planned a sequence of checks for the data preparation, investigated unexpected inputs and brought remaining design questions to review.
+Teamwork - Project supervisor on 'Document Metadata Table Integration' (2025-09 to 2025-12): Shared progress and files on the analysis scripts with the review group and incorporated the agreed revisions.
+Organization - Project supervisor on 'Document Metadata Table Integration' (2025-09 to 2025-12): Kept a running record of tasks and outstanding checks for the analysis scripts next to the project files.
+Written communication - Project supervisor on 'Document Metadata Table Integration' (2025-09 to 2025-12): The methods note on the processing code justified the methodological choices, set out the limitations and responded well to reviewer comments.
+Oral communication - Project supervisor on 'Document Metadata Table Integration' (2025-09 to 2025-12): The briefing on the metadata analysis made the reasoning behind each choice clear and answered questions without claiming more than the results showed.
+
+INTEREST IN ACADEMIC RESEARCH
+I am interested in supporting academic research through text analysis and data preparation, particularly work on visual analysis of document data.

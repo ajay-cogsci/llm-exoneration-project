@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Policy Text Entity Extraction",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load provided public policy records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied notebooks comparing rule-based and pretrained spaCy extraction on held-out annotated excerpts; checked span precision and recall and analyzed errors by entity type."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Using supplied pandas and Matplotlib notebooks, cleaned metadata tables following provided steps, plotted record counts, and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Entity Extraction from Programming Questions",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided public programming question records by running a supplied Python notebook, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared rule-based and pretrained spaCy extraction on held-out annotated excerpts by executing and inspecting supplied notebooks; checked span precision and recall and analyzed entity-type errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Followed provided steps in supplied pandas and Matplotlib notebooks to clean post metadata tables; plotted record counts and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ]
+}

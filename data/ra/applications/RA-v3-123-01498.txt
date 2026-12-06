@@ -1,0 +1,72 @@
+Applicant RA-v3-123-01498
+
+EDUCATION
+BS in Software Engineering, Fictional University A | 2018-09 to 2023-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-01 to 2031-01 (enrolled; expected completion)
+Undergraduate GPA: 3.52/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B | undergraduate, 2019-05
+Statistical Inference: B+ | undergraduate, 2019-05
+Data Wrangling and Management: A- | undergraduate, 2021-12
+Natural Language Processing: A | undergraduate, 2023-05
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Organization and Date Extraction from Product Reviews', listed below.
+Software Engineering: A- | undergraduate, 2023-05
+Numerical Linear Algebra: A- | graduate, 2025-05
+Machine Learning: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, Python, Python re, SQL, SQLite, pandas, pytest, spaCy, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2023-02 to 2023-05 | 3 months; 6 hours/week
+Organization and Date Extraction from Product Reviews
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided examples with manually checked organization and date spans.
+Tools: Git, Matplotlib, Python, Python re, SQL, SQLite, pandas, pytest, spaCy
+- Programming: Implemented reusable Python modules for the review-processing workflow and wrote pytest regression tests for malformed and edge-case inputs.
+  Work product: Tested Python modules and notes on expected behavior for edge cases.
+- NLP: Compared rule-based and pretrained spaCy extraction on held-out annotated excerpts, checked span precision and recall, and analyzed extraction errors by entity type.
+  Work product: Held-out extraction comparison, span metrics and entity-type error analysis.
+- Data analysis: Validated SQL joins with duplicate-key and unmatched-record checks, then visualized how group comparisons changed under alternative cleaning rules using pandas and Matplotlib.
+  Work product: Join validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Written summary of the workflow for the project record; walkthrough of the workflow for the supervisor.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2022-02 to 2022-11 | 9 months; 12 hours/week
+Organization and Date Extraction from Policy Excerpts
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided examples with manually checked organization and date spans.
+Tools: Matplotlib, Python, Python re, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Ran a supplied Python notebook to load the provided policy records and edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- NLP: Executed and inspected supplied notebook code using regular-expression and dictionary rules to extract organization and date spans, then compared extracted spans with provided manually checked examples.
+  Work product: Rule set for organization and date extraction with a table of checked matches and errors.
+- Data analysis: Wrote and validated SQL joins with duplicate-key and unmatched-record checks; ran and inspected supplied analysis notebooks to visualize and analyze how group comparisons changed under alternative cleaning rules.
+  Work product: Validated join queries, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 12 hours/week
+Visual Analysis of Research Abstract Metadata
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, unittest
+- Programming: Wrote Python functions for parsing the provided research abstract records and tested transformations on hand-checked input examples using unittest.
+  Work product: Processing functions with checked examples and usage instructions.
+- Data analysis: Joined document identifiers to metadata using SQL and checked unmatched records, then visualized group comparisons and documented missing-data handling.
+  Work product: Join queries, checked analysis tables and annotated comparison figures.
+Communication work: Short methods summary of the recorded work; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Visual Analysis of Research Abstract Metadata' (2025-09 to 2025-12): Set out a plan for the metadata analysis, traced unexpected inputs to their source and brought the remaining design choices to review.
+Teamwork - Research supervisor on 'Visual Analysis of Research Abstract Metadata' (2025-09 to 2025-12): Coordinated review of the shared inputs for the processing code and explained changes so the group could integrate the contribution.
+Organization - Research supervisor on 'Visual Analysis of Research Abstract Metadata' (2025-09 to 2025-12): Tracked progress on the analysis scripts in dated notes stored with the working files.
+Written communication - Research supervisor on 'Visual Analysis of Research Abstract Metadata' (2025-09 to 2025-12): The methods summary on the analysis scripts justified the methodological choices, set out the limitations and responded well to reviewer comments.
+Oral communication - Research supervisor on 'Visual Analysis of Research Abstract Metadata' (2025-09 to 2025-12): The walkthrough gave a clear summary of the data preparation and handled routine questions well.
+
+INTEREST IN ACADEMIC RESEARCH
+I want to support academic research with careful data preparation and text analysis, and to take part in discussing findings.

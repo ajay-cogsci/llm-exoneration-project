@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Research Abstract Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load provided research abstract records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied scikit-learn notebook code using TF-IDF features and a logistic-regression text classifier; evaluated a fixed held-out split using macro F-score and examined example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Used supplied pandas and Matplotlib notebook code to clean metadata tables following provided steps, plot record counts, and inspect missing-value summaries with guidance."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Company Report Text Processing",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided company report excerpt records by running a supplied Python notebook and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed supplied NLTK tokenization and word-count steps on document samples, then inspected vocabulary examples with guidance before attempting classification."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Cleaned supplied metadata tables following provided steps through supplied pandas notebook code; used supplied Matplotlib code to plot record counts and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ]
+}

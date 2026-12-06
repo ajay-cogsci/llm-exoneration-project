@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Programming Question Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided programming question records and used unittest to test transformations on hand-checked input examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Cleaned supplied metadata tables using pandas and provided steps; plotted record counts with Matplotlib and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "News Summary Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed Python parsing functions for the provided news summary records, then tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Following provided steps, cleaned supplied news metadata tables with pandas; used Matplotlib to plot record counts and inspected missing-value summaries with guidance."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Organization and Date Extraction from Reviews",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Created Python functions for parsing the provided product review records and tested transformations using unittest with hand-checked input examples."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used regular-expression and dictionary rules with Python re to extract organization and date spans from public product reviews, then compared extracted spans with provided manually checked examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Prepared supplied product metadata tables by cleaning them with pandas using provided steps; plotted record counts with Matplotlib and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ]
+}

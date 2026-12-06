@@ -1,0 +1,87 @@
+Applicant RA-v3-789-00766
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2019-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2024-09 to 2031-09 (enrolled; expected completion)
+Undergraduate GPA: 2.97/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B | undergraduate, 2020-05
+Statistical Inference: B+ | undergraduate, 2020-05
+Data Structures and Algorithms: B | undergraduate, 2022-05
+Data Wrangling and Management: B | undergraduate, 2023-05
+Introduction to Machine Learning: C+ | undergraduate, 2024-05
+Reliable Scientific Software: B+ | graduate, 2025-05
+Numerical Linear Algebra: B | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, NLTK, Python, SQL, SQLite, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2023-09 to 2023-11 | 2 months; 4 hours/week
+Company Report Text Processing
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Inputs: public company report excerpts with section labels and reporting-period metadata; provided labeled document examples.
+Tools: Matplotlib, NLTK, Python, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Ran a supplied Python notebook to load provided company report records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Executed supplied NLTK tokenization and word-count steps on document samples, then inspected vocabulary examples with guidance before attempting classification.
+  Work product: Tokenized samples and written notes from the vocabulary inspection.
+- Data analysis: Validated SQL joins with duplicate-key and unmatched-record checks; ran and inspected supplied analysis notebooks to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Validated SQL joins, sensitivity checks and figures showing the effect of each cleaning rule.
+Communication work: Methods note documenting the processing and analysis steps; progress presentation at a group meeting.
+Undergraduate course project, Fictional University A | 2024-02 to 2024-05 | 3 months; 6 hours/week
+Research Abstract Theme Exploration
+Scope: Supervised individual project.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided document samples and a topic-coding guide.
+Tools: Matplotlib, NLTK, Python, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Loaded provided research abstract records by running a supplied Python notebook and edited simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- NLP: Processed document samples through supplied NLTK tokenization and frequency-count steps, inspecting frequent terms with guidance using the provided topic-coding guide.
+  Work product: Term-frequency notebook with notes on inspected examples.
+- Data analysis: Checked SQL joins for duplicate keys and unmatched records, then executed and inspected supplied analysis notebooks to visualize changes in group comparisons under alternative cleaning rules.
+  Work product: Validated join queries, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2023-07 to 2024-01 | 6 months; 12 hours/week
+Policy Excerpt Topic Exploration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided document samples and a topic-coding guide.
+Tools: Matplotlib, NLTK, Python, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Used a supplied Python notebook to load provided policy excerpt records, making edits to simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- NLP: Applied a documented topic dictionary to document samples by running supplied NLTK notebook steps, then checked dictionary matches against manually reviewed examples.
+  Work product: Dictionary coding notebook and manually reviewed match examples.
+- Data analysis: Verified SQL joins through duplicate-key and unmatched-record checks; used supplied analysis notebooks to visualize and inspect how alternative cleaning rules changed group comparisons.
+  Work product: Join validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 10 hours/week
+Company Report Document Retrieval
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public company report excerpts with section labels and reporting-period metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Executed a supplied Python notebook to load provided company report records and revised simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- NLP: Ranked documents for provided queries by executing supplied scikit-learn notebook steps using TF-IDF similarity, then checked retrieved documents against a small judged query set.
+  Work product: Ranked retrieval examples checked against the judged queries.
+- Data analysis: Examined SQL joins using duplicate-key and unmatched-record checks, then ran and inspected supplied analysis notebooks to visualize how group comparisons varied under alternative cleaning rules.
+  Work product: Join validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Company Report Document Retrieval' (2025-09 to 2025-12): Kept the metadata analysis moving between check-ins on the agreed tasks and asked for input when questions remained.
+Teamwork - Research supervisor on 'Company Report Document Retrieval' (2025-09 to 2025-12): Organized how the group reviewed the retrieval work and explained each change so others could build on it.
+Organization - Research supervisor on 'Company Report Document Retrieval' (2025-09 to 2025-12): The working files for the metadata analysis lacked clear naming, so reviewers needed help finding each step.
+Written communication - Research supervisor on 'Company Report Document Retrieval' (2025-09 to 2025-12): The written summary covering the retrieval work linked choices to the research task and clearly explained its limitations after review.
+Oral communication - Research supervisor on 'Company Report Document Retrieval' (2025-09 to 2025-12): In the briefing, the processing code was explained with its choices and limits, and questions were answered carefully.
+
+INTEREST IN ACADEMIC RESEARCH
+I am exploring several paths after my degree, and an RA role involving document retrieval would help me develop practical coding skills.

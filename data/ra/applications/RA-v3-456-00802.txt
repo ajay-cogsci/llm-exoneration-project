@@ -1,0 +1,46 @@
+Applicant RA-v3-456-00802
+
+EDUCATION
+BS in Software Engineering, Fictional University A | 2019-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2024-08 to 2030-08 (enrolled; expected completion)
+Undergraduate GPA: 3.57/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: B- | undergraduate, 2020-12
+Statistical Inference: A | undergraduate, 2021-05
+Natural Language Processing: A | undergraduate, 2021-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Data Structures and Algorithms: A- | undergraduate, 2023-05
+Software Testing: B | undergraduate, 2023-12
+Machine Learning: A- | graduate, 2024-12
+Advanced Algorithms: B+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, Python, Python re, pandas, spaCy, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-11 to 2024-05 | 6 months; 8 hours/week
+Organization and Date Extraction from Public Text
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided examples with manually checked organization and date spans.
+Tools: Matplotlib, Python, Python re, pandas, spaCy, unittest
+- Programming: Wrote Python functions to parse provided public news summary records and tested transformations on hand-checked input examples using unittest.
+  Work product: Documented processing functions with worked input examples.
+- NLP: Compared rule-based extraction using Python re with pretrained spaCy extraction on held-out annotated excerpts; checked span precision and recall and analyzed errors by entity type.
+  Work product: Held-out extraction evaluation with span metrics and errors grouped by entity type.
+- Data analysis: Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Validated pandas merges, sensitivity checks and figures showing the effect of each cleaning rule.
+Communication work: Written summary of the workflow for the project record; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Organization and Date Extraction from Public Text' (2023-11 to 2024-05): Kept the analysis scripts moving between check-ins on the agreed tasks and asked for input when questions remained.
+Teamwork - Project supervisor on 'Organization and Date Extraction from Public Text' (2023-11 to 2024-05): Kept the group informed about the analysis scripts and made the revisions agreed in review.
+Organization - Project supervisor on 'Organization and Date Extraction from Public Text' (2023-11 to 2024-05): Kept the files for the processing code in order, with dated notes and a list of checks still to do.
+Written communication - Project supervisor on 'Organization and Date Extraction from Public Text' (2023-11 to 2024-05): The written summary on the processing code gave a clear account of the steps and kept observations apart from interpretation.
+Oral communication - Project supervisor on 'Organization and Date Extraction from Public Text' (2023-11 to 2024-05): The presentation on the data preparation clearly summarized the activity and answered routine questions about the recorded work.
+
+INTEREST IN ACADEMIC RESEARCH
+Supporting research that involves information extraction from text appeals to me, including preparing the data and talking through findings with the team.

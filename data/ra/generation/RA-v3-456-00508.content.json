@@ -1,0 +1,74 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Company Report Text Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load the provided company report records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed supplied NLTK tokenization steps on the company report collection and inspected query terms and example matches with guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Using supplied notebooks, validated pandas merges through duplicate-key and unmatched-record checks and visualized how group comparisons changed under alternative cleaning rules with Matplotlib."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Research Abstract Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded the provided research abstract records by running a supplied Python notebook, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Executed supplied pandas merge steps to join document identifiers to metadata and checked unmatched records; used supplied Matplotlib steps to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Programming Question Retrieval Comparison",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Executed a supplied Python notebook to load the provided programming question records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared TF-IDF and pretrained sentence-embedding retrieval on held-out judged queries by running and inspecting supplied notebooks; examined recall at fixed cutoffs and grouped retrieval errors by query type."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked supplied pandas merge outputs for duplicate keys and unmatched records, and used supplied Matplotlib steps to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Company Report Retrieval Checks",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Used a supplied Python notebook to load the provided company report records, editing simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ran supplied scikit-learn steps to rank documents for provided queries using TF-IDF similarity and checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated pandas merges with duplicate-key and unmatched-record checks using supplied notebooks, then visualized changes in group comparisons under alternative cleaning rules through supplied Matplotlib steps."
+        }
+      ]
+    }
+  ]
+}

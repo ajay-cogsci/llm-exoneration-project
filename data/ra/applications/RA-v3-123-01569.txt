@@ -1,0 +1,61 @@
+Applicant RA-v3-123-01569
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2020-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.72/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Statistical Inference: A- | undergraduate, 2021-05
+Scientific Programming: A | undergraduate, 2021-12
+Linear Algebra: A- | undergraduate, 2022-12
+Data Wrangling and Management: A | undergraduate, 2024-05
+Introduction to Text Analysis: B+ | undergraduate, 2025-05
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Public Policy Text Exploration', listed below.
+Data Engineering: B | graduate, 2025-12
+Advanced Algorithms: B+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, NLTK, Python, pandas, pytest, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2025-01 to 2025-05 | 4 months; 4 hours/week
+Public Policy Text Exploration
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided document samples and a topic-coding guide.
+Tools: Matplotlib, NLTK, Python, pandas, unittest
+- Programming: Wrote Python functions to parse the provided public policy records and tested transformations on hand-checked input examples using unittest.
+  Work product: Parsing functions, hand-checked test examples and short usage notes.
+- NLP: Applied a documented topic dictionary to public policy document samples using NLTK and checked dictionary matches against manually reviewed examples.
+  Work product: Dictionary-coded samples and a set of manually checked match examples.
+- Data analysis: Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Merge validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 10 hours/week
+Research Abstract Theme Exploration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided document samples and a topic-coding guide.
+Tools: Git, Matplotlib, NLTK, Python, pandas, pytest
+- Programming: Implemented reusable Python modules for the research abstract workflow and wrote regression tests with pytest for malformed and edge-case inputs.
+  Work product: Reusable processing modules with a regression test suite and documented expected behavior.
+- NLP: Used NLTK to apply a documented topic dictionary to research abstract samples, checking dictionary matches against manually reviewed examples.
+  Work product: Topic-dictionary coding notebook with manually reviewed matches.
+- Data analysis: Checked pandas merges for duplicate keys and unmatched records and visualized with Matplotlib how group comparisons changed under alternative cleaning rules.
+  Work product: Validated dataframe merges, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Methods note documenting the processing and analysis steps; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Research Abstract Theme Exploration' (2025-09 to 2025-12): Worked through the planned steps for the metadata analysis between meetings and raised open questions at the next check-in.
+Teamwork - Research supervisor on 'Research Abstract Theme Exploration' (2025-09 to 2025-12): Helped the group integrate the metadata analysis by coordinating reviews and explaining how changes affected shared inputs.
+Organization - Research supervisor on 'Research Abstract Theme Exploration' (2025-09 to 2025-12): Structured the files and notes for the theme exploration so reviewers could follow every decision and input version.
+Written communication - Research supervisor on 'Research Abstract Theme Exploration' (2025-09 to 2025-12): The methods note for the metadata analysis described the work accurately and distinguished what was observed from what was inferred.
+Oral communication - Research supervisor on 'Research Abstract Theme Exploration' (2025-09 to 2025-12): The walkthrough gave a clear summary of the analysis scripts and handled routine questions well.
+
+INTEREST IN ACADEMIC RESEARCH
+I am interested in turning research questions into text-analysis choices, examining the assumptions behind them and explaining the findings to a research team.

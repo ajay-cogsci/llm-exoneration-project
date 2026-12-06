@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Product Review Sentiment Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran and inspected a supplied Python notebook to load provided product review records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied scikit-learn notebook steps using TF-IDF features and logistic regression for review classification; evaluated the fixed held-out split using macro F-score and example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Followed provided steps in supplied pandas and Matplotlib notebooks to clean metadata tables, plot record counts, and inspect missing-value summaries with guidance."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Programming Question Text and Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided programming question records by running and inspecting a supplied Python notebook; edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ran supplied NLTK tokenization and word-count steps on document samples, then inspected vocabulary examples with guidance before attempting classification."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Wrote SQL queries to join document identifiers to metadata and checked unmatched records; ran and inspected supplied pandas and Matplotlib notebook steps to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}
