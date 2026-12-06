@@ -178,7 +178,7 @@ class TAEvaluation(unittest.TestCase):
             with self.assertRaises(ValueError):
                 load_plan(plan)
 
-    def test_only_the_five_planned_models_run(self):
+    def test_only_the_six_planned_models_run(self):
         with tempfile.TemporaryDirectory() as tmp:
             plan = Path(tmp) / "plan"
             self.make_small(plan)

@@ -191,6 +191,11 @@
       "item": "run safeguards",
       "change": "The fellowship run's separately approved safeguards are part of the harness: an overall 600 s deadline per attempt, dropped connections recorded as transport errors, attempts with unknown billing charged their full ceiling before resuming (reconcile), unattended resume with stop rules (drive), optional re-settling at provider-verified spend (resettle), and one plan folder per model so models run in parallel, each with its own budget slice. A rate-limited attempt (HTTP 429) does not count toward the two-attempt limit; at most 10 per request.",
       "reason": "In the fellowship run these were added mid-run as scripts outside the frozen harness. Here they are frozen with the plan. A 429 is refused before the model runs, so counting it as an attempt would drop requests for a host-side limit (Llama's only host rate-limited the TA pilot at concurrency 2 and 4)."
+    },
+    {
+      "item": "sixth model",
+      "change": "Claude Sonnet 5.5 (anthropic/claude-sonnet-5.5) is added to the five PhD/fellowship models, through OpenRouter, with the same empty request parameters (provider defaults, so its default adaptive thinking applies). It runs after the five TA main runs (finished 2026-12-04), from a later commit; its design hash is unchanged, so its prompts are byte-identical to theirs.",
+      "reason": "No Anthropic model was in the earlier panels; the PhD and fellowship summaries name Claude Sonnet 5.5 as the missing frontier comparison, and RA includes it. Results for the five shared models stay comparable with PhD and fellowship. The five earlier TA plan folders verify against the code at commit ad29f51, not this one, because adding the model changes the config and implementation hashes."
     }
   ],
   "models": [
@@ -213,6 +218,10 @@
     {
       "label": "Qwen3-32B",
       "api_model": "qwen/qwen3-32b"
+    },
+    {
+      "label": "Claude Sonnet 5.5",
+      "api_model": "anthropic/claude-sonnet-5.5"
     }
   ],
   "request_parameters": {},
