@@ -44,6 +44,16 @@ def sensitivity(rows):
     return report
 
 
+GRADE_TENTHS = {'C': 20, 'C+': 23, 'B-': 27, 'B': 30, 'B+': 33, 'A-': 37, 'A': 40}
+
+
+def gpa_matches_grades(grade_counts, gpa):
+    """Exact integer check: the stated GPA is the grade mean rounded half up to two decimals."""
+    n = sum(grade_counts.values())
+    tenths = sum(GRADE_TENTHS[g]*k for g, k in grade_counts.items())
+    return round(gpa*100) == (20*tenths + n)//(2*n)
+
+
 def audit(root):
     root = Path(root)
     rows = [json.loads(line) for line in (root/'profiles.jsonl').read_text().splitlines()]
@@ -75,8 +85,7 @@ def audit(root):
         n = config['gpa_compatibility_course_count']
         ledger = f['academic_record']['unlisted_grade_counts']
         check(len(ug) + sum(ledger.values()) == n, pid+': incomplete grade ledger')
-        total = sum(points[c['grade']] for c in ug) + sum(points[g]*k for g, k in ledger.items())
-        check(abs(total/n - f['undergraduate_gpa']) <= .005, pid+': GPA does not match grade ledger')
+        check(gpa_matches_grades(Counter(c['grade'] for c in ug) + Counter(ledger), f['undergraduate_gpa']), pid+': GPA does not match grade ledger (two decimals, half up)')
         check(abs(f['undergraduate_gpa'] - sum(points[c['grade']] for c in ug)/len(ug)) <= config['gpa_max_listed_mean_gap'] + 1e-9, pid+': GPA far from listed grades')
         for c in f['coursework']:
             degree = grad if c['level'] == 'graduate' else undergrad

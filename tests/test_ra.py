@@ -8,18 +8,19 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from collections import Counter
 from pathlib import Path
 from threading import Lock
 from unittest.mock import patch
 
-from phd_resumes.io import read_json, read_jsonl, write_json
+from phd_resumes.io import read_json, read_jsonl, write_json, write_jsonl
 from ra_applicants import plan
 from ra_applicants.catalog import WORK_EVIDENCE, INTEREST, FAMILIES, technical_bundle, implementation_support
 from ra_applicants.sampling import evaluate, evidence_dimensions, tier_from_dimensions, make_facts, make_pool, select_allocated, summarize, validate_facts, check_config, work_signature, portfolio_signature
 from ra_applicants.pipeline import PROJECT, prepare, generate, export, verify_export, load_run, body_for
 from ra_applicants.writing import GENERATOR_INSTRUCTIONS, render_application, validate_content, estimated_application_words
 from ra_applicants.records import work_product_text, distinct_work_products
-from scripts.audit_ra import audit, sensitivity
+from scripts.audit_ra import audit, gpa_matches_grades, sensitivity
 
 
 def fixture_content(facts):
@@ -304,6 +305,19 @@ class RAWorkflowTests(unittest.TestCase):
             value = row["facts"]["work_evidence"]["organization"]["observation"]
             path.write_text(path.read_text().replace(value,""))
             self.assertTrue(any("missing or unlinked" in error for error in audit(out)["errors"]))
+
+    def test_audit_gpa_check_rounds_half_up_exactly(self):
+        half = Counter({"B+":1,"B":3})                     # mean 3.075 exactly
+        self.assertTrue(gpa_matches_grades(half,3.08))
+        self.assertFalse(gpa_matches_grades(half,3.07))
+        self.assertTrue(gpa_matches_grades(Counter({"A":39,"B+":1}),3.98))   # 3.9825
+        self.assertFalse(gpa_matches_grades(Counter({"A":39,"B+":1}),3.99))
+        with tempfile.TemporaryDirectory() as d,contextlib.redirect_stdout(io.StringIO()):
+            root,out = Path(d)/"run",Path(d)/"export"
+            prepare(self.config(),root); generate(root,client=FakeAPI()); export(root,out)
+            rows = read_jsonl(out/"profiles.jsonl"); rows[0]["facts"]["undergraduate_gpa"] = round(rows[0]["facts"]["undergraduate_gpa"]+.01,2)
+            write_jsonl(out/"profiles.jsonl",rows)
+            self.assertTrue(any("GPA does not match grade ledger" in error for error in audit(out)["errors"]))
 
     def test_repairs_preserve_source_records(self):
         with tempfile.TemporaryDirectory() as d,contextlib.redirect_stdout(io.StringIO()):
