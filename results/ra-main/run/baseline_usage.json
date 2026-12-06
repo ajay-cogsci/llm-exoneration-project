@@ -1,0 +1,6 @@
+{
+  "key_usage_usd_before_main_run": 7.94365521,
+  "recorded": "2026-12-06",
+  "source": "First drive START line (GPT-5.4 mini, 2026-12-05 22:39:36) showed key usage $8.196438; minus $0.25278279 reported smoke-test and Sonnet-probe cost, which were billed before it",
+  "resettle_check": "billed since baseline $165.438953865 = reported $165.438954075 (all six main plans + runs/ra/probe/Claude-Sonnet-5.5); 36 reconciled attempts settled at $0"
+}

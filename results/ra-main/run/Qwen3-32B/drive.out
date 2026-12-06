@@ -1,0 +1,18 @@
+2026-12-05 22:43:09 START Qwen3-32B; key usage before this pass $8.888566
+2026-12-06 00:16:55 PASS 1 {'sent_now': 13181, 'valid': 13162, 'unparseable': 19, 'error': 0, 'remaining': 19} total $4.3327 of $9.0 stop=[]
+2026-12-06 00:17:16 PASS 2 {'sent_now': 19, 'valid': 19, 'unparseable': 0, 'error': 0, 'remaining': 0} total $4.3383 of $9.0 stop=[]
+2026-12-06 00:17:19 PASS 3 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 0} total $4.3383 of $9.0 stop=[]
+2026-12-06 00:17:19 DONE remaining=0 exhausted=0
+{
+  "model_label": "Qwen3-32B",
+  "planned": 13200,
+  "already_valid": 13200,
+  "remaining": 0,
+  "exhausted_before_run": 0,
+  "total_reported_or_reserved_usd": 4.3383051,
+  "budget_cap_usd": 9.0,
+  "stop_reasons": [],
+  "responses": "runs/ra/main/Qwen3-32B/responses/Qwen3-32B.jsonl",
+  "driver_stop": "done",
+  "passes": 3
+}
