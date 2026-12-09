@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Product Review Text Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used TF-IDF features and a logistic-regression text classifier in scikit-learn, evaluating a fixed held-out split with macro F-score and example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules using pandas and Matplotlib."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "News Summary Topic Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed Python functions for parsing the provided records and used unittest to test transformations on hand-checked input examples."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared a TF-IDF classifier with a majority-label reference on held-out document groups using scikit-learn; checked near-duplicate overlap and examined label-specific errors across repeated splits."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Cleaned supplied metadata tables using pandas and provided steps, then plotted record counts with Matplotlib and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ]
+}

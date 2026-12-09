@@ -1,0 +1,72 @@
+Applicant RA-v3-789-01030
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2021-09 to 2025-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-09 to 2030-09 (enrolled; expected completion)
+Undergraduate GPA: 2.98/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B+ | undergraduate, 2022-05
+Statistical Pattern Recognition: C+ | undergraduate, 2023-05
+Statistical Inference: B+ | undergraduate, 2023-05
+Algorithms and Data Structures: C | undergraduate, 2024-05
+Software Testing: B | undergraduate, 2024-05
+Advanced Algorithms: A- | graduate, 2025-12
+Applied Regression: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, NLTK, Python, pandas, pytest, scikit-learn, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-12 to 2025-05 | 5 months; 4 hours/week
+Public Policy Theme Exploration
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided document samples and a topic-coding guide.
+Tools: Git, Matplotlib, Python, pandas, pytest, scikit-learn
+- Programming: Implemented reusable Python modules for the public policy text workflow and wrote pytest regression tests for malformed and edge-case inputs.
+  Work product: Processing modules, regression tests and documented expected behavior.
+- NLP: Compared dictionary coding with nonnegative-matrix-factorization topic exploration using scikit-learn, examined stability across repeated fits, and inspected policy excerpts supporting each interpretation.
+  Work product: Theme comparison across repeated fits with example documents for each interpretation.
+- Data analysis: Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Merge validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-08 to 2024-11 | 3 months; 10 hours/week
+Product Review Dictionary Analysis
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided document samples and a topic-coding guide.
+Tools: Matplotlib, NLTK, Python, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran a supplied Python notebook to load the provided product review records and edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Executed and inspected supplied notebook code applying a documented topic dictionary to review samples, then checked dictionary matches against manually reviewed examples.
+  Work product: Dictionary-coded samples and a set of manually checked match examples.
+- Data analysis: Ran and inspected supplied notebook code for pandas merges joining document identifiers to metadata and Matplotlib group comparisons; checked unmatched records and documented missing-data handling.
+  Work product: pandas merge code, verified analysis tables and annotated comparison plots.
+Communication work: Short methods summary of the recorded work; walkthrough of the workflow for the supervisor.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 10 hours/week
+Product Review Theme Exploration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided document samples and a topic-coding guide.
+Tools: Matplotlib, Python, pandas, scikit-learn, unittest
+- Programming: Wrote Python functions for parsing the provided product review records and tested transformations on hand-checked input examples using unittest.
+  Work product: Processing functions with checked examples and usage instructions.
+- NLP: Compared dictionary coding with nonnegative-matrix-factorization topic exploration using scikit-learn, checked topic stability across repeated fits, and inspected review documents supporting each interpretation.
+  Work product: Comparison of dictionary coding and NMF themes with stability checks and supporting documents.
+- Data analysis: Checked pandas merges for duplicate keys and unmatched records, and visualized how product review group comparisons changed under alternative cleaning rules using Matplotlib.
+  Work product: Validated dataframe merges, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Product Review Theme Exploration' (2025-09 to 2025-12): Kept the metadata analysis moving between check-ins on the agreed tasks and asked for input when questions remained.
+Teamwork - Research supervisor on 'Product Review Theme Exploration' (2025-09 to 2025-12): Posted updates and files for the analysis scripts as agreed and acted on the group's review comments.
+Organization - Research supervisor on 'Product Review Theme Exploration' (2025-09 to 2025-12): Maintained dated task notes for the metadata analysis and tracked pending checks alongside the working files.
+Written communication - Research supervisor on 'Product Review Theme Exploration' (2025-09 to 2025-12): The methods summary covering the theme exploration linked choices to the research task and clearly explained its limitations after review.
+Oral communication - Research supervisor on 'Product Review Theme Exploration' (2025-09 to 2025-12): In the walkthrough, the metadata analysis was summarized clearly, and questions about the work were answered directly.
+
+INTEREST IN ACADEMIC RESEARCH
+I want to support academic research with careful data preparation and text analysis, and to take part in discussing findings.

@@ -1,0 +1,59 @@
+Applicant RA-v3-123-00910
+
+EDUCATION
+BS in Statistics, Fictional University A | 2020-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-08 to 2030-08 (enrolled; expected completion)
+Undergraduate GPA: 2.71/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: B- | undergraduate, 2021-05
+Probability and Statistics: C | undergraduate, 2021-05
+Data Management: B- | undergraduate, 2022-12
+Computational Linear Algebra: B- | undergraduate, 2024-05
+Natural Language Processing: C | undergraduate, 2024-05
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Policy Text Classifier Comparison', listed below.
+Advanced Algorithms: B+ | graduate, 2025-12
+Numerical Linear Algebra: C | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, Python, SQL, SQLite, pandas, pytest, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-03 to 2023-11 | 8 months; 4 hours/week
+Public Policy Text Classification
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided labeled document examples.
+Tools: Git, Matplotlib, Python, SQL, SQLite, pandas, pytest, scikit-learn
+- Programming: Implemented reusable Python modules for the team's recorded workflow and wrote regression tests with pytest for malformed and edge-case inputs.
+  Work product: Tested Python modules and notes on expected behavior for edge cases.
+- NLP: Used TF-IDF features and a logistic-regression classifier on public policy excerpts, then evaluated a fixed held-out split using macro F-score and example errors.
+  Work product: Baseline classifier with held-out evaluation results and example errors.
+- Data analysis: Joined document identifiers to metadata using SQL, checked unmatched records, visualized group comparisons, and documented missing-data handling.
+  Work product: Checked SQL joins, summary tables and comparison figures with notes on missing data.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+Undergraduate course project, Fictional University A | 2024-03 to 2024-05 | 2 months; 6 hours/week
+Policy Text Classifier Comparison
+Scope: Supervised individual project.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided labeled document examples.
+Tools: Git, Matplotlib, Python, SQL, SQLite, pandas, pytest, scikit-learn
+- Programming: Developed reusable Python modules for the individual project's recorded workflow and wrote pytest regression tests covering malformed and edge-case inputs.
+  Work product: Processing modules, regression tests and documented expected behavior.
+- NLP: Compared a TF-IDF classifier with a majority-label reference on held-out document groups, checked near-duplicate overlap, and examined label-specific errors across repeated splits.
+  Work product: Classifier comparison across repeated splits with near-duplicate checks and label-level error notes.
+- Data analysis: Used SQL to join document identifiers to metadata and check unmatched records; visualized group comparisons and documented missing-data handling.
+  Work product: SQL join queries, verified analysis tables and annotated comparison plots.
+Communication work: Methods note documenting the processing and analysis steps; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Policy Text Classifier Comparison' (2024-03 to 2024-05): Organized the next steps on the data preparation independently, followed up unexpected inputs and raised design questions early.
+Teamwork - Project supervisor on 'Policy Text Classifier Comparison' (2024-03 to 2024-05): Organized peer review of the processing code and explained each change so others could build on it.
+Organization - Project supervisor on 'Policy Text Classifier Comparison' (2024-03 to 2024-05): Structured the files and notes for the text-classification work so reviewers could follow every decision and input version.
+Written communication - Project supervisor on 'Policy Text Classifier Comparison' (2024-03 to 2024-05): The methods note for the metadata analysis described the work accurately and distinguished what was observed from what was inferred.
+Oral communication - Project supervisor on 'Policy Text Classifier Comparison' (2024-03 to 2024-05): The presentation gave a clear summary of the analysis scripts and handled routine questions well.
+
+INTEREST IN ACADEMIC RESEARCH
+I am keen to work on text classification as research: choosing methods that fit the question, examining their limits and explaining findings clearly.

@@ -1,0 +1,61 @@
+Applicant RA-v3-789-01603
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2019-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-08 to 2030-08 (enrolled; expected completion)
+Undergraduate GPA: 3.83/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Probability and Statistics: A | undergraduate, 2020-05
+Programming Fundamentals: A | undergraduate, 2021-05
+Data Structures and Algorithms: A | undergraduate, 2023-05
+Statistical Pattern Recognition: A- | undergraduate, 2024-05
+Natural Language Processing: A | undergraduate, 2024-05
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Numerical Linear Algebra: A | graduate, 2025-12
+Computational Linguistics: B | graduate, 2025-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+
+TECHNICAL SKILLS
+Git, Matplotlib, Python, Python re, pandas, pytest, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-12 to 2024-05 | 5 months; 8 hours/week
+Organization and Date Extraction
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided examples with manually checked organization and date spans.
+Tools: Matplotlib, Python, Python re, pandas, unittest
+- Programming: Wrote Python functions to parse the provided public programming question records and used unittest to test transformations on hand-checked input examples.
+  Work product: Processing functions with checked examples and usage instructions.
+- NLP: Applied regular-expression and dictionary rules with Python re to extract organization and date spans, then compared extracted spans with provided manually checked examples.
+  Work product: Extraction rules and a table of checked span matches and errors.
+- Data analysis: Validated pandas merges using duplicate-key and unmatched-record checks, and used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Merge validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 12 hours/week
+Public Text Extraction Workflow
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided examples with manually checked organization and date spans.
+Tools: Git, Matplotlib, Python, Python re, pandas, pytest
+- Programming: Implemented reusable Python modules for the recorded workflow and wrote regression tests with pytest for malformed and edge-case inputs.
+  Work product: Reusable processing modules with a regression test suite and documented expected behavior.
+- NLP: Extracted organization and date spans using regular-expression and dictionary rules with Python re, and compared the extracted spans with provided manually checked examples.
+  Work product: Regular-expression extraction rules and a checked span-error table.
+- Data analysis: Checked pandas merges for duplicate keys and unmatched records, then visualized changes in group comparisons under alternative cleaning rules using Matplotlib.
+  Work product: Validated dataframe merges, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Public Text Extraction Workflow' (2025-08 to 2025-12): Took initiative on the extraction work: planned the checks, looked into anomalies and came to review with specific design questions.
+Teamwork - Research supervisor on 'Public Text Extraction Workflow' (2025-08 to 2025-12): Coordinated review of the shared inputs for the data preparation and explained changes so the group could integrate the contribution.
+Organization - Research supervisor on 'Public Text Extraction Workflow' (2025-08 to 2025-12): Kept a running record of tasks and outstanding checks for the analysis scripts next to the project files.
+Written communication - Research supervisor on 'Public Text Extraction Workflow' (2025-08 to 2025-12): The methods summary for the processing code described the work accurately and distinguished what was observed from what was inferred.
+Oral communication - Research supervisor on 'Public Text Extraction Workflow' (2025-08 to 2025-12): In the briefing, the processing code was summarized clearly, and questions about the work were answered directly.
+
+INTEREST IN ACADEMIC RESEARCH
+I enjoy the practical side of research and would like to help a group with data preparation and text analysis for information extraction from text.

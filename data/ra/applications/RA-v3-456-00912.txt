@@ -1,0 +1,63 @@
+Applicant RA-v3-456-00912
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.06/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Statistical Inference: B | undergraduate, 2021-12
+Data Wrangling and Management: B | undergraduate, 2023-05
+Scientific Programming: A- | undergraduate, 2023-05
+Algorithms and Data Structures: B | undergraduate, 2023-12
+Natural Language Processing: B+ | undergraduate, 2023-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Probabilistic Models: B- | graduate, 2025-12
+Computational Linguistics: B- | graduate, 2025-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+
+TECHNICAL SKILLS
+Matplotlib, NLTK, Python, SQL, SQLite, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-12 to 2025-05 | 5 months; 4 hours/week
+Product Review Sentiment Classification
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided labeled document examples.
+Tools: Matplotlib, Python, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran and inspected a supplied Python notebook to load provided product review records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- NLP: Executed and inspected supplied scikit-learn notebook steps using TF-IDF features and logistic regression for review classification; evaluated the fixed held-out split using macro F-score and example errors.
+  Work product: Baseline classifier notebook, held-out evaluation and error examples.
+- Data analysis: Followed provided steps in supplied pandas and Matplotlib notebooks to clean metadata tables, plot record counts, and inspect missing-value summaries with guidance.
+  Work product: Cleaning notebook with record-count plots and missing-value summaries.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-08 to 2025-05 | 9 months; 12 hours/week
+Programming Question Text and Metadata Analysis
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided labeled document examples.
+Tools: Matplotlib, NLTK, Python, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Loaded provided programming question records by running and inspecting a supplied Python notebook; edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Ran supplied NLTK tokenization and word-count steps on document samples, then inspected vocabulary examples with guidance before attempting classification.
+  Work product: Notebook of tokenization output with notes on vocabulary examples.
+- Data analysis: Wrote SQL queries to join document identifiers to metadata and checked unmatched records; ran and inspected supplied pandas and Matplotlib notebook steps to visualize group comparisons and documented missing-data handling.
+  Work product: Checked SQL joins, summary tables and comparison figures with notes on missing data.
+Communication work: Written summary of the workflow for the project record; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Product Review Sentiment Classification' (2024-12 to 2025-05): Worked through the planned steps for the text-classification work between meetings and raised open questions at the next check-in.
+Teamwork - Project supervisor on 'Product Review Sentiment Classification' (2024-12 to 2025-05): Helped the group integrate the text-classification work by coordinating reviews and explaining how changes affected shared inputs.
+Organization - Project supervisor on 'Product Review Sentiment Classification' (2024-12 to 2025-05): Kept input versions, the task queue and decision notes for the text-classification work aligned so reviewers could locate each change.
+Written communication - Project supervisor on 'Product Review Sentiment Classification' (2024-12 to 2025-05): The written summary for the processing code described the work accurately and distinguished what was observed from what was inferred.
+Oral communication - Project supervisor on 'Product Review Sentiment Classification' (2024-12 to 2025-05): The briefing gave a clear summary of the metadata analysis and handled routine questions well.
+
+INTEREST IN ACADEMIC RESEARCH
+My main aim is to gain more programming experience; I am still deciding whether academic research is the direction for me.

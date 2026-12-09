@@ -1,0 +1,60 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "News Summary Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load the provided news records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied scikit-learn notebook code using TF-IDF features and logistic regression; examined fixed held-out evaluation through macro F-score and example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Ran and inspected supplied pandas and Matplotlib notebook code to validate merges through duplicate-key and unmatched-record checks and examine visualized group comparisons under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Research Abstract Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided research abstract records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used TF-IDF features and a logistic-regression classifier in scikit-learn for research abstracts, evaluating a fixed held-out split with macro F-score and example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Programming Question Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed Python parsing functions for the provided programming question records and used unittest to test transformations on hand-checked input examples."
+        },
+        {
+          "domain": "nlp",
+          "text": "Applied TF-IDF features and a logistic-regression text classifier using scikit-learn, then evaluated a fixed held-out split of programming questions through macro F-score and example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to post metadata using pandas merges and checked unmatched records; visualized group comparisons with Matplotlib and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}

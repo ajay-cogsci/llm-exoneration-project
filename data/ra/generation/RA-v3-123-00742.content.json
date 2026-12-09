@@ -1,0 +1,78 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Policy Text Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load public policy records, inspected its execution, and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied notebooks comparing TF-IDF and pretrained sentence-embedding retrieval on held-out judged queries; examined recall at fixed cutoffs and grouped retrieval errors by query type."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Wrote SQL queries joining document identifiers to metadata and checked unmatched records; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Product Review Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded public product review records by running a supplied Python notebook, inspected its execution, and made edits to simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used supplied notebooks to rank documents for provided queries using TF-IDF similarity, inspected the rankings, and checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to product metadata with separately written SQL queries and checked unmatched records; executed and inspected supplied notebooks for group-comparison visualizations and documented missing-data handling."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Organization and Date Extraction",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Executed a supplied Python notebook to load public news summary records, inspected its execution, and modified simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ran and inspected supplied notebook code using regular-expression and dictionary rules to extract organization and date spans, then compared extracted spans with provided manually checked examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked unmatched records after joining document identifiers to publication metadata using separately written SQL queries; ran and inspected supplied notebooks to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Programming Question Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Used a supplied Python notebook to load public programming question records, inspected its execution, and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ranked documents for provided queries by executing supplied TF-IDF similarity notebook code, inspected the rankings, and checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Prepared SQL queries joining document identifiers to post metadata and checked unmatched records; executed and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}

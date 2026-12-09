@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Policy Text Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided public policy records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "nlp",
+          "text": "Applied a documented topic dictionary to public policy document samples using NLTK and checked dictionary matches against manually reviewed examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Research Abstract Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Implemented reusable Python modules for the research abstract workflow and wrote regression tests with pytest for malformed and edge-case inputs."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used NLTK to apply a documented topic dictionary to research abstract samples, checking dictionary matches against manually reviewed examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked pandas merges for duplicate keys and unmatched records and visualized with Matplotlib how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ]
+}

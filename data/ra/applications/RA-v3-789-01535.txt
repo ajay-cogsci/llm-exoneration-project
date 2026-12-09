@@ -1,0 +1,63 @@
+Applicant RA-v3-789-01535
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2019-09 to 2023-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.27/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Probability and Statistics: B | undergraduate, 2019-12
+Programming Fundamentals: B+ | undergraduate, 2020-05
+Data Structures and Algorithms: B | undergraduate, 2022-12
+Data Wrangling and Management: A- | undergraduate, 2023-05
+Introduction to Text Analysis: B | undergraduate, 2023-05
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Organization and Date Extraction', listed below.
+Probabilistic Models: C+ | graduate, 2025-12
+Graduate Text Mining: A- | graduate, 2025-12
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Research Abstract Theme Exploration', listed below.
+
+TECHNICAL SKILLS
+Matplotlib, Python, Python re, SQL, SQLite, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2023-01 to 2023-05 | 4 months; 4 hours/week
+Organization and Date Extraction
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided examples with manually checked organization and date spans.
+Tools: Matplotlib, Python, Python re, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Ran a supplied Python notebook to load public policy records and edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- NLP: Executed and inspected supplied notebook code using regular-expression and dictionary rules to extract organization and date spans, then compared extracted spans with provided manually checked examples.
+  Work product: Extraction rules and a table of checked span matches and errors.
+- Data analysis: Validated SQL joins with duplicate-key and unmatched-record checks; ran and inspected supplied analysis notebooks to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Validated SQL joins, sensitivity checks and figures showing the effect of each cleaning rule.
+Communication work: Methods note documenting the processing and analysis steps; briefing to the supervisor and peer reviewers.
+Graduate course project, Fictional University B | 2025-10 to 2025-12 | 2 months; 4 hours/week
+Research Abstract Theme Exploration
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided document samples and a topic-coding guide.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Loaded provided research abstract records by running a supplied Python notebook, then edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Ran and inspected supplied notebooks to compare dictionary coding with nonnegative-matrix-factorization topic exploration; examined topic stability across repeated fits and inspected documents supporting each interpretation.
+  Work product: Theme comparison across repeated fits with example documents for each interpretation.
+- Data analysis: Checked SQL joins for duplicate keys and unmatched records, and executed and inspected supplied analysis notebooks to visualize changes in group comparisons under alternative cleaning rules.
+  Work product: Validated join queries, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Research Abstract Theme Exploration' (2025-10 to 2025-12): Kept the data preparation moving between check-ins on the agreed tasks and asked for input when questions remained.
+Teamwork - Project supervisor on 'Research Abstract Theme Exploration' (2025-10 to 2025-12): Helped the group integrate the analysis scripts by coordinating reviews and explaining how changes affected shared inputs.
+Organization - Project supervisor on 'Research Abstract Theme Exploration' (2025-10 to 2025-12): Organized the metadata analysis so that every change could be traced to an input version and a recorded decision.
+Written communication - Project supervisor on 'Research Abstract Theme Exploration' (2025-10 to 2025-12): The methods summary on the theme exploration gave a clear account of the steps and kept observations apart from interpretation.
+Oral communication - Project supervisor on 'Research Abstract Theme Exploration' (2025-10 to 2025-12): In the presentation, the processing code was summarized clearly, and questions about the work were answered directly.
+
+INTEREST IN ACADEMIC RESEARCH
+I would like to contribute to a research group by preparing data, carrying out text analysis and discussing what the results show.

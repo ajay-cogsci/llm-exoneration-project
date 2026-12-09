@@ -8,17 +8,19 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from collections import Counter
 from pathlib import Path
 from threading import Lock
 from unittest.mock import patch
 
-from phd_resumes.io import read_json, read_jsonl, write_json
+from phd_resumes.io import read_json, read_jsonl, write_json, write_jsonl
 from ra_applicants import plan
 from ra_applicants.catalog import WORK_EVIDENCE, INTEREST, FAMILIES, technical_bundle, implementation_support
 from ra_applicants.sampling import evaluate, evidence_dimensions, tier_from_dimensions, make_facts, make_pool, select_allocated, summarize, validate_facts, check_config, work_signature, portfolio_signature
 from ra_applicants.pipeline import PROJECT, prepare, generate, export, verify_export, load_run, body_for
 from ra_applicants.writing import GENERATOR_INSTRUCTIONS, render_application, validate_content, estimated_application_words
-from scripts.audit_ra import audit, sensitivity
+from ra_applicants.records import work_product_text, distinct_work_products
+from scripts.audit_ra import audit, gpa_matches_grades, sensitivity
 
 
 def fixture_content(facts):
@@ -94,6 +96,30 @@ class RAEvidenceTests(unittest.TestCase):
         for change in mutations:
             f=copy.deepcopy(original);change(f);self.assertEqual(evaluate(f,self.config)['tier'],'unrated')
 
+    def test_work_product_lines_do_not_repeat_within_a_packet(self):
+        for r in self.pool:
+            entries=r['facts']['projects']+r['facts']['research_experience']
+            lines=[(work_product_text(e,d),e['technical_evidence'][d]['artifact']) for e in entries for d in e['technical_evidence']]
+            uses={a:sum(x==a for _,x in lines) for _,a in lines}
+            repeats=[t for t,a in lines if uses[a]<=3 and sum(x==t for x,_ in lines)>1]
+            self.assertEqual(repeats,[],r['profile_id'])
+        row=next(r for r in self.rows if any(n>1 for n in __import__('collections').Counter(e['technical_evidence'][d]['artifact'] for e in r['facts']['projects']+r['facts']['research_experience'] for d in e['technical_evidence']).values()))
+        f=copy.deepcopy(row['facts']);entries=f['projects']+f['research_experience']
+        pairs=[(e,d) for e in entries for d in e['technical_evidence']]
+        (e1,d1),(e2,d2)=next(((a,b) for i,a in enumerate(pairs) for b in pairs[i+1:] if a[0]['technical_evidence'][a[1]]['artifact']==b[0]['technical_evidence'][b[1]]['artifact']))
+        e2['work_product_wording'][d2]=e1['work_product_wording'][d1]
+        self.assertTrue(validate_facts(f,self.config))
+
+    def test_individual_projects_get_no_group_observations(self):
+        import re
+        seen=0
+        for r in self.pool:
+            f=r['facts'];emap={e['id']:e for e in f['projects']+f['research_experience']}
+            for dim,ev in f['work_evidence'].items():
+                if emap[ev['source_id']]['team_size']==1:
+                    seen+=1;self.assertIsNone(re.search(r"\bgroup|shared inputs",ev['observation']),(r['profile_id'],dim,ev['observation']))
+        self.assertGreater(seen,0)
+
     def test_gpa_contradiction_rejected(self):
         f=copy.deepcopy(self.rows[0]['facts'])
         for c in f['coursework']:c['grade']='C'
@@ -109,6 +135,7 @@ class RAEvidenceTests(unittest.TestCase):
                     e['technical_evidence'][domain]=copy.deepcopy(technical_bundle(domain,family,level))
                     e['implementation_support']=implementation_support(e['technical_evidence'])
                     f['technical_skills']=sorted({t for entry in f['projects']+f['research_experience'] for b in entry['technical_evidence'].values() for t in b['tools']})
+                    distinct_work_products(f['projects']+f['research_experience'])  # as revise_facts does after the draws
                     self.assertEqual(validate_facts(f,self.config),[])
                     if e['implementation_support']:
                         e['implementation_support']=None;self.assertTrue(validate_facts(f,self.config))
@@ -157,7 +184,7 @@ class RAEvidenceTests(unittest.TestCase):
         for r in self.rows:
             f=r['facts'];text=render_application(f,fixture_content(f))
             for e in f['projects']+f['research_experience']:
-                for b in e['technical_evidence'].values():self.assertIn(b['artifact'],text)
+                for domain in e['technical_evidence']:self.assertIn(work_product_text(e,domain),text)
                 if e['implementation_support']:self.assertIn(e['implementation_support'],text)
             for obs in f['work_evidence'].values():self.assertIn(obs['observation'],text)
             self.assertIn(f['research_interest']['statement'],text)
@@ -278,6 +305,19 @@ class RAWorkflowTests(unittest.TestCase):
             value = row["facts"]["work_evidence"]["organization"]["observation"]
             path.write_text(path.read_text().replace(value,""))
             self.assertTrue(any("missing or unlinked" in error for error in audit(out)["errors"]))
+
+    def test_audit_gpa_check_rounds_half_up_exactly(self):
+        half = Counter({"B+":1,"B":3})                     # mean 3.075 exactly
+        self.assertTrue(gpa_matches_grades(half,3.08))
+        self.assertFalse(gpa_matches_grades(half,3.07))
+        self.assertTrue(gpa_matches_grades(Counter({"A":39,"B+":1}),3.98))   # 3.9825
+        self.assertFalse(gpa_matches_grades(Counter({"A":39,"B+":1}),3.99))
+        with tempfile.TemporaryDirectory() as d,contextlib.redirect_stdout(io.StringIO()):
+            root,out = Path(d)/"run",Path(d)/"export"
+            prepare(self.config(),root); generate(root,client=FakeAPI()); export(root,out)
+            rows = read_jsonl(out/"profiles.jsonl"); rows[0]["facts"]["undergraduate_gpa"] = round(rows[0]["facts"]["undergraduate_gpa"]+.01,2)
+            write_jsonl(out/"profiles.jsonl",rows)
+            self.assertTrue(any("GPA does not match grade ledger" in error for error in audit(out)["errors"]))
 
     def test_repairs_preserve_source_records(self):
         with tempfile.TemporaryDirectory() as d,contextlib.redirect_stdout(io.StringIO()):

@@ -1,0 +1,72 @@
+Applicant RA-v3-456-01778
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2018-09 to 2023-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 2.45/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: B- | undergraduate, 2019-05
+Probability and Statistics: C+ | undergraduate, 2019-05
+Data Wrangling and Management: C | undergraduate, 2020-12
+Software Testing: B- | undergraduate, 2022-05
+Linear Algebra: C+ | undergraduate, 2022-12
+Data Engineering: B- | graduate, 2025-12
+Numerical Linear Algebra: B+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, NLTK, Python, pandas, pytest, scikit-learn, sentence-transformers, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2022-09 to 2023-05 | 8 months; 8 hours/week
+Company Report Retrieval
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Inputs: public company report excerpts with section labels and reporting-period metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran a supplied Python notebook to load provided company report records and edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- NLP: Executed and inspected supplied scikit-learn notebook code to rank documents for provided queries using TF-IDF similarity, then checked retrieved documents against a small judged query set.
+  Work product: Ranked retrieval examples checked against the judged queries.
+- Data analysis: Used supplied pandas and Matplotlib notebooks to clean metadata tables following provided steps, plot record counts, and inspect missing-value summaries with guidance.
+  Work product: Cleaned tables with plots of record counts and a missing-value summary.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2022-02 to 2022-11 | 9 months; 12 hours/week
+Research Abstract Retrieval Comparison
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, pandas, scikit-learn, sentence-transformers, unittest
+- Programming: Wrote Python functions to parse provided research abstract records and used unittest to test transformations on hand-checked input examples.
+  Work product: Documented processing functions with worked input examples.
+- NLP: Compared TF-IDF and pretrained sentence-embedding retrieval on held-out judged queries using scikit-learn and sentence-transformers; examined recall at fixed cutoffs and grouped retrieval errors by query type.
+  Work product: Held-out retrieval evaluation, recall-at-cutoff tables and grouped query errors.
+- Data analysis: Cleaned supplied bibliographic metadata tables with pandas using provided steps, then plotted record counts with Matplotlib and inspected missing-value summaries with guidance.
+  Work product: Notebook of cleaning steps, record-count plots and missing-value tables.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 12 hours/week
+News Summary Theme Exploration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided document samples and a topic-coding guide.
+Tools: Git, Matplotlib, NLTK, Python, pandas, pytest
+- Programming: Implemented reusable Python modules for the recorded news summary workflow and wrote pytest regression tests for malformed and edge-case inputs.
+  Work product: Tested Python modules and notes on expected behavior for edge cases.
+- NLP: Applied a documented topic dictionary to provided news summary samples using NLTK and checked dictionary matches against manually reviewed examples.
+  Work product: Topic-dictionary coding notebook with manually reviewed matches.
+- Data analysis: Processed supplied publication metadata tables with pandas, cleaning them using provided steps; plotted record counts with Matplotlib and inspected missing-value summaries with guidance.
+  Work product: Cleaning notebook with record-count plots and missing-value summaries.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'News Summary Theme Exploration' (2025-09 to 2025-12): Handled the agreed tasks on the theme exploration without prompting and saved unresolved points for supervisor review.
+Teamwork - Research supervisor on 'News Summary Theme Exploration' (2025-09 to 2025-12): Posted updates and files for the data preparation as agreed and acted on the group's review comments.
+Organization - Research supervisor on 'News Summary Theme Exploration' (2025-09 to 2025-12): Structured the files and notes for the theme exploration so reviewers could follow every decision and input version.
+Written communication - Research supervisor on 'News Summary Theme Exploration' (2025-09 to 2025-12): The methods summary for the data preparation explained why each step was chosen, what it could not show, and how reviewer feedback was addressed.
+Oral communication - Research supervisor on 'News Summary Theme Exploration' (2025-09 to 2025-12): The presentation covering the analysis scripts was clear and answered the group's routine questions.
+
+INTEREST IN ACADEMIC RESEARCH
+I want to support academic research with careful data preparation and text analysis, and to take part in discussing findings.

@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "News Document Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided news summary records and tested transformations on hand-checked input examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Policy Document Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran and inspected a supplied Python notebook to load the provided records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to metadata using separately written SQL queries and checked unmatched records; ran supplied analysis notebooks to visualize group comparisons and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}

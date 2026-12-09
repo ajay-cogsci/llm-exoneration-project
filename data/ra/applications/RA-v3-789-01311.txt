@@ -1,0 +1,55 @@
+Applicant RA-v3-789-01311
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2020-09 to 2025-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-09 to 2031-09 (enrolled; expected completion)
+Undergraduate GPA: 3.02/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: A- | undergraduate, 2021-05
+Statistical Inference: B | undergraduate, 2021-05
+Natural Language Processing: B- | undergraduate, 2022-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Data Management: B+ | undergraduate, 2024-12
+Statistical Pattern Recognition: C+ | undergraduate, 2024-12
+Probabilistic Models: B+ | graduate, 2025-12
+Statistical Learning: B- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, Python, SQL, SQLite, pandas, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-09 to 2025-05 | 8 months; 8 hours/week
+News Document Metadata Integration
+Scope: Supervised individual project.
+Inputs: public news summaries with topic labels and publication metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Ran and inspected a supplied Python notebook to load the provided news records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- Data analysis: Wrote SQL queries joining document identifiers to metadata and checked unmatched records; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling.
+  Work product: Checked SQL joins, summary tables and comparison figures with notes on missing data.
+Communication work: Written summary of the workflow for the project record; progress presentation at a group meeting.
+Graduate course project, Fictional University B | 2025-09 to 2025-12 | 3 months; 8 hours/week
+Programming Question Metadata Integration
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, unittest
+- Programming: Contributed Python functions for parsing the provided programming question records and tested transformations on hand-checked input examples as an individual contribution to the team project.
+  Work product: Documented processing functions with worked input examples.
+- Data analysis: Validated SQL joins with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules for the provided programming question records.
+  Work product: Validated join queries, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Programming Question Metadata Integration' (2025-09 to 2025-12): Completed the agreed routine tasks on the processing code between check-ins and brought unresolved questions to review.
+Teamwork - Project supervisor on 'Programming Question Metadata Integration' (2025-09 to 2025-12): Coordinated review of the shared inputs for the data preparation and explained changes so the group could integrate the contribution.
+Organization - Project supervisor on 'Programming Question Metadata Integration' (2025-09 to 2025-12): Maintained dated task notes for the metadata analysis and tracked pending checks alongside the working files.
+Written communication - Project supervisor on 'Programming Question Metadata Integration' (2025-09 to 2025-12): The methods summary for the processing code described the work accurately and distinguished what was observed from what was inferred.
+Oral communication - Project supervisor on 'Programming Question Metadata Integration' (2025-09 to 2025-12): The briefing on the analysis scripts made the reasoning behind each choice clear and answered questions without claiming more than the results showed.
+
+INTEREST IN ACADEMIC RESEARCH
+I am interested in this role mainly as a way to strengthen my programming while I consider whether research suits me.

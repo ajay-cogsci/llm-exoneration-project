@@ -1,0 +1,33 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Product Review Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided product review records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules using pandas and Matplotlib."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Company Report Metadata Visualization",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran and inspected a supplied Python notebook to load the provided company report records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked separately written SQL joins for duplicate keys and unmatched records; ran and inspected supplied analysis notebooks to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": []
+}

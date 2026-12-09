@@ -1,0 +1,78 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Policy Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse provided public policy records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ran supplied NLTK tokenization and frequency-count steps on document samples, then inspected frequent terms with guidance using the topic-coding guide."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated pandas merges with duplicate-key and unmatched-record checks, and used Matplotlib to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Programming Question Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Executed a supplied Python notebook to load provided programming question records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ran and inspected supplied scikit-learn notebook steps using TF-IDF features and logistic-regression classification, evaluating a fixed held-out split through macro F-score and example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Using supplied notebooks, ran and inspected pandas merge validation with duplicate-key and unmatched-record checks, and examined Matplotlib visualizations of group comparisons under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Public Policy Text Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed Python functions for parsing provided public policy records and used unittest to test transformations against hand-checked input examples."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used scikit-learn TF-IDF features and a logistic-regression text classifier on public policy excerpts, evaluating a fixed held-out split with macro F-score and example errors."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked pandas merges for duplicate keys and unmatched records, and visualized changes in group comparisons under alternative cleaning rules using Matplotlib."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Company Report Text Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided company report records by running a supplied Python notebook, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied scikit-learn notebook steps ranking documents for provided queries using TF-IDF similarity, then checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Ran supplied pandas merge checks for duplicate keys and unmatched records, inspected their outputs, and analyzed supplied Matplotlib visualizations showing how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ]
+}

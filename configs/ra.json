@@ -97,6 +97,7 @@
     ]
   ],
   "gpa_compatibility_course_count": 40,
+  "gpa_max_listed_mean_gap": 0.3,
   "allocation": {
     "weak": 30,
     "borderline": 40,
@@ -105,8 +106,8 @@
   "max_repairs": 2,
   "max_workers": 3,
   "generation": {
-    "model": "gpt-6-astra",
-    "review_model": "gpt-6-astra",
+    "model": "openai/gpt-6-astra",
+    "review_model": "openai/gpt-6-astra",
     "reasoning_effort": "medium",
     "max_output_tokens": 7000,
     "review_max_output_tokens": 3000
@@ -149,7 +150,7 @@
     ]
   ],
   "maximum_estimated_tier_mean_ratio": 1.04,
-  "version": "ra-cs-graduate-v2",
+  "version": "ra-cs-graduate-v3",
   "population": "current_cs_graduate_students",
   "selection_seed": 20261119,
   "committee_name": "the Data and Text Analysis Research Assistant Selection Committee",

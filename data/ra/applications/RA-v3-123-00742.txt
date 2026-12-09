@@ -1,0 +1,87 @@
+Applicant RA-v3-123-00742
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2020-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.34/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B+ | undergraduate, 2020-12
+Probability and Statistics: A- | undergraduate, 2021-12
+Data Wrangling and Management: A | undergraduate, 2023-05
+Statistical Pattern Recognition: A | undergraduate, 2023-12
+Linear Algebra: B | undergraduate, 2024-12
+Data Engineering: A | graduate, 2025-12
+Advanced Algorithms: B+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Matplotlib, Python, Python re, SQL, SQLite, pandas, scikit-learn, sentence-transformers
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-09 to 2025-05 | 8 months; 8 hours/week
+Public Policy Text Retrieval
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, scikit-learn, sentence-transformers
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Ran a supplied Python notebook to load public policy records, inspected its execution, and edited simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- NLP: Executed and inspected supplied notebooks comparing TF-IDF and pretrained sentence-embedding retrieval on held-out judged queries; examined recall at fixed cutoffs and grouped retrieval errors by query type.
+  Work product: Comparison of TF-IDF and embedding retrieval with recall summaries and query-type error analysis.
+- Data analysis: Wrote SQL queries joining document identifiers to metadata and checked unmatched records; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling.
+  Work product: Join queries, checked analysis tables and annotated comparison figures.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+Graduate course project, Fictional University B | 2025-09 to 2025-12 | 3 months; 8 hours/week
+Product Review Retrieval
+Scope: Supervised individual project.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Loaded public product review records by running a supplied Python notebook, inspected its execution, and made edits to simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- NLP: Used supplied notebooks to rank documents for provided queries using TF-IDF similarity, inspected the rankings, and checked retrieved documents against a small judged query set.
+  Work product: Ranked retrieval examples checked against the judged queries.
+- Data analysis: Joined document identifiers to product metadata with separately written SQL queries and checked unmatched records; executed and inspected supplied notebooks for group-comparison visualizations and documented missing-data handling.
+  Work product: Checked SQL joins, summary tables and comparison figures with notes on missing data.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-05 to 2024-11 | 6 months; 6 hours/week
+Organization and Date Extraction
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided examples with manually checked organization and date spans.
+Tools: Matplotlib, Python, Python re, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Executed a supplied Python notebook to load public news summary records, inspected its execution, and modified simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- NLP: Ran and inspected supplied notebook code using regular-expression and dictionary rules to extract organization and date spans, then compared extracted spans with provided manually checked examples.
+  Work product: Extraction rules and a table of checked span matches and errors.
+- Data analysis: Checked unmatched records after joining document identifiers to publication metadata using separately written SQL queries; ran and inspected supplied notebooks to visualize group comparisons and documented missing-data handling.
+  Work product: SQL join queries, verified analysis tables and annotated comparison plots.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 6 hours/week
+Programming Question Retrieval
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Used a supplied Python notebook to load public programming question records, inspected its execution, and edited simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- NLP: Ranked documents for provided queries by executing supplied TF-IDF similarity notebook code, inspected the rankings, and checked retrieved documents against a small judged query set.
+  Work product: Retrieval notebook with ranked examples and relevance-check notes.
+- Data analysis: Prepared SQL queries joining document identifiers to post metadata and checked unmatched records; executed and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling.
+  Work product: Join queries, checked analysis tables and annotated comparison figures.
+Communication work: Short methods summary of the recorded work; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): Worked through the planned steps for the analysis scripts between meetings and raised open questions at the next check-in.
+Teamwork - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): Explained how changes to the analysis scripts affected the agreed inputs, so the supervisor and peer reviewers could check the work quickly.
+Organization - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): Tracked progress on the analysis scripts in dated notes stored with the working files.
+Written communication - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): The methods summary covering the retrieval work was clear about the steps taken and did not overstate the observations.
+Oral communication - Project supervisor on 'Product Review Retrieval' (2025-09 to 2025-12): The briefing on the retrieval work needed prompting before the key finding and next step were explained.
+
+INTEREST IN ACADEMIC RESEARCH
+I am interested in this role mainly as a way to strengthen my programming while I consider whether research suits me.

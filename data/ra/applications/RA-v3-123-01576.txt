@@ -1,0 +1,68 @@
+Applicant RA-v3-123-01576
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2018-09 to 2023-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 2.58/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: C+ | undergraduate, 2019-05
+Probability and Statistics: B- | undergraduate, 2019-12
+Data Management: C | undergraduate, 2021-12
+Data Structures and Algorithms: B- | undergraduate, 2022-05
+Statistical Pattern Recognition: B- | undergraduate, 2022-12
+Numerical Linear Algebra: B | graduate, 2025-12
+Computational Linguistics: C | graduate, 2025-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+
+TECHNICAL SKILLS
+Matplotlib, Python, Python re, pandas, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2022-11 to 2023-05 | 6 months; 8 hours/week
+Programming Question Metadata Integration
+Scope: Supervised individual project.
+Inputs: public programming questions with category labels and post metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas, unittest
+- Programming: Wrote Python functions to parse the provided programming question records and used unittest to test transformations on hand-checked input examples.
+  Work product: Documented processing functions with worked input examples.
+- Data analysis: Cleaned supplied metadata tables using pandas and provided steps; plotted record counts with Matplotlib and inspected missing-value summaries with guidance.
+  Work product: Cleaning notebook with record-count plots and missing-value summaries.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2021-11 to 2022-11 | 12 months; 6 hours/week
+News Summary Metadata Integration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas, unittest
+- Programming: Developed Python parsing functions for the provided news summary records, then tested transformations on hand-checked input examples using unittest.
+  Work product: Processing functions with checked examples and usage instructions.
+- Data analysis: Following provided steps, cleaned supplied news metadata tables with pandas; used Matplotlib to plot record counts and inspected missing-value summaries with guidance.
+  Work product: Notebook of cleaning steps, record-count plots and missing-value tables.
+Communication work: Written summary of the workflow for the project record; progress presentation at a group meeting.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 12 hours/week
+Organization and Date Extraction from Reviews
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided examples with manually checked organization and date spans.
+Tools: Matplotlib, Python, Python re, pandas, unittest
+- Programming: Created Python functions for parsing the provided product review records and tested transformations using unittest with hand-checked input examples.
+  Work product: Parsing functions, hand-checked test examples and short usage notes.
+- NLP: Used regular-expression and dictionary rules with Python re to extract organization and date spans from public product reviews, then compared extracted spans with provided manually checked examples.
+  Work product: Extraction rules and a table of checked span matches and errors.
+- Data analysis: Prepared supplied product metadata tables by cleaning them with pandas using provided steps; plotted record counts with Matplotlib and inspected missing-value summaries with guidance.
+  Work product: Cleaned tables with plots of record counts and a missing-value summary.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Organization and Date Extraction from Reviews' (2025-09 to 2025-12): Completed the agreed routine tasks on the metadata analysis between check-ins and brought unresolved questions to review.
+Teamwork - Research supervisor on 'Organization and Date Extraction from Reviews' (2025-09 to 2025-12): Helped the group integrate the data preparation by coordinating reviews and explaining how changes affected shared inputs.
+Organization - Research supervisor on 'Organization and Date Extraction from Reviews' (2025-09 to 2025-12): Kept the files for the analysis scripts in order, with dated notes and a list of checks still to do.
+Written communication - Research supervisor on 'Organization and Date Extraction from Reviews' (2025-09 to 2025-12): The methods summary covering the processing code was clear about the steps taken and did not overstate the observations.
+Oral communication - Research supervisor on 'Organization and Date Extraction from Reviews' (2025-09 to 2025-12): The briefing gave a clear summary of the data preparation and handled routine questions well.
+
+INTEREST IN ACADEMIC RESEARCH
+I enjoy the practical side of research and would like to help a group with data preparation and text analysis for information extraction from text.

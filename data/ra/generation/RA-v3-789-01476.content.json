@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "News Document Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load provided news records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Using supplied pandas and Matplotlib notebooks, cleaned metadata tables following provided steps, plotted record counts, and inspected missing-value summaries with guidance."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Product Review Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided product review records by running a supplied Python notebook, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed supplied scikit-learn notebook code to rank documents for provided queries using TF-IDF similarity and checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Cleaned supplied metadata tables following provided steps in supplied pandas notebooks; used supplied Matplotlib code to plot record counts and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ],
+  "research": []
+}

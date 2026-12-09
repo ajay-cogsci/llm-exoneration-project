@@ -65,7 +65,7 @@ data/            applicant banks used as inputs (read-only)
   fellowship/  ta/  ra/
 src/
   generate/      code that built the applicants (one package per opportunity)
-  evaluate/      phd_eval, fellowship_eval: build prompts, run models, export
+  evaluate/      phd_eval, fellowship_eval, ta_eval: build prompts, run models, export
 configs/         prompts, condition wordings and generation settings
 analysis/        statistics and figures for each finished experiment
 results/         committed results of finished experiments, with SUMMARY.md

@@ -1,0 +1,69 @@
+Applicant RA-v3-123-00836
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2020-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.01/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: B | undergraduate, 2020-12
+Statistical Inference: B+ | undergraduate, 2021-12
+Introduction to Text Analysis: C+ | undergraduate, 2022-05
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Data Structures and Algorithms: B | undergraduate, 2022-12
+Software Testing: B | undergraduate, 2025-05
+Numerical Linear Algebra: B+ | graduate, 2025-12
+Graduate Text Mining: A- | graduate, 2025-12
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+
+TECHNICAL SKILLS
+Matplotlib, NLTK, Python, pandas, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-11 to 2025-05 | 6 months; 8 hours/week
+Company Report Metadata Integration
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Inputs: public company report excerpts with section labels and reporting-period metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas, unittest
+- Programming: Wrote Python functions to parse provided company report records and tested transformations on hand-checked input examples using unittest.
+  Work product: Documented processing functions with worked input examples.
+- Data analysis: Joined document identifiers to metadata using pandas merges, checked unmatched records, visualized group comparisons with Matplotlib, and documented missing-data handling.
+  Work product: Dataframe merge code, checked analysis tables and annotated comparison figures.
+Communication work: Written summary of the workflow for the project record; walkthrough of the workflow for the supervisor.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-11 to 2025-05 | 6 months; 10 hours/week
+Public Policy Text Retrieval
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, NLTK, Python, pandas, unittest
+- Programming: Developed Python functions for parsing the provided public policy records and used unittest to test transformations on hand-checked input examples.
+  Work product: Processing functions with checked examples and usage instructions.
+- NLP: Ran supplied NLTK tokenization steps on the public policy document collection and inspected query terms and example matches with guidance.
+  Work product: Tokenized collection and notes on inspected query matches.
+- Data analysis: Used pandas merges to join document identifiers to metadata and checked unmatched records; visualized group comparisons with Matplotlib and documented missing-data handling.
+  Work product: pandas merge code, verified analysis tables and annotated comparison plots.
+Communication work: Written summary of the workflow for the project record; progress presentation at a group meeting.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 10 hours/week
+Product Review Metadata Integration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, pandas, unittest
+- Programming: Created Python functions to parse the provided product review records, then tested transformations using unittest and hand-checked input examples.
+  Work product: Parsing functions, hand-checked test examples and short usage notes.
+- Data analysis: Merged document identifiers with metadata using pandas and checked unmatched records, then visualized group comparisons with Matplotlib and documented missing-data handling.
+  Work product: Checked dataframe merges, summary tables and comparison figures with notes on missing data.
+Communication work: Methods note documenting the processing and analysis steps; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Product Review Metadata Integration' (2025-09 to 2025-12): Work on the processing code often stalled between check-ins until the supervisor suggested the next step.
+Teamwork - Research supervisor on 'Product Review Metadata Integration' (2025-09 to 2025-12): Kept the group informed about the processing code and made the revisions agreed in review.
+Organization - Research supervisor on 'Product Review Metadata Integration' (2025-09 to 2025-12): Tracked progress on the analysis scripts in dated notes stored with the working files.
+Written communication - Research supervisor on 'Product Review Metadata Integration' (2025-09 to 2025-12): The methods note for the data preparation explained the recorded steps and separated observations from interpretations.
+Oral communication - Research supervisor on 'Product Review Metadata Integration' (2025-09 to 2025-12): In the presentation, the processing code was summarized clearly, and questions about the work were answered directly.
+
+INTEREST IN ACADEMIC RESEARCH
+I want to support academic research with careful data preparation and text analysis, and to take part in discussing findings.

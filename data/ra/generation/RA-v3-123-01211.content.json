@@ -1,0 +1,48 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Company Report Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse provided company report records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how metadata group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Policy Document Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed Python parsing functions for provided public policy records and used unittest to test transformations on hand-checked input examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked SQL joins for duplicate keys and unmatched records, and visualized how policy metadata group comparisons changed under alternative cleaning rules using Matplotlib."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Programming Question Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Created Python functions for parsing provided programming question records, then tested transformations against hand-checked input examples using unittest."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to metadata using SQL and checked unmatched records; visualized group comparisons with Matplotlib and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}

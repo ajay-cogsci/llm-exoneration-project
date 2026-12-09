@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Research Abstract Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Implemented reusable Python modules for the document metadata workflow and wrote regression tests with pytest for malformed and edge-case inputs."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined research abstract identifiers to bibliographic metadata using SQL, checked unmatched records, visualized group comparisons, and documented missing-data handling."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Product Review Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided product review records and tested transformations on hand-checked input examples."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared dictionary coding with nonnegative-matrix-factorization topic exploration, examined topic stability across repeated fits, and inspected review documents supporting each interpretation."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Used SQL to join review document identifiers to product metadata and check unmatched records; visualized group comparisons and documented missing-data handling."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "News Summary Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed Python parsing functions for the provided news summary records and tested transformations against hand-checked input examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Linked news summary identifiers to publication metadata using SQL, checked unmatched records, and visualized group comparisons while documenting missing-data handling."
+        }
+      ]
+    }
+  ]
+}

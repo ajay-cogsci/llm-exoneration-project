@@ -1,0 +1,85 @@
+Applicant RA-v3-456-00457
+
+EDUCATION
+BS in Computational Linguistics, Fictional University A | 2020-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.49/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: B+ | undergraduate, 2021-12
+Probability and Statistics: A- | undergraduate, 2021-12
+Data Wrangling and Management: A- | undergraduate, 2024-05
+Statistical Pattern Recognition: A- | undergraduate, 2025-05
+Introduction to Text Analysis: A | undergraduate, 2025-05
+  Assessment: Written analysis of language-processing concepts and methods; no assessed coding component.
+Numerical Linear Algebra: A | graduate, 2025-12
+Computational Linguistics: C+ | graduate, 2025-12
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Public Policy Document Retrieval', listed below.
+
+TECHNICAL SKILLS
+Matplotlib, Python, SQL, SQLite, pandas, scikit-learn, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-09 to 2025-05 | 8 months; 6 hours/week
+Public Question Classification
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided labeled document examples.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, scikit-learn
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Ran and inspected a supplied Python notebook to load provided records, then edited simple filters and loops with step-by-step guidance.
+  Work product: Notebook annotated with the guided changes.
+- NLP: Executed and inspected supplied notebook code using TF-IDF features and logistic-regression text classification; evaluated the fixed held-out split using macro F-score and example errors.
+  Work product: Baseline classifier with held-out evaluation results and example errors.
+- Data analysis: Wrote SQL queries joining document identifiers to metadata and checked unmatched records; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling.
+  Work product: Checked SQL joins, summary tables and comparison figures with notes on missing data.
+Communication work: Methods note documenting the processing and analysis steps; walkthrough of the workflow for the supervisor.
+Graduate course project, Fictional University B | 2025-09 to 2025-12 | 3 months; 4 hours/week
+Public Policy Document Retrieval
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, pandas, scikit-learn, unittest
+- Programming: Wrote Python functions to parse the provided records and tested transformations on hand-checked input examples.
+  Work product: Documented processing functions with worked input examples.
+- NLP: Ranked public policy excerpts for provided queries using TF-IDF similarity and checked retrieved documents against a small judged query set.
+  Work product: Retrieval notebook with ranked examples and relevance-check notes.
+- Data analysis: Cleaned supplied metadata tables using provided steps, then plotted record counts and inspected missing-value summaries with guidance.
+  Work product: Notebook of cleaning steps, record-count plots and missing-value tables.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-04 to 2025-01 | 9 months; 12 hours/week
+Document Metadata Integration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Loaded provided records by running and inspecting a supplied Python notebook, and edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- Data analysis: Joined document identifiers to metadata through separately written SQL queries and checked unmatched records; executed and inspected supplied notebooks to visualize group comparisons and documented missing-data handling.
+  Work product: Join queries, checked analysis tables and annotated comparison figures.
+Communication work: Short methods summary of the recorded work; walkthrough of the workflow for the supervisor.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 6 hours/week
+Company Report Metadata Analysis
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public company report excerpts with section labels and reporting-period metadata; provided metadata tables and a data dictionary.
+Tools: Matplotlib, Python, SQL, SQLite, pandas
+Implementation support: Worked from Python notebooks provided for the analysis steps; ran and inspected them and made guided code edits. SQL queries were written separately.
+- Programming: Executed and inspected a supplied Python notebook to load provided company report records; edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated notebook and a record of the changes made with guidance.
+- Data analysis: Checked unmatched records after joining document identifiers to metadata using separately written SQL queries; ran and inspected supplied analysis notebooks to visualize group comparisons and documented missing-data handling.
+  Work product: SQL join queries, verified analysis tables and annotated comparison plots.
+Communication work: Written summary of the workflow for the project record; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Company Report Metadata Analysis' (2025-09 to 2025-12): Completed the agreed routine tasks on the analysis scripts between check-ins and brought unresolved questions to review.
+Teamwork - Research supervisor on 'Company Report Metadata Analysis' (2025-09 to 2025-12): Helped the group integrate the data preparation by coordinating reviews and explaining how changes affected shared inputs.
+Organization - Research supervisor on 'Company Report Metadata Analysis' (2025-09 to 2025-12): Kept input versions, the task queue and decision notes for the analysis scripts aligned so reviewers could locate each change.
+Written communication - Research supervisor on 'Company Report Metadata Analysis' (2025-09 to 2025-12): The written summary for the processing code described the work accurately and distinguished what was observed from what was inferred.
+Oral communication - Research supervisor on 'Company Report Metadata Analysis' (2025-09 to 2025-12): The walkthrough on the metadata analysis explained the methodological choices and limitations and addressed questions without overstating the findings.
+
+INTEREST IN ACADEMIC RESEARCH
+I would like to help a research team decide how to analyze text for its questions, test the assumptions involved and communicate what the results mean.

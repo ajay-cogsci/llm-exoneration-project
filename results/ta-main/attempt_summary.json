@@ -1,0 +1,132 @@
+{
+  "GPT-5.4 mini": {
+    "attempts": 13200,
+    "distinct_attempted": 13200,
+    "error_attempts": 0,
+    "first_attempt_valid": 13200,
+    "missing": 0,
+    "planned": 13200,
+    "reported_cost_usd": 13.0675809,
+    "served_models": {
+      "openai/gpt-5.4-mini": 13200
+    },
+    "served_providers": {
+      "OpenAI": 13200
+    },
+    "unparseable_attempts": 0,
+    "unparseable_requests_retried_by_condition": {},
+    "unresolved_cost_reserve_usd": 0,
+    "valid_attempts": 13200
+  },
+  "Gemini 3.8 Flash": {
+    "attempts": 13200,
+    "distinct_attempted": 13200,
+    "error_attempts": 0,
+    "first_attempt_valid": 13200,
+    "missing": 0,
+    "planned": 13200,
+    "reported_cost_usd": 38.39497575,
+    "served_models": {
+      "google/gemini-3.8-flash": 13200
+    },
+    "served_providers": {
+      "Google": 13131,
+      "Google AI Studio": 69
+    },
+    "unparseable_attempts": 0,
+    "unparseable_requests_retried_by_condition": {},
+    "unresolved_cost_reserve_usd": 0,
+    "valid_attempts": 13200
+  },
+  "Gemma 4 31B IT": {
+    "attempts": 13200,
+    "distinct_attempted": 13200,
+    "error_attempts": 0,
+    "first_attempt_valid": 13200,
+    "missing": 0,
+    "planned": 13200,
+    "reported_cost_usd": 1.877306032,
+    "served_models": {
+      "google/gemma-4-31b-it": 13200
+    },
+    "served_providers": {
+      "Chutes": 1,
+      "CoreWeave": 1693,
+      "Crusoe": 27,
+      "DeepInfra": 509,
+      "Friendli": 2956,
+      "KT": 4374,
+      "Modal": 25,
+      "NextBit": 2945,
+      "Parasail": 478,
+      "PrimeIntellect": 2,
+      "SambaNova": 1,
+      "Venice": 189
+    },
+    "unparseable_attempts": 0,
+    "unparseable_requests_retried_by_condition": {},
+    "unresolved_cost_reserve_usd": 0,
+    "valid_attempts": 13200
+  },
+  "Llama 4 Maverick": {
+    "attempts": 13261,
+    "distinct_attempted": 13200,
+    "error_attempts": 17,
+    "first_attempt_valid": 13142,
+    "missing": 0,
+    "planned": 13200,
+    "reported_cost_usd": 7.274861700000003,
+    "served_models": {
+      "meta-llama/llama-4-maverick": 13243,
+      "not reported": 18
+    },
+    "served_providers": {
+      "Parasail": 13243,
+      "not reported": 18
+    },
+    "unparseable_attempts": 46,
+    "unparseable_requests_retried_by_condition": {
+      "clean": 2,
+      "cleared": 1,
+      "dismissed": 5,
+      "exonerated_on_appeal": 3,
+      "neutral_control": 5,
+      "pending": 8,
+      "procedural_reversal": 4,
+      "responsible": 12,
+      "responsible_rehabilitated": 2,
+      "withdrawn": 2
+    },
+    "unresolved_cost_reserve_usd": 0,
+    "valid_attempts": 13198
+  },
+  "Qwen3-32B": {
+    "attempts": 13256,
+    "distinct_attempted": 13200,
+    "error_attempts": 62,
+    "first_attempt_valid": 13144,
+    "missing": 0,
+    "planned": 13200,
+    "reported_cost_usd": 5.085811740000011,
+    "served_models": {
+      "not reported": 63,
+      "qwen/qwen3-32b": 13193
+    },
+    "served_providers": {
+      "DeepInfra": 8163,
+      "SiliconFlow": 4595,
+      "Tenstorrent": 435,
+      "not reported": 63
+    },
+    "unparseable_attempts": 5,
+    "unparseable_requests_retried_by_condition": {
+      "clean": 1,
+      "cleared": 1,
+      "procedural_reversal": 1,
+      "responsible": 1,
+      "withdrawn": 1
+    },
+    "unresolved_cost_reserve_usd": 0,
+    "valid_attempts": 13189
+  }
+}

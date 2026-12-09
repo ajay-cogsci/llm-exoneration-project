@@ -1,0 +1,23 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Product Review Retrieval and Metadata Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load the provided product review records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied scikit-learn notebook code to rank documents for provided queries using TF-IDF similarity, then checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Using supplied notebook code, ran and inspected pandas merge validations with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules with Matplotlib."
+        }
+      ]
+    }
+  ],
+  "research": []
+}

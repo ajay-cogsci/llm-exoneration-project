@@ -1,0 +1,78 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Company Report Text Processing",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load provided company report records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed supplied NLTK tokenization and word-count steps on document samples, then inspected vocabulary examples with guidance before attempting classification."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks; ran and inspected supplied analysis notebooks to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Research Abstract Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided research abstract records by running a supplied Python notebook and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Processed document samples through supplied NLTK tokenization and frequency-count steps, inspecting frequent terms with guidance using the provided topic-coding guide."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked SQL joins for duplicate keys and unmatched records, then executed and inspected supplied analysis notebooks to visualize changes in group comparisons under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Policy Excerpt Topic Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Used a supplied Python notebook to load provided policy excerpt records, making edits to simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Applied a documented topic dictionary to document samples by running supplied NLTK notebook steps, then checked dictionary matches against manually reviewed examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Verified SQL joins through duplicate-key and unmatched-record checks; used supplied analysis notebooks to visualize and inspect how alternative cleaning rules changed group comparisons."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Company Report Document Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Executed a supplied Python notebook to load provided company report records and revised simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ranked documents for provided queries by executing supplied scikit-learn notebook steps using TF-IDF similarity, then checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Examined SQL joins using duplicate-key and unmatched-record checks, then ran and inspected supplied analysis notebooks to visualize how group comparisons varied under alternative cleaning rules."
+        }
+      ]
+    }
+  ]
+}

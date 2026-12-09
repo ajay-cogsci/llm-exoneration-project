@@ -1,0 +1,95 @@
+2026-12-03 22:04:17 START Qwen3-32B; key usage before this pass $177.223780
+2026-12-03 23:22:29 PASS 1 {'sent_now': 5456, 'valid': 5449, 'unparseable': 2, 'error': 5, 'remaining': 7731} total $2.7049 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-03 23:22:29 PAUSE 60 s before resuming
+2026-12-03 23:23:30 RECONCILED TA-v3-123-00851|procedural_reversal|w2|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:23:30 RECONCILED TA-v3-456-01720|procedural_reversal|w1|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:23:30 RECONCILED TA-v3-456-01132|clean|w1|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:23:30 RECONCILED TA-v3-789-00134|dismissed|w2|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:23:30 RECONCILED TA-v3-123-00851|procedural_reversal|w2|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:29:08 PASS 2 {'sent_now': 281, 'valid': 279, 'unparseable': 0, 'error': 2, 'remaining': 7452} total $2.9597 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-03 23:29:08 PAUSE 60 s before resuming
+2026-12-03 23:30:09 RECONCILED TA-v3-123-00176|clean|w1|quality|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:30:09 RECONCILED TA-v3-456-00399|clean|w1|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:36:15 PASS 3 {'sent_now': 205, 'valid': 204, 'unparseable': 0, 'error': 1, 'remaining': 7248} total $3.1125 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-03 23:36:15 PAUSE 60 s before resuming
+2026-12-03 23:37:16 RECONCILED TA-v3-789-00023|dismissed|w2|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:41:05 PASS 4 {'sent_now': 93, 'valid': 91, 'unparseable': 0, 'error': 2, 'remaining': 7157} total $3.2926 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-03 23:41:06 PAUSE 60 s before resuming
+2026-12-03 23:42:06 RECONCILED TA-v3-789-00982|dismissed|w1|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:42:06 RECONCILED TA-v3-789-00005|dismissed|w2|quality|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-03 23:47:15 PASS 5 {'sent_now': 263, 'valid': 261, 'unparseable': 1, 'error': 1, 'remaining': 6896} total $3.5352 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-03 23:47:16 PAUSE 60 s before resuming
+2026-12-03 23:48:16 RECONCILED TA-v3-789-01805|cleared|w1|quality|rationale|r1 (None) charged $0.068
+2026-12-03 23:48:16 RECONCILED TA-v3-123-01468|exonerated_acknowledged|w1|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:07:37 PASS 6 {'sent_now': 1341, 'valid': 1340, 'unparseable': 0, 'error': 1, 'remaining': 5556} total $4.0744 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-04 00:07:37 PAUSE 60 s before resuming
+2026-12-04 00:08:38 RECONCILED TA-v3-123-00984|procedural_reversal|w2|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:10:02 PASS 7 {'sent_now': 33, 'valid': 29, 'unparseable': 0, 'error': 4, 'remaining': 5527} total $4.3547 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-04 00:10:02 PAUSE 60 s before resuming
+2026-12-04 00:11:03 RECONCILED TA-v3-123-00033|procedural_reversal|w2|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:11:03 RECONCILED TA-v3-789-00384|responsible|w1|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:11:03 RECONCILED TA-v3-456-00206|clean|w2|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:11:03 RECONCILED TA-v3-123-01381|exonerated_acknowledged|w2|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:12:14 PASS 8 {'sent_now': 45, 'valid': 41, 'unparseable': 0, 'error': 4, 'remaining': 5486} total $4.6405 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-04 00:12:14 PAUSE 60 s before resuming
+2026-12-04 00:13:15 RECONCILED TA-v3-789-00023|withdrawn|w1|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:13:15 RECONCILED TA-v3-456-00225|responsible|w1|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:13:15 RECONCILED TA-v3-456-01133|responsible_rehabilitated|w1|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:13:15 RECONCILED TA-v3-456-01353|neutral_control|w2|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:14:12 PASS 9 {'sent_now': 32, 'valid': 11, 'unparseable': 0, 'error': 21, 'remaining': 5475} total $6.0719 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-04 00:14:12 PAUSE 60 s before resuming
+2026-12-04 00:15:13 RECONCILED TA-v3-456-01133|exonerated_on_appeal|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-01133|responsible_rehabilitated|w1|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-01353|neutral_control|w2|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-123-00176|clean|w1|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-01062|responsible_rehabilitated|w2|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-123-00776|clean|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-123-01764|exonerated_acknowledged|w1|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-789-00389|responsible|w2|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-01781|withdrawn|w2|quality|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-00225|cleared|w1|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-123-01832|withdrawn|w2|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-789-01939|dismissed|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-123-00071|responsible|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-123-00033|pending|w1|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-00993|dismissed|w2|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-01720|neutral_control|w1|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-789-01797|exonerated_on_appeal|w2|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-789-00097|withdrawn|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-00206|exonerated_acknowledged|w2|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-01530|responsible_rehabilitated|w1|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:15:13 RECONCILED TA-v3-456-00993|dismissed|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:16:24 PASS 10 {'sent_now': 32, 'valid': 18, 'unparseable': 0, 'error': 14, 'remaining': 5457} total $7.0298 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-04 00:16:25 PAUSE 60 s before resuming
+2026-12-04 00:17:25 RECONCILED TA-v3-123-00776|clean|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-456-01133|exonerated_on_appeal|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-789-00389|responsible|w2|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-123-01764|exonerated_acknowledged|w1|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-123-00033|pending|w1|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-789-00097|withdrawn|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-456-00206|exonerated_acknowledged|w2|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-456-01530|responsible_rehabilitated|w1|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-456-00913|clean|w1|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-123-01246|responsible|w1|decide|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-789-01517|pending|w2|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-123-01859|responsible_rehabilitated|w1|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-123-01431|responsible|w2|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:17:25 RECONCILED TA-v3-789-00624|exonerated_acknowledged|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:21:03 PASS 11 {'sent_now': 203, 'valid': 201, 'unparseable': 0, 'error': 2, 'remaining': 5256} total $7.2340 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-04 00:21:04 PAUSE 60 s before resuming
+2026-12-04 00:22:05 RECONCILED TA-v3-789-01257|pending|w2|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:22:05 RECONCILED TA-v3-123-01525|responsible|w1|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:24:19 PASS 12 {'sent_now': 32, 'valid': 27, 'unparseable': 0, 'error': 5, 'remaining': 5229} total $7.5900 of $10.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-04 00:24:20 PAUSE 60 s before resuming
+2026-12-04 00:25:20 RECONCILED TA-v3-789-01257|pending|w2|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:25:20 RECONCILED TA-v3-456-00503|procedural_reversal|w1|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:25:20 RECONCILED TA-v3-456-00047|procedural_reversal|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:25:20 RECONCILED TA-v3-456-00088|withdrawn|w1|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:25:20 RECONCILED TA-v3-456-00824|responsible|w1|quality|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-04 00:33:52 PASS 13 {'sent_now': 633, 'valid': 633, 'unparseable': 0, 'error': 0, 'remaining': 4596} total $7.8384 of $10.0 stop=['Budget cannot reserve another worst-case request']
+2026-12-04 00:33:52 STOP budget cannot reserve another worst-case request
+2026-12-04 02:15:15 START Qwen3-32B; key usage before this pass $241.290394
+2026-12-04 03:21:50 PASS 1 {'sent_now': 4585, 'valid': 4583, 'unparseable': 2, 'error': 0, 'remaining': 13} total $5.0854 of $10.0 stop=[]
+2026-12-04 03:22:14 PASS 2 {'sent_now': 2, 'valid': 2, 'unparseable': 0, 'error': 0, 'remaining': 11} total $5.0858 of $10.0 stop=[]
+2026-12-04 03:22:20 PASS 3 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 11} total $5.0858 of $10.0 stop=[]
+2026-12-04 03:22:21 DONE remaining=11 exhausted=11

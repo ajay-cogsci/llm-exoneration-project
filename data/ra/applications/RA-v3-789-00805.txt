@@ -1,0 +1,58 @@
+Applicant RA-v3-789-00805
+
+EDUCATION
+BS in Statistics, Fictional University A | 2020-09 to 2024-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.03/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: B | undergraduate, 2021-05
+Statistical Inference: B- | undergraduate, 2021-05
+Data Management: B | undergraduate, 2023-05
+Statistical Pattern Recognition: B | undergraduate, 2023-12
+Linear Algebra: B | undergraduate, 2024-05
+Data Engineering: B | graduate, 2025-12
+Numerical Linear Algebra: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, NLTK, Python, pandas, pytest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-11 to 2024-05 | 6 months; 8 hours/week
+Document Metadata Visual Analysis
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided metadata tables and a data dictionary.
+Tools: Git, Matplotlib, Python, pandas, pytest
+- Programming: Implemented reusable Python modules for the product-review metadata workflow and wrote regression tests with pytest for malformed and edge-case inputs.
+  Work product: Reusable processing modules with a regression test suite and documented expected behavior.
+- Data analysis: Validated pandas merges using duplicate-key and unmatched-record checks, and used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Validated pandas merges, sensitivity checks and figures showing the effect of each cleaning rule.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 12 hours/week
+Public Company Report Text Analysis
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public company report excerpts with section labels and reporting-period metadata; provided labeled document examples.
+Tools: Matplotlib, NLTK, Python, pandas
+Implementation support: Worked from Python notebooks provided for the NLP and analysis steps; ran and inspected them and made guided code edits.
+- Programming: Ran a supplied Python notebook to load the provided company report records and edited simple filters and loops with step-by-step guidance.
+  Work product: Annotated copy of the supplied notebook with notes on each guided edit.
+- NLP: Executed supplied NLTK tokenization and word-count steps on document samples, then inspected vocabulary examples with guidance before attempting classification.
+  Work product: Tokenization notebook and vocabulary inspection notes.
+- Data analysis: Ran and inspected supplied analysis notebooks to validate pandas merges with duplicate-key and unmatched-record checks, and examined Matplotlib visualizations showing how group comparisons changed under alternative cleaning rules.
+  Work product: Validated dataframe merges, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Short methods summary of the recorded work; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Research supervisor on 'Public Company Report Text Analysis' (2025-09 to 2025-12): Took initiative on the data preparation: planned the checks, looked into anomalies and came to review with specific design questions.
+Teamwork - Research supervisor on 'Public Company Report Text Analysis' (2025-09 to 2025-12): Helped the group integrate the data preparation by coordinating reviews and explaining how changes affected shared inputs.
+Organization - Research supervisor on 'Public Company Report Text Analysis' (2025-09 to 2025-12): Tracked progress on the data preparation in dated notes stored with the working files.
+Written communication - Research supervisor on 'Public Company Report Text Analysis' (2025-09 to 2025-12): The methods summary for the data preparation explained the recorded steps and separated observations from interpretations.
+Oral communication - Research supervisor on 'Public Company Report Text Analysis' (2025-09 to 2025-12): The walkthrough on the text-classification work clearly summarized the activity and answered routine questions about the recorded work.
+
+INTEREST IN ACADEMIC RESEARCH
+I would like to contribute to a research group by preparing data, carrying out text analysis and discussing what the results show.

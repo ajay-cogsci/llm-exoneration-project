@@ -1,0 +1,60 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Product Review Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Implemented reusable Python modules for the product review workflow and wrote pytest regression tests for malformed and edge-case inputs."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared TF-IDF and pretrained sentence-embedding retrieval on held-out judged queries, examined recall at fixed cutoffs, and grouped retrieval errors by query type."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks, and visualized how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Programming Question Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed reusable Python modules for the programming question workflow and wrote regression tests using pytest to cover malformed and edge-case inputs."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ranked public programming questions for provided queries using TF-IDF similarity and checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to metadata using SQL, checked unmatched records, visualized group comparisons, and documented missing-data handling."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Organization and Date Extraction",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Built reusable Python modules for the recorded workflow and wrote pytest regression tests addressing malformed and edge-case inputs."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared rule-based and pretrained spaCy extraction on held-out annotated excerpts, checked span precision and recall, and analyzed errors by entity type."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Used SQL to join document identifiers to metadata and check unmatched records; visualized group comparisons and documented missing-data handling."
+        }
+      ]
+    }
+  ]
+}

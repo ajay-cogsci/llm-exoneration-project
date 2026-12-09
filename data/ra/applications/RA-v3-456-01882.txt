@@ -1,0 +1,45 @@
+Applicant RA-v3-456-01882
+
+EDUCATION
+BS in Statistics, Fictional University A | 2020-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-01 to 2031-01 (enrolled; expected completion)
+Undergraduate GPA: 3.86/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Statistical Inference: A- | undergraduate, 2020-12
+Scientific Programming: A- | undergraduate, 2021-05
+Data Wrangling and Management: A- | undergraduate, 2022-05
+Introduction to Machine Learning: A- | undergraduate, 2023-05
+Data Structures and Algorithms: A | undergraduate, 2023-12
+Applied Regression: A- | graduate, 2025-05
+Numerical Linear Algebra: B | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, Python, pandas, pytest, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-12 to 2024-05 | 5 months; 4 hours/week
+Public Programming Question Classification
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Inputs: public programming questions with category labels and post metadata; provided labeled document examples.
+Tools: Git, Matplotlib, Python, pandas, pytest, scikit-learn
+- Programming: Implemented reusable Python modules for the text-classification workflow and wrote regression tests with pytest for malformed and edge-case inputs.
+  Work product: Tested Python modules and notes on expected behavior for edge cases.
+- NLP: Compared a TF-IDF classifier with a majority-label reference on held-out document groups using scikit-learn; checked near-duplicate overlap and examined label-specific errors across repeated splits.
+  Work product: Classifier comparison, split-overlap checks and label-specific error analysis.
+- Data analysis: Joined document identifiers to post metadata using pandas merges and checked unmatched records; visualized group comparisons with Matplotlib and documented missing-data handling.
+  Work product: Checked dataframe merges, summary tables and comparison figures with notes on missing data.
+Communication work: Short methods summary of the recorded work; progress presentation at a group meeting.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Public Programming Question Classification' (2023-12 to 2024-05): Needed regular reminders to move the text-classification work forward and to raise problems before they held up the work.
+Teamwork - Project supervisor on 'Public Programming Question Classification' (2023-12 to 2024-05): Organized how the group reviewed the text-classification work and explained each change so others could build on it.
+Organization - Project supervisor on 'Public Programming Question Classification' (2023-12 to 2024-05): Kept the files for the analysis scripts in order, with dated notes and a list of checks still to do.
+Written communication - Project supervisor on 'Public Programming Question Classification' (2023-12 to 2024-05): The methods summary for the data preparation listed the steps, but the reviewer needed clarification of their purpose and limitations.
+Oral communication - Project supervisor on 'Public Programming Question Classification' (2023-12 to 2024-05): The presentation on the processing code covered the activity, but follow-up questions were needed to clarify the main result and next step.
+
+INTEREST IN ACADEMIC RESEARCH
+Supporting research that involves text classification appeals to me, including preparing the data and talking through findings with the team.

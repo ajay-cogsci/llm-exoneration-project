@@ -1,0 +1,18 @@
+2026-12-05 22:43:18 START Claude Sonnet 5.5; key usage before this pass $9.102570
+2026-12-05 23:53:08 PASS 1 {'sent_now': 13200, 'valid': 13177, 'unparseable': 23, 'error': 0, 'remaining': 23} total $93.1586 of $120.0 stop=[]
+2026-12-05 23:53:25 PASS 2 {'sent_now': 23, 'valid': 23, 'unparseable': 0, 'error': 0, 'remaining': 0} total $93.4034 of $120.0 stop=[]
+2026-12-05 23:53:27 PASS 3 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 0} total $93.4034 of $120.0 stop=[]
+2026-12-05 23:53:27 DONE remaining=0 exhausted=0
+{
+  "model_label": "Claude Sonnet 5.5",
+  "planned": 13200,
+  "already_valid": 13200,
+  "remaining": 0,
+  "exhausted_before_run": 0,
+  "total_reported_or_reserved_usd": 93.403356,
+  "budget_cap_usd": 120.0,
+  "stop_reasons": [],
+  "responses": "runs/ra/main/Claude-Sonnet-5.5/responses/Claude-Sonnet-5.5.jsonl",
+  "driver_stop": "done",
+  "passes": 3
+}

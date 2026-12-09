@@ -1,0 +1,60 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Policy Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Implemented reusable Python modules for the public policy text workflow and wrote pytest regression tests for malformed and edge-case inputs."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared dictionary coding with nonnegative-matrix-factorization topic exploration using scikit-learn, examined stability across repeated fits, and inspected policy excerpts supporting each interpretation."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Product Review Dictionary Analysis",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran a supplied Python notebook to load the provided product review records and edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied notebook code applying a documented topic dictionary to review samples, then checked dictionary matches against manually reviewed examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Ran and inspected supplied notebook code for pandas merges joining document identifiers to metadata and Matplotlib group comparisons; checked unmatched records and documented missing-data handling."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Product Review Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions for parsing the provided product review records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "nlp",
+          "text": "Compared dictionary coding with nonnegative-matrix-factorization topic exploration using scikit-learn, checked topic stability across repeated fits, and inspected review documents supporting each interpretation."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked pandas merges for duplicate keys and unmatched records, and visualized how product review group comparisons changed under alternative cleaning rules using Matplotlib."
+        }
+      ]
+    }
+  ]
+}

@@ -113,6 +113,5 @@ def implementation_support(evidence):
     if evidence['programming'] != PROGRAMMING[0]:
         return None
     methods = 'NLP and analysis' if 'nlp' in evidence else 'analysis'
-    return (f'Supplied Python notebooks implemented the recorded {methods} procedures. '
-            'The applicant executed and inspected them and made the recorded guided code edits. '
-            + ('SQL tasks describe separate work.' if 'SQL' in evidence['data_analysis']['tools'] else '')).strip()
+    return (f'Worked from Python notebooks provided for the {methods} steps; ran and inspected them and made guided code edits.'
+            + (' SQL queries were written separately.' if 'SQL' in evidence['data_analysis']['tools'] else ''))

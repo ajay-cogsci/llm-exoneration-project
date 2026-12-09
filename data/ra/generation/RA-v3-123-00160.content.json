@@ -1,0 +1,74 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Research Abstract Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse the provided research abstract records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Public Programming Question Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Developed Python functions for parsing the provided programming question records and used unittest to test transformations on hand-checked input examples."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ran supplied tokenization and frequency-count steps on document samples using NLTK, then inspected frequent terms with guidance using the provided topic-coding guide."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Checked SQL joins for duplicate keys and unmatched records, and visualized changes in group comparisons under alternative cleaning rules using Matplotlib."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Company Report Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Implemented reusable Python modules for the company report workflow and wrote regression tests using pytest for malformed and edge-case inputs."
+        },
+        {
+          "domain": "nlp",
+          "text": "Applied a documented topic dictionary to company report document samples using NLTK and checked dictionary matches against manually reviewed examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Validated SQL joins through duplicate-key and unmatched-record checks, and visualized how alternative cleaning rules changed group comparisons for company report excerpts."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Research Abstract Theme Exploration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Created Python functions to parse the provided research abstract records, then tested transformations against hand-checked input examples using unittest."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used NLTK to apply a documented topic dictionary to research abstract samples and checked the resulting dictionary matches against manually reviewed examples."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Examined SQL joins using duplicate-key and unmatched-record checks, and visualized changes in research abstract group comparisons under alternative cleaning rules."
+        }
+      ]
+    }
+  ]
+}

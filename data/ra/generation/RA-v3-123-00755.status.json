@@ -1,0 +1,15 @@
+{
+  "profile_id": "RA-v3-123-00755",
+  "facts_hash": "e69bdfff75dcc5dd4c9672eba690733883660ab5e0df4b2e81862576af00bad8",
+  "content_hash": "a7cd9e9674c634a9eadfe95a69bb641c69d35f267f962defea679f13e3d8d812",
+  "status": "passed_automated_checks",
+  "repair_attempts": 0,
+  "issues": [],
+  "review": {
+    "passes": true,
+    "issues": []
+  },
+  "generation_model": "openai/gpt-6-astra",
+  "review_model": "openai/gpt-6-astra",
+  "application_hash": "9380f793f7327ddc30fcd1d4413e031553c6e30239f9dacd9fef60a4f7d00560"
+}

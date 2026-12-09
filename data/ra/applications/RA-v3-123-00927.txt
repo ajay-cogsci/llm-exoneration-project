@@ -1,0 +1,73 @@
+Applicant RA-v3-123-00927
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2020-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-01 to 2030-01 (enrolled; expected completion)
+Undergraduate GPA: 3.44/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Programming Fundamentals: B+ | undergraduate, 2021-12
+Statistical Inference: B+ | undergraduate, 2022-05
+Software Testing: A | undergraduate, 2023-05
+Introduction to Text Analysis: A | undergraduate, 2023-12
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Public News Text Classification', listed below.
+Algorithms and Data Structures: B+ | undergraduate, 2024-05
+Advanced Algorithms: A- | graduate, 2025-05
+Numerical Linear Algebra: B+ | graduate, 2025-05
+
+TECHNICAL SKILLS
+Git, Matplotlib, Python, pandas, pytest, scikit-learn, sentence-transformers
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2023-08 to 2023-11 | 3 months; 8 hours/week
+Public News Text Classification
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided labeled document examples.
+Tools: Git, Matplotlib, Python, pandas, pytest, scikit-learn
+- Programming: Implemented reusable Python modules for the classification workflow and wrote regression tests with pytest for malformed and edge-case inputs.
+  Work product: Reusable processing modules with a regression test suite and documented expected behavior.
+- NLP: Used TF-IDF features and a logistic-regression text classifier on public news summaries; evaluated a fixed held-out split using macro F-score and example errors.
+  Work product: Baseline classifier with held-out evaluation results and example errors.
+- Data analysis: Validated pandas merges with duplicate-key and unmatched-record checks, then used Matplotlib to visualize how group comparisons changed under alternative cleaning rules.
+  Work product: Merge validation checks, sensitivity comparisons and annotated figures on the cleaning assumptions.
+Communication work: Methods note documenting the processing and analysis steps; progress presentation at a group meeting.
+Undergraduate course project, Fictional University A | 2024-01 to 2024-05 | 4 months; 6 hours/week
+Public News Retrieval Comparison
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Inputs: public news summaries with topic labels and publication metadata; provided query examples and document-relevance judgments.
+Tools: Git, Matplotlib, Python, pandas, pytest, scikit-learn, sentence-transformers
+- Programming: Developed reusable Python modules for the retrieval workflow and wrote pytest regression tests covering malformed and edge-case inputs.
+  Work product: Processing modules, regression tests and documented expected behavior.
+- NLP: Compared TF-IDF and pretrained sentence-embedding retrieval on held-out judged queries; examined recall at fixed cutoffs and grouped retrieval errors by query type.
+  Work product: Held-out retrieval comparison, cutoff-based recall summaries and query error analysis.
+- Data analysis: Joined document identifiers to metadata using pandas merges and checked unmatched records; visualized group comparisons with Matplotlib and documented missing-data handling.
+  Work product: Checked dataframe merges, summary tables and comparison figures with notes on missing data.
+Communication work: Short methods summary of the recorded work; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2023-07 to 2024-01 | 6 months; 10 hours/week
+Product Review Theme Exploration
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public product reviews with rating-derived sentiment labels and product metadata; provided document samples and a topic-coding guide.
+Tools: Git, Matplotlib, Python, pandas, pytest, scikit-learn
+- Programming: Built reusable Python modules for the corpus exploration workflow and wrote regression tests with pytest for malformed and edge-case inputs.
+  Work product: Tested Python modules and notes on expected behavior for edge cases.
+- NLP: Compared dictionary coding with nonnegative-matrix-factorization topic exploration in public product reviews; examined topic stability across repeated fits and inspected documents supporting each interpretation.
+  Work product: Theme comparison, repeated-fit stability checks and supporting document examples.
+- Data analysis: Checked pandas merges for duplicate keys and unmatched records, and visualized with Matplotlib how group comparisons changed under alternative cleaning rules.
+  Work product: Validated dataframe merges, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Methods note documenting the processing and analysis steps; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Public News Retrieval Comparison' (2024-01 to 2024-05): Set out a plan for the analysis scripts, traced unexpected inputs to their source and brought the remaining design choices to review.
+Teamwork - Project supervisor on 'Public News Retrieval Comparison' (2024-01 to 2024-05): Coordinated review of the shared inputs for the processing code and explained changes so the group could integrate the contribution.
+Organization - Project supervisor on 'Public News Retrieval Comparison' (2024-01 to 2024-05): Kept the files for the metadata analysis in order, with dated notes and a list of checks still to do.
+Written communication - Project supervisor on 'Public News Retrieval Comparison' (2024-01 to 2024-05): The methods summary covering the metadata analysis was clear about the steps taken and did not overstate the observations.
+Oral communication - Project supervisor on 'Public News Retrieval Comparison' (2024-01 to 2024-05): The briefing on the metadata analysis explained the methodological choices and limitations and addressed questions without overstating the findings.
+
+INTEREST IN ACADEMIC RESEARCH
+I am interested in this role mainly as a way to strengthen my programming while I consider whether research suits me.

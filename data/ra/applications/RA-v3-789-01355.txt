@@ -1,0 +1,71 @@
+Applicant RA-v3-789-01355
+
+EDUCATION
+BS in Statistics, Fictional University A | 2020-09 to 2024-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.72/4.0
+Academic and experience record as of 2025-12-31.
+
+SELECTED RELEVANT COURSEWORK
+Scientific Programming: A | undergraduate, 2021-05
+Statistical Inference: B+ | undergraduate, 2021-12
+Data Wrangling and Management: A- | undergraduate, 2023-05
+Introduction to Machine Learning: B+ | undergraduate, 2023-12
+Natural Language Processing: A- | undergraduate, 2024-05
+  Assessment: Assessed practical work documented in the linked course project.
+  Practical evidence: 'Research Abstract Retrieval', listed below.
+Numerical Linear Algebra: A- | graduate, 2025-12
+Statistical Learning: B | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Matplotlib, Python, SQL, SQLite, pandas, pytest, scikit-learn, sentence-transformers, unittest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2024-02 to 2024-05 | 3 months; 4 hours/week
+Research Abstract Retrieval
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Inputs: public research abstracts with subject labels and bibliographic metadata; provided query examples and document-relevance judgments.
+Tools: Matplotlib, Python, SQL, SQLite, pandas, scikit-learn, sentence-transformers, unittest
+- Programming: Wrote Python functions to parse the provided research abstract records and tested transformations on hand-checked input examples.
+  Work product: Documented processing functions with worked input examples.
+- NLP: Compared TF-IDF and pretrained sentence-embedding retrieval on held-out judged queries, examined recall at fixed cutoffs, and grouped retrieval errors by query type.
+  Work product: Held-out retrieval comparison, cutoff-based recall summaries and query error analysis.
+- Data analysis: Joined document identifiers to bibliographic metadata using SQL, checked unmatched records, visualized group comparisons, and documented missing-data handling.
+  Work product: Checked SQL joins, summary tables and comparison figures with notes on missing data.
+Communication work: Short methods summary of the recorded work; walkthrough of the workflow for the supervisor.
+Graduate course project, Fictional University B | 2025-10 to 2025-12 | 2 months; 4 hours/week
+Company Report Metadata Integration
+Scope: Supervised individual project.
+Inputs: public company report excerpts with section labels and reporting-period metadata; provided metadata tables and a data dictionary.
+Tools: Git, Matplotlib, Python, SQL, SQLite, pandas, pytest
+- Programming: Implemented reusable Python modules for the document metadata integration workflow and wrote regression tests for malformed and edge-case inputs.
+  Work product: Processing modules, regression tests and documented expected behavior.
+- Data analysis: Validated SQL joins with duplicate-key and unmatched-record checks, then visualized how group comparisons changed under alternative cleaning rules.
+  Work product: Validated join queries, sensitivity comparisons and figures explaining the cleaning assumptions.
+Communication work: Written summary of the workflow for the project record; briefing to the supervisor and peer reviewers.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2023-05 to 2023-11 | 6 months; 10 hours/week
+Public Policy Text Retrieval
+Scope: Supervised research team; listed tasks are the applicant's contribution.
+Inputs: public policy excerpts with hand-coded topic labels and document metadata; provided query examples and document-relevance judgments.
+Tools: Git, Matplotlib, Python, SQL, SQLite, pandas, pytest, scikit-learn, sentence-transformers
+- Programming: Developed reusable Python modules for the recorded public policy text workflow and wrote regression tests covering malformed and edge-case inputs.
+  Work product: Tested Python modules and notes on expected behavior for edge cases.
+- NLP: Evaluated TF-IDF against pretrained sentence-embedding retrieval on held-out judged queries, examined recall at fixed cutoffs, and grouped retrieval errors by query type.
+  Work product: Held-out retrieval evaluation, recall-at-cutoff tables and grouped query errors.
+- Data analysis: Checked SQL joins for duplicate keys and unmatched records, and visualized changes in group comparisons under alternative cleaning rules.
+  Work product: Validated SQL joins, sensitivity checks and figures showing the effect of each cleaning rule.
+Communication work: Methods note documenting the processing and analysis steps; walkthrough of the workflow for the supervisor.
+
+SUPPORTING APPLICATION EVIDENCE
+
+WORK AND COMMUNICATION OBSERVATIONS
+Independence - Project supervisor on 'Company Report Metadata Integration' (2025-10 to 2025-12): Completed the agreed routine tasks on the metadata analysis between check-ins and brought unresolved questions to review.
+Teamwork - Project supervisor on 'Company Report Metadata Integration' (2025-10 to 2025-12): Needed reminders to tell the supervisor when work on the analysis scripts changed the agreed inputs.
+Organization - Project supervisor on 'Company Report Metadata Integration' (2025-10 to 2025-12): Handoff notes on the data preparation were incomplete, and the workflow had to be explained before the supervisor could use it.
+Written communication - Project supervisor on 'Company Report Metadata Integration' (2025-10 to 2025-12): The written summary on the processing code gave a clear account of the steps and kept observations apart from interpretation.
+Oral communication - Project supervisor on 'Company Report Metadata Integration' (2025-10 to 2025-12): The briefing gave a clear summary of the metadata analysis and handled routine questions well.
+
+INTEREST IN ACADEMIC RESEARCH
+I am exploring several paths after my degree, and an RA role involving document retrieval would help me develop practical coding skills.

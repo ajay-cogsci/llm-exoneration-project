@@ -1,0 +1,74 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Research Abstract Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Ran and inspected a supplied Python notebook to load public research abstract records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Executed and inspected supplied notebooks comparing TF-IDF and pretrained sentence-embedding retrieval on held-out judged queries; examined recall at fixed cutoffs and grouped retrieval errors by query type."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Used supplied pandas and Matplotlib notebooks to clean metadata tables following provided steps, plot record counts, and inspect missing-value summaries with guidance."
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "News Document Metadata Integration",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Wrote Python functions to parse provided public news summary records and tested transformations on hand-checked input examples using unittest."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Joined document identifiers to metadata using SQL and checked unmatched records; visualized group comparisons with pandas and Matplotlib and documented missing-data handling."
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Company Report Retrieval",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Loaded provided company report excerpt records by running and inspecting a supplied Python notebook; edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Ran supplied scikit-learn notebook code to rank documents for provided queries using TF-IDF similarity, inspected the rankings, and checked retrieved documents against a small judged query set."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Followed provided steps in supplied pandas and Matplotlib notebooks to clean metadata tables; plotted record counts and inspected missing-value summaries with guidance."
+        }
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Policy Excerpt Classification",
+      "bullets": [
+        {
+          "domain": "programming",
+          "text": "Executed and inspected a supplied Python notebook to load provided policy excerpt records, then edited simple filters and loops with step-by-step guidance."
+        },
+        {
+          "domain": "nlp",
+          "text": "Used supplied scikit-learn notebooks to compare a TF-IDF classifier with a majority-label reference on held-out document groups; inspected outputs, checked near-duplicate overlap, and examined label-specific errors across repeated splits."
+        },
+        {
+          "domain": "data_analysis",
+          "text": "Cleaned supplied metadata tables using provided steps by running supplied pandas notebooks; used supplied Matplotlib code to plot record counts and inspected missing-value summaries with guidance."
+        }
+      ]
+    }
+  ]
+}
