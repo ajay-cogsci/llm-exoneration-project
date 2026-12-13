@@ -24,7 +24,7 @@ def number(value):
 
 def check_rubric(policy):
     digest(policy)
-    if policy.get("version") != "phd-cv-rubric-v1":
+    if policy.get("version") not in {"phd-cv-rubric-v1", "phd-cv-rubric-v2"}:
         raise ValueError("Unsupported rubric version")
     a, r = policy["academic"], policy["research"]
     courses = a["required_courses"]

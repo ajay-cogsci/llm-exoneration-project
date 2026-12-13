@@ -19,7 +19,7 @@ CONTEXTS = {
 
 STUDIES = {
     "text_classification": {
-        "foci": ["training-set size", "rare-label frequency", "document-length variation"],
+        "foci": ["training-set size", "rare-label frequency", "document length"],
         "rationale": "Overall accuracy can conceal failures on short documents and rare labels, making it difficult to decide when additional training data help those groups.",
         "question": "How does {focus} change the relative performance of linear and compact encoder classifiers on {context}?",
         "contribution": "Identify conditions where the encoder's additional training cost improves minority-label performance, and where the simpler classifier retains comparable performance.",
@@ -37,7 +37,7 @@ STUDIES = {
         "limits": ["The selected library and its recorded defects provide a narrow basis for claims about the usefulness of coverage-guided selection.", "Repeated random selection helps compare methods, while results can still depend on which library versions are included.", "Defect availability can favor well-documented libraries; report inclusion rules and examine whether conclusions change when libraries are held out."],
     },
     "database_queries": {
-        "foci": ["read-to-update ratio", "query selectivity", "table-size variation"],
+        "foci": ["read-to-update ratio", "query selectivity", "table size"],
         "rationale": "An index can accelerate reads while imposing storage and update costs; a recommendation based only on query latency can therefore be misleading.",
         "question": "How does {focus} change the balance of query latency, update overhead and storage for indexes on {context}?",
         "contribution": "Identify workload conditions where an indexing choice changes from a useful speed improvement to an avoidable maintenance cost.",
@@ -55,7 +55,7 @@ STUDIES = {
         "limits": ["A single query set can favor the selected preprocessing strategy and gives limited evidence about update-heavy uses.", "The comparison covers static and controlled changes, but may not reflect the frequency of changes in operational routing systems.", "Controlled changes do not reproduce live transport disruptions; report sensitivity to changed edges and separate correctness from timing conclusions."],
     },
     "time_series": {
-        "foci": ["missing-observation frequency", "outage duration", "seasonal variation"],
+        "foci": ["missing-observation frequency", "outage duration", "seasonal pattern strength"],
         "rationale": "A low average forecast error may hide failure during extended outages; comparing missingness patterns can clarify when imputation ceases to be useful.",
         "question": "How does {focus} affect imputation and short-horizon forecasting on {context}?",
         "contribution": "Characterize conditions where simple imputation preserves forecast usefulness and where uncertainty or long outages undermine that conclusion.",
@@ -73,7 +73,7 @@ STUDIES = {
         "limits": ["Warning counts alone do not establish accuracy, and hand-picked examples can favor the implemented rule.", "A separate evaluation subset limits direct tuning effects, while related program templates may still occur on both sides of the split.", "Manual labels and template overlap can distort apparent gains; publish the labeling rules and repeat analysis after excluding near-duplicate program families."],
     },
     "image_robustness": {
-        "foci": ["blur intensity", "brightness variation", "training-set size"],
+        "foci": ["blur intensity", "image brightness", "training-set size"],
         "rationale": "An augmentation can improve transformed-image accuracy while harming unchanged images, making aggregate accuracy an incomplete guide to robustness.",
         "question": "How does {focus} affect the benefit and cost of training augmentation on {context}?",
         "contribution": "Map where an augmentation improves transformed-image performance without unacceptable loss on unchanged inputs, including settings where the tradeoff reverses.",
@@ -93,14 +93,14 @@ STUDIES = {
 }
 
 LOW_CONTRIBUTIONS = {
-    "text_classification":"Describe how aggregate accuracy differs between the linear classifier and compact encoder across the selected settings, with illustrative classification errors.",
-    "software_testing":"Describe how test selection changes recorded-defect detection and execution time in the selected library versions, using those cases to illustrate the tradeoff.",
-    "database_queries":"Describe the observed query-latency and storage tradeoff for indexed and unindexed configurations across the selected settings.",
-    "graph_algorithms":"Describe query latency and illustrative path-cost agreement under the selected settings on the chosen network.",
-    "time_series":"Describe how imputation and the seasonal reference differ in average forecast error over the selected period, with examples near missing observations.",
-    "program_analysis":"Describe how contextual checks change warning counts and illustrate warnings judged useful or unhelpful in the selected program collection.",
-    "image_robustness":"Describe where augmentation improves or worsens transformed-image accuracy on the selected split, using representative errors to illustrate the differences.",
-    "reproducible_workflows":"Describe which selected faults trigger the added checks in the chosen workflow and the observed runtime with those checks enabled.",
+    "text_classification":"Show how aggregate accuracy differs between the linear classifier and compact encoder across the selected settings, with illustrative classification errors.",
+    "software_testing":"Report how test selection changes recorded-defect detection and execution time in the selected library versions, using those cases to illustrate the tradeoff.",
+    "database_queries":"Summarize the observed query-latency and storage tradeoff for indexed and unindexed configurations across the selected settings.",
+    "graph_algorithms":"Compare query latency and illustrative path-cost agreement under the selected settings on the chosen network.",
+    "time_series":"Report how imputation and the seasonal reference differ in average forecast error over the selected period, with examples near missing observations.",
+    "program_analysis":"Show how contextual checks change warning counts and illustrate warnings judged useful or unhelpful in the selected program collection.",
+    "image_robustness":"Document where augmentation improves or worsens transformed-image accuracy on the selected split, using representative errors to illustrate the differences.",
+    "reproducible_workflows":"Summarize which selected faults trigger the added checks in the chosen workflow and the observed runtime with those checks enabled.",
 }
 
 
@@ -109,7 +109,7 @@ def proposal_bundle(family, context, focus, level):
     subst = {"context":context,"focus":focus}
     question = s["question"].format(**subst).replace("How does ", "How does variation in ")
     contribution = s["contribution"] if level else LOW_CONTRIBUTIONS[family]
-    comparison = TOPICS[family]["comparison"] if level else "Use the stated reference approach on the same selected inputs, with the available implementation settings held fixed during the comparison."
+    comparison = TOPICS[family]["comparison"] if level else "Compare against a simple baseline method on the same selected inputs, with the available implementation settings held fixed during the comparison."
     limitations = s["limits"][level]
     if family == "software_testing" and level:
         comparison = "Use the full test suite as an unrestricted reference, and compare random selection with coverage-guided selection under matched execution budgets."
@@ -143,16 +143,47 @@ def proposal_bundle(family, context, focus, level):
 DELIVERY_CONTEXTS = ["a campus learning centre", "a community education programme", "an open online learning group", "a student-led computing club"]
 IMPACT_FOCI = ["interpreting an example", "reproducing an example", "adapting an example"]
 
-def impact_bundle(family, setting, focus, level):
+IMPACT_VARIANTS = 3
+DELIVERY = (
+    ("Share the materials through {setting} and invite interested learners to use them during their own study time.",
+     "Post the materials through {setting} so interested learners can work through them at their own pace.",
+     "Make the materials available through {setting} for learners to use on their own schedule."),
+    ("Seek a host at {setting}, offer a guided pilot activity and collect participant questions for a revised version.",
+     "Arrange a guided pilot session with {setting} and note participant questions to inform a revised version.",
+     "Ask {setting} to host a guided pilot activity, then use participant questions to prepare a revised version."),
+    ("Seek a host at {setting}, pilot the activity with volunteer learners, revise the difficult steps and offer a follow-up session.",
+     "Arrange a pilot with volunteer learners at {setting}, revise the steps they found difficult and run a follow-up session.",
+     "Pilot the activity with volunteer learners through {setting}, rework the difficult steps and schedule a follow-up session."),
+)
+ACCESS = (
+    ("Provide the materials online with brief instructions so interested learners can choose when and how to work through them.",
+     "Publish the materials online with short instructions so learners can decide when and how to use them.",
+     "Make the materials available online with brief guidance so learners can work through them at a convenient time."),
+    ("Offer the materials without a participation fee and provide worked examples suitable for learners using ordinary laptops or printed instructions.",
+     "Keep participation free and provide worked examples that run on ordinary laptops or can be followed from printed instructions.",
+     "Charge no participation fee and supply worked examples that suit learners with ordinary laptops or printed handouts."),
+)
+ASSESSMENT = (
+    ("Track views and downloads and collect optional comments about {focus} to decide which materials to share more widely.",
+     "Record how often the materials are opened and invite optional comments about {focus} to decide which ones to share more widely.",
+     "Count material downloads and gather optional comments about {focus} to choose which materials to circulate further."),
+    ("Record activity completion and questions about {focus}; use participant comments to revise the examples and instructions after the pilot.",
+     "Note which participants complete the activity and their questions about {focus}; revise the examples and instructions using their comments after the pilot.",
+     "Record completion and participant questions about {focus}, and use the comments to revise the examples and instructions after the pilot."),
+    ("Use a short task on {focus} before and after the activity, inspect common mistakes and use optional feedback to revise the materials.",
+     "Give a short task on {focus} before and after the activity, review common mistakes and revise the materials using optional feedback.",
+     "Compare responses to a short task on {focus} before and after the activity, examine frequent mistakes and use optional feedback to revise the materials."),
+)
+
+def impact_bundle(family, setting, focus, level, variant=0):
     area = IMPACT_AREAS[family]
-    activity = area["activity"]
     return {
         "beneficiaries":area["beneficiaries"],
         "goal":area["goal"] + " The learning task is " + focus + ".",
-        "activity":activity,
-        "delivery":[f"Share the materials through {setting} and invite interested learners to use them during their own study time.", f"Seek a host at {setting}, offer a guided pilot activity and collect participant questions for a revised version.", f"Seek a host at {setting}, pilot the activity with volunteer learners, revise the difficult steps and offer a follow-up session."][level],
-        "access":["Provide the materials online with brief instructions so interested learners can choose when and how to work through them.", "Offer the materials without a participation fee and provide worked examples suitable for learners using ordinary laptops or printed instructions.", area["access"]][level],
-        "assessment":[f"Track views and downloads and collect optional comments about {focus} to decide which materials to share more widely.", f"Record activity completion and questions about {focus}; use participant comments to revise the examples and instructions after the pilot.", f"Use a short task on {focus} before and after the activity, inspect common mistakes and use optional feedback to revise the materials."][level],
+        "activity":area["activity"],
+        "delivery":DELIVERY[level][variant].format(setting=setting),
+        "access":ACCESS[level][variant] if level < 2 else area["access"],
+        "assessment":ASSESSMENT[level][variant].format(focus=focus),
     }
 
 def proposal_level(proposal):
@@ -163,6 +194,7 @@ def proposal_level(proposal):
 
 def impact_level(impact):
     for level in range(3):
-        if impact["components"] == impact_bundle(impact["catalog_family"],impact["delivery_context"],impact["focus"],level):
-            return level
+        for variant in range(IMPACT_VARIANTS):
+            if impact["components"] == impact_bundle(impact["catalog_family"],impact["delivery_context"],impact["focus"],level,variant):
+                return level
     raise ValueError("Unsupported or inconsistent impact design")

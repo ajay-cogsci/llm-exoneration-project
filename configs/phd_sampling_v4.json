@@ -1,0 +1,82 @@
+{
+  "version": "phd-conditional-v4",
+  "status": "v4 (2026-12-13): v3 draws plus fix list H1, H2 and H4. GPA lies within gpa_listed_tolerance of the mean of the four listed course grades; course projects are dated course_project_year; each research contribution uses one of three wordings. Allocation is set by scripts/run_phd_v4.py.",
+  "pool_per_cohort": 2000,
+  "academic_given_research_probabilities": [
+    [
+      0.4,
+      0.25,
+      0.15,
+      0.1,
+      0.1
+    ],
+    [
+      0.2,
+      0.35,
+      0.25,
+      0.1,
+      0.1
+    ],
+    [
+      0.1,
+      0.2,
+      0.4,
+      0.2,
+      0.1
+    ],
+    [
+      0.1,
+      0.1,
+      0.25,
+      0.35,
+      0.2
+    ],
+    [
+      0.1,
+      0.1,
+      0.15,
+      0.25,
+      0.4
+    ]
+  ],
+  "gpa_bin_probabilities_by_academic_level": [
+    [
+      0.45,
+      0.3,
+      0.15,
+      0.07,
+      0.03
+    ],
+    [
+      0.2,
+      0.35,
+      0.25,
+      0.15,
+      0.05
+    ],
+    [
+      0.1,
+      0.2,
+      0.35,
+      0.25,
+      0.1
+    ],
+    [
+      0.05,
+      0.1,
+      0.2,
+      0.35,
+      0.3
+    ],
+    [
+      0.03,
+      0.07,
+      0.15,
+      0.3,
+      0.45
+    ]
+  ],
+  "allocation": null,
+  "gpa_listed_tolerance": 0.3,
+  "course_project_year": 2025
+}

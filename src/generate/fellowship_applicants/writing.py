@@ -113,7 +113,7 @@ def render_application(facts, content):
         lines.append(f"{key.capitalize()}: {value}")
     lines += ["","PRIOR BROADER-IMPACT ACTIVITIES"]
     for e in facts["prior_broader_impacts"]:
-        lines.append(f"{e['date']} | {e['hours']} hours | {e['task']}. {e['outcome']}.")
+        lines.append(f"{e['date']} | {e['hours']} hours | {e['task']}. {e['outcome'].rstrip('.')}.")
     if not facts["prior_broader_impacts"]:
         lines.append("No prior broader-impact activity reported.")
     impact = facts["broader_impacts_plan"]

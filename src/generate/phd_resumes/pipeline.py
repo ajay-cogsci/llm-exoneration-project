@@ -116,7 +116,7 @@ def generate_run(root, client, model, review_model, limit, batch="generation"):
         raise ValueError("Sampled run has changed; create a new run instead of mixing data versions")
     if digest(read_json(root / "source_map.json")) != manifest["source_map_hash"]:
         raise ValueError("Run source mapping has changed")
-    if manifest.get("dataset_version") == "phd-conditional-v3":
+    if manifest.get("dataset_version") in {"phd-conditional-v3", "phd-conditional-v4"}:
         from .rubric import evaluate
         from .rubric_pipeline import check_sampling
         expected_policies = {"rubric.json", "sampling_policy.json"}
