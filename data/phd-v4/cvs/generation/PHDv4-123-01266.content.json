@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Surface Defect Recognition Under Variable Lighting",
+      "bullets": [
+        "Prepared surface inspection images by checking defect labels, standardizing image dimensions, and separating training and evaluation samples by acquisition session.",
+        "Implemented histogram of oriented gradients and support vector machine baselines, then reviewed classification errors across lighting conditions and defect categories."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Image Patch Classification for Vegetation Mapping",
+      "bullets": [
+        "Organized aerial image patches, checked vegetation annotations, and constructed geographically separated data splits to reduce overlap between training and evaluation imagery.",
+        "Implemented color histogram and texture feature baselines with random forest classifiers, documenting confusion between vegetation, shadows, and exposed soil."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Metadata Validation and Import Maintenance",
+      "bullets": [
+        "Maintained Python routines for importing image metadata, validating required fields, and reporting malformed records for correction before downstream processing.",
+        "Added regression tests for duplicate identifiers and missing file references, and investigated import failures using logs and reproducible input samples."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Handwritten Digit Classification with Linear Baselines",
+      "bullets": [
+        "Implemented logistic regression and nearest neighbor baselines for handwritten digit recognition, using normalized pixel intensities and consistent training and test partitions.",
+        "Compared confusion matrices and inspected misclassified images to characterize errors associated with ambiguous strokes, off-center digits, and variations in writing style."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Foreground Extraction with Background Subtraction",
+      "bullets": [
+        "Implemented a frame differencing baseline for foreground extraction in fixed-camera video, using grayscale conversion and thresholding to generate binary motion masks.",
+        "Compared predicted masks with manually labeled frames and documented failure cases involving camera vibration, moving shadows, and objects that stopped moving."
+      ]
+    }
+  ]
+}

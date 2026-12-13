@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Test Coverage for Numerical Utility Libraries",
+      "bullets": [
+        "Reproduced reported software defects in small open-source numerical utility libraries as part of a supervised undergraduate independent study.",
+        "Documented test failures and fixes for the numerical utility libraries, using Python, pytest, and Git in the supervised study."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Forecasting Public Environmental Time Series",
+      "bullets": [
+        "Aligned public temperature sensor time series using Python and pandas for a supervised individual graduate course project on environmental forecasting.",
+        "Plotted forecast residuals for public temperature sensor series as part of the course project's forecasting work with scikit-learn."
+      ]
+    }
+  ],
+  "research": []
+}

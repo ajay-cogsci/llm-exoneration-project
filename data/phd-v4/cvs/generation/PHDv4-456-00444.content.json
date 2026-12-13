@@ -1,0 +1,70 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Prediction Interval Calibration Under Changing Missingness Patterns",
+      "bullets": [
+        "Formulated the question of how changing feature missingness affects regression uncertainty, and led development of missingness-stratified conformal calibration.",
+        "Compared pooled and stratified calibration using controlled masking experiments, examining interval coverage and width across missingness patterns."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Regularized Importance Weighting for Learning Under Covariate Shift",
+      "bullets": [
+        "Formulated a research question about unstable importance weights under covariate shift and led development of a regularized density-ratio estimation approach.",
+        "Designed comparisons with unweighted and clipped-weight baselines, examining predictive risk, weight concentration, and sensitivity to source-target distribution overlap."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Regularized Density-Ratio Estimation for Stable Prediction Under Covariate Shift"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Data Validation and Batch Processing for Predictive Services",
+      "bullets": [
+        "Implemented input validation and batch transformation components for predictive services, including checks for missing fields, inconsistent types, and duplicate records.",
+        "Maintained automated tests and investigated processing failures, tracing discrepancies between source records and transformed features used by downstream models."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Sparse Regression Estimators",
+      "bullets": [
+        "Implemented coordinate descent for lasso regression and compared its predictive behavior with ridge and ordinary least squares baselines.",
+        "Evaluated regularization choices using cross-validation, examining coefficient stability and held-out error under correlated predictors and varying feature relevance."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Post-Hoc Calibration of Probabilistic Classifiers",
+      "bullets": [
+        "Implemented sigmoid and isotonic calibration for classification probabilities, comparing both approaches with uncalibrated logistic regression and random forest predictions.",
+        "Used separate fitting, calibration, and evaluation splits to compare reliability diagrams, Brier scores, and sensitivity to calibration sample availability."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Gaussian Mixture Estimation with Alternative Covariance Structures",
+      "bullets": [
+        "Implemented expectation-maximization for Gaussian mixtures with diagonal and full covariance matrices, comparing clustering assignments and held-out log likelihood.",
+        "Examined initialization sensitivity and covariance regularization using synthetic overlapping clusters, recording convergence behavior and diagnosing nearly singular component estimates."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Kernel Ridge Regression and Random Feature Approximations",
+      "bullets": [
+        "Implemented kernel ridge regression and random Fourier feature approximations, comparing nonlinear prediction behavior against a linear ridge regression baseline.",
+        "Evaluated bandwidth and regularization settings through cross-validation, examining prediction error, computational cost, and approximation variability across repeated feature draws."
+      ]
+    }
+  ]
+}

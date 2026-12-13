@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Rainfall Time Series Forecasting Capstone",
+      "bullets": [
+        "Plotted forecast residuals for public rainfall measurement series as part of a supervised undergraduate capstone team project.",
+        "Identified missing observations in public rainfall measurement series as an assigned contribution to the capstone forecasting analysis."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Temperature Time Series Research Assistance",
+      "bullets": [
+        "Plotted forecast residuals for public temperature sensor series while assisting with supervised faculty research on environmental time series forecasting.",
+        "Implemented a seasonal baseline for forecasting public temperature sensor measurements within the supervised research investigation."
+      ]
+    }
+  ]
+}

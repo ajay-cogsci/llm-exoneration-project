@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Scientific Table Processing Capstone",
+      "bullets": [
+        "Wrote data-schema checks for public scientific tables as a contributor to a supervised undergraduate capstone team project.",
+        "Assembled a scripted data-cleaning workflow using Python and pandas, and reproduced summary tables from raw inputs."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Wrote data-schema checks for reproducible processing of public scientific tables as a student assistant in supervised faculty research.",
+        "Assembled a scripted data-cleaning workflow using Python and pandas, and reproduced summary tables from raw inputs."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Scientific Table Cleaning and Dependency Recording",
+      "bullets": [
+        "Wrote data-schema checks for public scientific tables as a student assistant contributing to supervised faculty research.",
+        "Recorded software dependencies and assembled a scripted data-cleaning workflow using Python and pandas for public scientific tables."
+      ]
+    }
+  ]
+}

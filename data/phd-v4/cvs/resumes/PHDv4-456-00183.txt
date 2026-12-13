@@ -1,0 +1,41 @@
+Applicant PHDv4-456-00183
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.49/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Evaluating Retrieval Robustness to Query Paraphrases
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance comparing lexical and dense retrieval on paraphrased queries, controlling document collections and relevance judgments.
+- Implemented evaluation scripts and categorized retrieval failures by lexical overlap, entity substitution, and changes in query specificity.
+Research assistant, University Research Group | 2025-12 to 2026-08 | 10 hours/week
+Domain Shift in Negation-Sensitive Sentiment Classification
+Contribution: experimental design with supervisor guidance.
+- Planned experiments with supervisor guidance to compare sentiment classifiers across review domains, separating domain effects from differences in label distributions.
+- Evaluated linear and transformer classifiers on negation-focused subsets, examining prediction errors and confidence calibration across source and target domains.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2025-03 to 2025-12 | 10 hours/week
+Support Ticket Processing and Search Maintenance
+- Maintained text normalization and duplicate detection components for support ticket processing, addressing malformed inputs and inconsistent field formatting.
+- Added regression tests for ticket search behavior and investigated indexing failures using application logs and reproducible test cases.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Document Classification Features | technical course project, 2025
+- Implemented document classifiers using word and character features, comparing logistic regression and linear support vector machines on shared data splits.
+- Examined classwise errors and feature weights to assess how vocabulary coverage and document length affected classification behavior.
+Sequence Models for Named Entity Recognition | technical course project, 2025
+- Implemented token classification baselines and a bidirectional recurrent model, using consistent preprocessing and entity label mappings for comparative evaluation.
+- Compared entity-level precision and recall, inspecting boundary errors and performance differences between previously observed and unseen entity mentions.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

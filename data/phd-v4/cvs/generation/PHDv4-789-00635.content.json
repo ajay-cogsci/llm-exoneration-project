@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Image Preprocessing for Surface Defect Classification",
+      "bullets": [
+        "Implemented assigned grayscale normalization and image patch extraction routines in NumPy using preprocessing specifications provided by the research team.",
+        "Checked extracted patches against source images and documented boundary handling discrepancies for review before downstream classifier evaluation."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Processing Support",
+      "bullets": [
+        "Checked incoming deliveries against packing slips, recorded inventory discrepancies, and routed damaged items to the designated returns area.",
+        "Prepared order paperwork, maintained filing records, and coordinated pickup schedules with staff to support routine fulfillment activities."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Color Histogram Baseline for Scene Classification",
+      "bullets": [
+        "Implemented a baseline scene classifier using normalized color histograms and a support vector machine in scikit-learn.",
+        "Evaluated predictions on a held-out image split and inspected the confusion matrix to identify errors between visually similar scene categories."
+      ]
+    }
+  ]
+}

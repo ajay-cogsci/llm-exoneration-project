@@ -1,0 +1,41 @@
+Applicant PHDv4-123-01266
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.22/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Surface Defect Recognition Under Variable Lighting
+Contribution: preparing datasets and implementing baselines.
+- Prepared surface inspection images by checking defect labels, standardizing image dimensions, and separating training and evaluation samples by acquisition session.
+- Implemented histogram of oriented gradients and support vector machine baselines, then reviewed classification errors across lighting conditions and defect categories.
+Research assistant, University Research Group | 2026-03 to 2026-08 | 10 hours/week
+Image Patch Classification for Vegetation Mapping
+Contribution: dataset preparation and baseline models.
+- Organized aerial image patches, checked vegetation annotations, and constructed geographically separated data splits to reduce overlap between training and evaluation imagery.
+- Implemented color histogram and texture feature baselines with random forest classifiers, documenting confusion between vegetation, shadows, and exposed soil.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2025-06 to 2026-03 | 10 hours/week
+Image Metadata Validation and Import Maintenance
+- Maintained Python routines for importing image metadata, validating required fields, and reporting malformed records for correction before downstream processing.
+- Added regression tests for duplicate identifiers and missing file references, and investigated import failures using logs and reproducible input samples.
+
+TECHNICAL PROJECTS
+Handwritten Digit Classification with Linear Baselines | technical course project, 2025
+- Implemented logistic regression and nearest neighbor baselines for handwritten digit recognition, using normalized pixel intensities and consistent training and test partitions.
+- Compared confusion matrices and inspected misclassified images to characterize errors associated with ambiguous strokes, off-center digits, and variations in writing style.
+Foreground Extraction with Background Subtraction | technical course project, 2025
+- Implemented a frame differencing baseline for foreground extraction in fixed-camera video, using grayscale conversion and thresholding to generate binary motion masks.
+- Compared predicted masks with manually labeled frames and documented failure cases involving camera vibration, moving shadows, and objects that stopped moving.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

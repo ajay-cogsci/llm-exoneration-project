@@ -1,0 +1,51 @@
+Applicant PHDv4-789-00840
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.71/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B-); Probability and Statistics (C+); Algorithms (B); Machine Learning (B-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Visibility-Aware Feature Updates for Occlusion-Robust Tracking
+Contribution: research question formulation and leadership of method development.
+- Formulated whether estimated target visibility could prevent template contamination during occlusion, and led development of a visibility-gated feature update mechanism.
+- Designed controlled occlusion experiments and component ablations to examine tracking drift, target recovery, and sensitivity to visibility estimation errors.
+Research assistant, University Research Group | 2023-05 to 2026-08 | 10 hours/week
+Reliability-Aware Adaptation for Semantic Segmentation
+Contribution: research question formulation and leadership of method development.
+- Formulated research questions on pseudo-label reliability under visual domain shift and led development of class-aware confidence weighting for teacher-student segmentation.
+- Directed extensions incorporating boundary consistency and confidence calibration, with ablations separating effects of label selection, spatial regularization, and changing image conditions.
+
+PUBLICATIONS
+Class-Aware Confidence Weighting for Teacher-Student Segmentation under Domain Shift. Peer-reviewed ML conference, 2025-01; published; author position 3.
+Calibrating Pseudo-Label Reliability across Changing Visual Conditions. Peer-reviewed ML conference, 2026-05; published; author position 1.
+Boundary Consistency in Reliability-Weighted Semantic Segmentation. Peer-reviewed ML conference, 2026-02; published; author position 4.
+Separating Label Selection and Confidence Weighting in Segmentation Adaptation. Peer-reviewed ML conference, 2025-01; published; author position 2.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2022-05 to 2023-05 | 10 hours/week
+Image Upload Validation and Processing Reliability
+- Implemented assigned validation checks for image uploads, covering file decoding, metadata consistency, and error handling within an existing processing service.
+- Added regression tests for malformed inputs and retry behavior, and investigated processing failures using service logs and reproducible test cases.
+
+TECHNICAL PROJECTS
+Image Classification with Handcrafted and Learned Features | technical course project, 2025
+- Implemented histogram of oriented gradients with a linear classifier and a convolutional baseline using shared image preprocessing and dataset partitions.
+- Compared classification errors across object categories and inspected confusion patterns to identify sensitivity to background clutter and changes in viewpoint.
+Local Feature Matching for Image Alignment | technical course project, 2025
+- Implemented corner detection, patch descriptors, and robust homography estimation to align image pairs containing overlapping views of planar scenes.
+- Compared descriptor normalization and match filtering strategies under rotation and illumination changes, documenting failed alignments and spatial distributions of inlier matches.
+Comparative Evaluation of Image Denoising Methods | technical course project, 2025
+- Implemented Gaussian filtering, bilateral filtering, and a convolutional denoising baseline for images corrupted with synthetic noise under a shared evaluation protocol.
+- Compared reconstruction quality and edge preservation across noise conditions, examining residual images for oversmoothing, texture loss, and remaining noise artifacts.
+Foreground Segmentation in Static-Camera Video | technical course project, 2025
+- Implemented frame differencing and adaptive background modeling for foreground segmentation, applying morphological cleanup to produce comparable binary masks.
+- Evaluated both approaches on annotated video frames, comparing false detections around shadows, missed stationary objects, and sensitivity to illumination changes.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

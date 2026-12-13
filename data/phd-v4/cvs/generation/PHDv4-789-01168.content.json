@@ -1,0 +1,41 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Dataset Preparation and Baseline Classification for Surface Defect Images",
+      "bullets": [
+        "Organized surface inspection images, checked defect annotations for consistency, and prepared training and evaluation splits separated by source specimen.",
+        "Implemented assigned texture descriptor and support vector machine baselines, examining classification errors across defect categories and variations in illumination."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Indoor Scene Recognition with Handcrafted Visual Features",
+      "bullets": [
+        "Cleaned indoor scene image collections, identified duplicate photographs, and standardized category labels using the group's annotation guidelines.",
+        "Implemented color histogram and visual word baselines with linear classifiers, documenting confusion patterns between rooms with similar furnishings."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory Records and Routine Order Coordination",
+      "bullets": [
+        "Maintained inventory records, checked incoming deliveries against packing lists, and flagged discrepancies for review by the operations supervisor.",
+        "Prepared routine order paperwork, organized filing records, and coordinated pickup schedules with staff to support daily fulfillment activities."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Traffic Sign Classification Using Gradient Features",
+      "bullets": [
+        "Implemented a traffic sign classification baseline using histogram of oriented gradients features and a support vector machine classifier.",
+        "Standardized image dimensions and compared feature settings on a validation split, inspecting misclassifications involving similar sign shapes and low contrast."
+      ]
+    }
+  ]
+}

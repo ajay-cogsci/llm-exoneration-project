@@ -1,0 +1,39 @@
+Applicant PHDv4-123-00610
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.67/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Dataset Preparation and Baselines for Surface Defect Recognition
+Contribution: dataset preparation and baseline models.
+- Prepared surface inspection images by checking defect annotations, standardizing image dimensions, and separating training and evaluation sets by acquisition batch.
+- Implemented histogram of oriented gradients features with linear classifiers, comparing baseline predictions across defect categories and reviewing errors under uneven illumination.
+Research assistant, University Research Group | 2026-04 to 2026-08 | 10 hours/week
+Image Dataset Curation for Plant Leaf Classification
+Contribution: preparing datasets and implementing baselines.
+- Curated leaf photographs by checking category labels, removing duplicate images, and organizing specimen-disjoint splits for baseline classification experiments.
+- Implemented color histogram and texture feature baselines with support vector machines, examining confusion patterns associated with background clutter and partial leaves.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Classical Baselines for Handwritten Symbol Recognition | technical course project, 2025
+- Implemented nearest neighbor and logistic regression baselines using normalized grayscale pixels for classification of isolated handwritten symbols.
+- Compared predictions using confusion matrices and inspected misclassified examples to identify sensitivity to stroke thickness, image centering, and visually similar symbols.
+Foreground Segmentation with Background Subtraction | technical course project, 2025
+- Implemented a temporal median background subtraction baseline for stationary camera sequences, applying thresholding and morphological filtering to generate foreground masks.
+- Evaluated predicted masks against annotated frames using intersection over union and reviewed failures caused by shadows, illumination changes, and stationary foreground objects.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Assembled a scripted data-cleaning workflow for public scientific tables using Python and pandas during a supervised undergraduate independent study.",
+        "Recorded software dependencies for the scripted workflow supporting reproducible processing of public scientific tables."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Small-Image Classification Course Project",
+      "bullets": [
+        "Loaded public small-image datasets using Python and NumPy as a contribution to a supervised undergraduate team course project.",
+        "Trained a compact image classifier using PyTorch and summarized classification errors for small-image classification under input changes."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Test Coverage in Open-Source Libraries",
+      "bullets": [
+        "Measured branch coverage for small open-source libraries using Python and pytest as a student assistant in supervised faculty research.",
+        "Reproduced reported software defects and documented test failures and fixes within the supervised investigation of library test coverage."
+      ]
+    }
+  ]
+}

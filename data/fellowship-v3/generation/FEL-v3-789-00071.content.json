@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Classification Capstone",
+      "bullets": [
+        "Trained a compact image classifier using Python and PyTorch as part of a supervised undergraduate capstone team project.",
+        "Applied simple input transformations to small images as my contribution to the team's classification project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Small-Image Input Transformations",
+      "bullets": [
+        "Loaded public small-image datasets as a student research assistant in supervised faculty research on image classification.",
+        "Applied simple input transformations to small images within the supervised study of classification under input changes."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Reproduced summary tables from raw inputs as a student research assistant in supervised faculty research on public scientific tables.",
+        "Assembled a scripted data-cleaning workflow using Python and pandas for reproducible processing of public scientific tables."
+      ]
+    }
+  ]
+}

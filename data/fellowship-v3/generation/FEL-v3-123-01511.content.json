@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Unit Testing for Parsing Utilities",
+      "bullets": [
+        "Wrote unit tests with Python and pytest for utility functions in small open-source libraries during a supervised undergraduate independent study.",
+        "Documented test failures and fixes for public parsing utilities as part of the supervised test coverage project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Static Checks for File-Processing Exercises",
+      "bullets": [
+        "Implemented traversal of abstract syntax trees in Python as a contribution to a supervised undergraduate team course project.",
+        "Wrote checks for selected code patterns in public file-processing example programs used as small programming exercises."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Static Checks for List-Processing Exercises",
+      "bullets": [
+        "Parsed small public list-processing example programs and implemented syntax-tree traversal in Python as a research assistant under faculty supervision.",
+        "Wrote checks for selected code patterns as part of supervised research on static checks for small programming exercises."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Baseline Classification of Unanswerable Questions in Support Dialogues",
+      "bullets": [
+        "Prepared dialogue examples by normalizing message boundaries, removing duplicate exchanges, and checking answerability labels against supplied annotation guidelines.",
+        "Implemented TF-IDF and logistic regression baselines using question and dialogue context, then inspected errors involving missing information and ambiguous requests."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Dataset Preparation for Scientific Abstract Sentence Classification",
+      "bullets": [
+        "Segmented scientific abstracts into sentences, standardized rhetorical category labels, and maintained document-level splits to prevent overlap between training and evaluation data.",
+        "Implemented bag-of-words and TF-IDF classifiers with linear models, comparing category-level precision and recall and reviewing confusion between background and objective sentences."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Validation Utilities for Support Ticket Imports",
+      "bullets": [
+        "Implemented Python validation routines for imported support tickets, checking required fields, timestamp formats, and duplicate identifiers before records entered downstream processing.",
+        "Added regression tests for malformed input files and documented validation failures to help maintainers reproduce import issues and verify fixes."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "TF-IDF Baseline for News Topic Classification",
+      "bullets": [
+        "Implemented a scikit-learn pipeline combining TF-IDF features and multinomial naive Bayes to classify news articles using a provided labeled dataset.",
+        "Compared unigram and bigram feature settings on a held-out validation split, then examined misclassified articles with overlapping topic vocabulary."
+      ]
+    }
+  ]
+}

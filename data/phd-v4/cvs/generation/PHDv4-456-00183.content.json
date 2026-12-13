@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evaluating Retrieval Robustness to Query Paraphrases",
+      "bullets": [
+        "Designed experiments under supervisor guidance comparing lexical and dense retrieval on paraphrased queries, controlling document collections and relevance judgments.",
+        "Implemented evaluation scripts and categorized retrieval failures by lexical overlap, entity substitution, and changes in query specificity."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Domain Shift in Negation-Sensitive Sentiment Classification",
+      "bullets": [
+        "Planned experiments with supervisor guidance to compare sentiment classifiers across review domains, separating domain effects from differences in label distributions.",
+        "Evaluated linear and transformer classifiers on negation-focused subsets, examining prediction errors and confidence calibration across source and target domains."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Support Ticket Processing and Search Maintenance",
+      "bullets": [
+        "Maintained text normalization and duplicate detection components for support ticket processing, addressing malformed inputs and inconsistent field formatting.",
+        "Added regression tests for ticket search behavior and investigated indexing failures using application logs and reproducible test cases."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Document Classification Features",
+      "bullets": [
+        "Implemented document classifiers using word and character features, comparing logistic regression and linear support vector machines on shared data splits.",
+        "Examined classwise errors and feature weights to assess how vocabulary coverage and document length affected classification behavior."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Models for Named Entity Recognition",
+      "bullets": [
+        "Implemented token classification baselines and a bidirectional recurrent model, using consistent preprocessing and entity label mappings for comparative evaluation.",
+        "Compared entity-level precision and recall, inspecting boundary errors and performance differences between previously observed and unseen entity mentions."
+      ]
+    }
+  ]
+}

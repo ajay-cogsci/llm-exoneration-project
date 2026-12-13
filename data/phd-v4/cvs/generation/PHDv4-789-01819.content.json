@@ -1,0 +1,53 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Conformal Prediction Under Covariate Shift",
+      "bullets": [
+        "Designed controlled covariate shift experiments comparing standard and importance-weighted conformal prediction while holding regression models and calibration sample sizes fixed.",
+        "Analyzed empirical coverage and interval width across shifted feature distributions, examining sensitivity to density ratio estimation and calibration sample composition."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Missing Data Mechanisms and Predictive Uncertainty",
+      "bullets": [
+        "Designed experiments comparing imputation strategies under random and feature-dependent missingness, using matched data splits to isolate effects on classification performance.",
+        "Analyzed discrimination and probability calibration across missingness patterns, distinguishing variation attributable to imputation choices from variation across training samples."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Probability Calibration for Imbalanced Classification",
+      "bullets": [
+        "Designed experiments evaluating sigmoid and isotonic calibration under class imbalance, separating model fitting, calibration, and evaluation data to prevent leakage.",
+        "Analyzed Brier scores, reliability diagrams, and subgroup calibration across class prevalence settings, using bootstrap resampling to characterize uncertainty in observed differences."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Probability Calibration Across Class Prevalence Settings in Imbalanced Classification"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented ridge and lasso regression workflows with standardized predictors and nested cross-validation to compare regularization choices without test set leakage.",
+        "Compared prediction error and coefficient stability on synthetic datasets with correlated features, examining sensitivity to noise and regularization strength."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Kernel Density Estimation for Anomaly Detection",
+      "bullets": [
+        "Implemented Gaussian kernel density estimation and Gaussian mixture baselines, selecting bandwidths and mixture complexity using held-out likelihood.",
+        "Compared anomaly rankings on synthetic datasets with varying distribution shapes, examining sensitivity to density estimation choices and anomaly detection thresholds."
+      ]
+    }
+  ]
+}

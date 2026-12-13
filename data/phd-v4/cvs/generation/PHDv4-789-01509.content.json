@@ -1,0 +1,62 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Occlusion Sensitivity in Object Detection",
+      "bullets": [
+        "Designed controlled evaluations of pretrained object detectors using synthetic occluders, stratifying test images by object size, visibility, and scene density.",
+        "Analyzed localization and classification errors across occlusion conditions, examining whether confidence scores reflected detection failures on partially visible objects."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Semantic Segmentation Under Illumination Shift",
+      "bullets": [
+        "Designed experiments comparing photometric augmentation strategies for semantic segmentation, controlling training configurations and separating evaluation images by lighting condition.",
+        "Analyzed classwise overlap scores, boundary errors, and prediction confidence to characterize augmentation effects on low-light scenes and visually ambiguous regions."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Photometric Augmentation Under Illumination Shift: Classwise and Boundary Error Analysis for Semantic Segmentation"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Processing",
+      "bullets": [
+        "Implemented image upload validation and thumbnail generation within an existing service, handling unsupported formats, malformed files, and image orientation metadata.",
+        "Added regression tests for processing failures and investigated bug reports by reproducing upload conditions and tracing errors through existing service logs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Image Classification with Handcrafted and Learned Features",
+      "bullets": [
+        "Implemented image classification pipelines using gradient histograms with linear classifiers and a compact convolutional network on a shared labeled dataset.",
+        "Compared classification errors under consistent data splits, examining sensitivity to image resolution, training augmentation, and confusion between visually similar categories."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparative Evaluation of Optical Flow Methods",
+      "bullets": [
+        "Implemented Lucas–Kanade and Horn–Schunck optical flow methods, including image pyramids for evaluating motion estimation across different displacement scales.",
+        "Compared endpoint errors on image pairs with reference flow, inspecting failure cases near motion boundaries, occlusions, and low-texture regions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Visual Retrieval with Color and Convolutional Descriptors",
+      "bullets": [
+        "Implemented image retrieval using color histograms and pooled pretrained convolutional features, applying consistent normalization and distance calculations across descriptor types.",
+        "Evaluated ranked retrieval results using category relevance labels, comparing precision and inspecting sensitivity to background clutter, viewpoint changes, and color similarity."
+      ]
+    }
+  ]
+}

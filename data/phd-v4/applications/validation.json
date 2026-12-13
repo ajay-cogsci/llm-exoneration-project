@@ -1,0 +1,84 @@
+{
+  "applicants": 100,
+  "letters": 300,
+  "api_calls": 0,
+  "checks": {
+    "three_distinct_writers_each": true,
+    "relationships_and_examples_match_sources": true,
+    "flags_match_content": true,
+    "seeded_assignments_reproduced": true,
+    "templates_and_export_hashes_match": true,
+    "original_source_tree_unchanged": true
+  },
+  "distribution": {
+    "writer_types": {
+      "research supervisor": 96,
+      "course instructor": 200,
+      "work supervisor": 4
+    },
+    "strength_levels": {
+      "moderate": 160,
+      "strong": 78,
+      "limited": 62
+    },
+    "flag_combinations": {
+      "comparison=True,example=True": 49,
+      "comparison=True,example=False": 89,
+      "comparison=False,example=False": 106,
+      "comparison=False,example=True": 56
+    },
+    "by_source": {
+      "research_experience": {
+        "n": 96,
+        "strength_levels": {
+          "moderate": 56,
+          "strong": 19,
+          "limited": 21
+        },
+        "comparisons": 42,
+        "examples": 48
+      },
+      "coursework": {
+        "n": 100,
+        "strength_levels": {
+          "strong": 41,
+          "moderate": 47,
+          "limited": 12
+        },
+        "comparisons": 41,
+        "examples": 0
+      },
+      "projects": {
+        "n": 100,
+        "strength_levels": {
+          "moderate": 55,
+          "strong": 17,
+          "limited": 28
+        },
+        "comparisons": 51,
+        "examples": 57
+      },
+      "work_experience": {
+        "n": 4,
+        "strength_levels": {
+          "limited": 1,
+          "moderate": 2,
+          "strong": 1
+        },
+        "comparisons": 4,
+        "examples": 0
+      }
+    },
+    "summary_words": {
+      "min": 30,
+      "max": 99
+    }
+  },
+  "new_recommendations_human_review_completed": false,
+  "limitations": [
+    "Endorsements and peer comparisons are synthetic judgments; their distributions are provisional.",
+    "A grade-only instructor has no task example; example probability is applied only where recorded activity exists.",
+    "Exact wording is controlled, but factual checks cannot establish realistic endorsement distributions or absence of evaluator bias.",
+    "Prior human reviewer feedback on the original CVs motivated this implementation; these newly rendered summaries have not received that person's review."
+  ]
+}

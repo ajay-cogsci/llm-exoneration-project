@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Environmental Time Series Forecasting",
+      "bullets": [
+        "Identified missing observations in public river-level measurement series as part of a supervised undergraduate team course project.",
+        "Implemented a seasonal baseline and plotted forecast residuals for environmental time series forecasting using Python, pandas, and scikit-learn."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Static Checks for Programming Exercises",
+      "bullets": [
+        "Implemented syntax-tree traversal in Python for static checks on small programming exercises as a student assistant in supervised faculty research.",
+        "Documented false-positive cases from static checks on public string-processing example programs within the supervised research work."
+      ]
+    }
+  ]
+}

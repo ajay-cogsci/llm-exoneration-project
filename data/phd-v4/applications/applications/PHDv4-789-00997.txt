@@ -1,0 +1,70 @@
+Applicant PHDv4-789-00997
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.99/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Evaluating Image Segmentation Under Illumination Shift
+Contribution: designing experiments and analyzing their results.
+- Designed controlled experiments varying brightness, contrast, and shadow intensity to evaluate segmentation robustness while holding training data and model architecture fixed.
+- Analyzed classwise overlap scores and boundary errors to distinguish failures associated with illumination changes from errors concentrated on small objects.
+Research assistant, University Research Group | 2024-06 to 2026-08 | 10 hours/week
+Experimental Analysis of Visual Representation Transfer
+Contribution: experiment design and analysis of results.
+- Designed comparisons of frozen feature extraction and partial fine tuning for image classification, controlling data splits, augmentation settings, and training budgets.
+- Examined learning curves, confusion matrices, and variation across random seeds to characterize transfer behavior under class imbalance and limited labeled data.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-03 to 2024-06 | 10 hours/week
+Image Upload Validation and Preprocessing
+- Implemented assigned checks for image format, dimensions, and corrupted files within an existing upload workflow, preserving established error handling conventions.
+- Added regression tests for preprocessing edge cases and investigated inconsistent image orientation using representative inputs and existing application logs.
+
+TECHNICAL PROJECTS
+Local Feature Matching for Image Alignment | technical course project, 2025
+- Implemented a feature matching pipeline using corner detection, local intensity descriptors, nearest neighbor matching, and robust homography estimation.
+- Compared descriptor normalization and match filtering settings under rotation, blur, and viewpoint changes using alignment residuals and visual inspection.
+Comparing Convolutional Classifiers Under Image Corruption | technical course project, 2025
+- Implemented shallow and residual convolutional classifiers with consistent preprocessing, training schedules, and dataset partitions for a controlled image classification comparison.
+- Evaluated predictions under Gaussian noise and motion blur, comparing accuracy, confidence calibration, and classwise error patterns across corruption conditions.
+Foreground Segmentation with Classical and Learned Models | technical course project, 2025
+- Implemented color thresholding and an encoder decoder segmentation network for foreground extraction, using shared annotations and consistent evaluation partitions.
+- Compared mask overlap, boundary quality, and inference cost across cluttered backgrounds, documenting failure cases involving similar foreground and background colors.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-00997
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2024-06 to 2026-08 (26 months). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as above the typical level.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is A. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Linear Algebra.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Local Feature Matching for Image Alignment (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. As a specific example of the applicant's work, the writer cites this recorded activity: Compared descriptor normalization and match filtering settings under rotation, blur, and viewpoint changes using alignment residuals and visual inspection.

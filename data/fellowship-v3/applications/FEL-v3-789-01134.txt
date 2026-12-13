@@ -1,0 +1,68 @@
+Applicant FEL-v3-789-01134
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.64/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A- | undergraduate, 2022-12
+Algorithms: A | undergraduate, 2023-05
+Linear Algebra: A- | undergraduate, 2022-12
+Probability and Statistics: A | undergraduate, 2023-05
+Graduate Research Methods: A | graduate, 2025-12
+Advanced Algorithms: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+NetworkX, Python
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-09 to 2025-05 | 8 months; 8 hours/week
+Public Transportation Graph Capstone
+Inputs: public urban bus networks.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, NetworkX
+- Constructed graphs from public urban bus route tables using Python and NetworkX as part of a supervised undergraduate team capstone.
+- Tested disconnected graph cases for path search on public transportation graphs within the capstone project's assigned tasks.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+No research appointment reported. Course-based preparation is listed separately.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Public Transportation Graph Capstone': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Project supervisor on 'Public Transportation Graph Capstone': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Project supervisor on 'Public Transportation Graph Capstone': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Algorithms
+Topic: path search on public transportation graphs
+Question: How does variation in network sparsity affect the total cost of preprocessed shortest-path queries on public walking-route networks?
+Rationale: Graph preprocessing can reduce query time but becomes expensive when routes change, so query speed alone does not describe the useful operating range.
+Contribution: Map the conditions under which preprocessing repays its construction cost while retaining correct route costs on the tested graphs.
+Method: Compare preprocessing and Dijkstra search across network sparsity, checking path costs on fixed query sets and recording preprocessing time.
+Comparison: Use unmodified Dijkstra search on the same graphs and query pairs as the correctness and timing baseline.
+Evaluation: Report path-cost agreement, preprocessing time, memory and query latency for the selected network sizes and settings.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: The comparison covers the selected static graphs, but may not reflect the frequency of changes in operational routing systems.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2024-08 | 12 hours | guided peers through a public-data analysis setup activity. Delivered the planned activity, retained the materials and recorded participant questions for revision.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Instructors and students learning reproducible computational analysis
+Goal: Make a small reproducible analysis example easier to use in introductory teaching. The learning task is adapting an example.
+Activity: Create an openly licensed tutorial with runnable examples, dependency instructions and an instructor guide.
+Delivery: Make the materials available through a student-led computing club for learners to use on their own schedule.
+Access: Make the materials available online with brief guidance so learners can work through them at a convenient time.
+Assessment: Count material downloads and gather optional comments about adapting an example to choose which materials to circulate further.

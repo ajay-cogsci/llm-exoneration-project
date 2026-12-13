@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Prediction Interval Coverage Under Covariate Shift",
+      "bullets": [
+        "Designed experiments under supervisor guidance comparing split conformal prediction and importance weighted calibration across simulated covariate shifts in regression datasets.",
+        "Evaluated empirical coverage and interval width across repeated data splits, examining sensitivity to density ratio estimation and calibration sample composition."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Probability Calibration Under Class Imbalance",
+      "bullets": [
+        "Planned experiments with supervisor guidance to assess logistic regression and neural network calibration under controlled changes in training class proportions.",
+        "Compared temperature scaling and isotonic regression using held out calibration sets, documenting reliability diagrams, Brier scores, and sensitivity to calibration set size."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Order Processing and Inventory Coordination",
+      "bullets": [
+        "Processed incoming orders, checked item availability against inventory records, and coordinated packing priorities with warehouse staff to support daily dispatch.",
+        "Maintained shipment paperwork, reconciled delivery discrepancies with order records, and communicated revised delivery arrangements to customers and internal operations staff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented ridge and lasso regression workflows with standardized predictors and cross validation for selecting regularization strength on simulated and tabular datasets.",
+        "Compared prediction error and coefficient stability under correlated features, keeping preprocessing within training folds to prevent information leakage during evaluation."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparative Evaluation of Gaussian Mixture Clustering",
+      "bullets": [
+        "Implemented expectation maximization for Gaussian mixture models in NumPy and compared clustering assignments with k means across synthetic data geometries.",
+        "Examined sensitivity to initialization and covariance assumptions using adjusted Rand scores and held out likelihood, recording convergence behavior across repeated runs."
+      ]
+    }
+  ]
+}

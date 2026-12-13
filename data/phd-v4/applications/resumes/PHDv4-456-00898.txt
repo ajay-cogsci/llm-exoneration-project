@@ -1,0 +1,36 @@
+Applicant PHDv4-456-00898
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.27/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-11 to 2026-11 | 10 hours/week
+Evaluating Image Classifier Robustness to Blur and Low-Light Degradation
+Contribution: designing experiments with guidance from the supervisor.
+- Designed experiments with supervisor guidance to compare augmentation strategies for image classification under synthetic blur and reduced illumination.
+- Implemented corruption pipelines and analyzed classwise errors across degradation settings, checking whether augmentation benefits persisted on unmodified test images.
+
+PUBLICATIONS
+Assessing Augmentation Tradeoffs for Image Classification Under Blur and Low-Light Degradation. Peer-reviewed ML conference, 2026-11; published; author position 3.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2025-02 to 2025-11 | 10 hours/week
+Image Upload Validation and Preprocessing
+- Implemented assigned image validation and resizing components for an upload workflow, handling unsupported formats and malformed inputs with explicit error messages.
+- Added regression tests for preprocessing behavior and investigated reported failures by reproducing problematic uploads and reviewing application logs.
+
+TECHNICAL PROJECTS
+Comparing Feature Representations for Texture Classification | technical course project, 2025
+- Implemented texture classification pipelines using local binary patterns and convolutional features, comparing linear classifiers under a shared train and test split.
+- Evaluated sensitivity to feature normalization and image resizing, using confusion matrices to examine errors among visually similar texture categories.
+Comparative Evaluation of Semantic Segmentation Baselines | technical course project, 2025
+- Implemented encoder–decoder and fully convolutional segmentation baselines, keeping preprocessing and training settings consistent to support direct comparison.
+- Compared intersection over union and inspected predicted masks to characterize boundary errors, missed small regions, and confusion between adjacent classes.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

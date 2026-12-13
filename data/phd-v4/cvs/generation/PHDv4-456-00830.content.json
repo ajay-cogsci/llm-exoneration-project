@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Surface Defect Classification with Visual Feature Baselines",
+      "bullets": [
+        "Prepared labeled surface images by checking annotation consistency, standardizing image dimensions, and separating training and evaluation sets by source specimen.",
+        "Implemented assigned logistic regression baselines using intensity histograms and gradient features, and reviewed confusion matrices to document recurring classification errors."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Processing Support",
+      "bullets": [
+        "Checked incoming deliveries against purchase records, documented discrepancies, and coordinated with warehouse staff to resolve missing or incorrectly supplied items.",
+        "Maintained order paperwork, tracked pending fulfillment requests, and communicated shipment status to customers using information provided by dispatch staff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Nearest Neighbor Baseline for Grayscale Image Classification",
+      "bullets": [
+        "Implemented a nearest neighbor image classifier using flattened grayscale inputs, consistent pixel scaling, and separate training, validation, and test partitions.",
+        "Compared distance metrics and neighborhood settings on validation data, then inspected misclassified images for sensitivity to background variation and object alignment."
+      ]
+    }
+  ]
+}

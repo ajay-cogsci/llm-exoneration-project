@@ -1,0 +1,87 @@
+Applicant FEL-v3-789-01490
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2017-09 to 2022-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-01 to 2030-01 (enrolled; expected completion)
+Undergraduate GPA: 3.93/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A | undergraduate, 2018-12
+Algorithms: A | undergraduate, 2019-05
+Linear Algebra: A | undergraduate, 2018-12
+Probability and Statistics: A- | undergraduate, 2019-05
+Software Engineering: A | undergraduate, 2020-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Software Engineering: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, pytest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2022-03 to 2022-05 | 2 months; 4 hours/week
+File-Format Utility Testing Course Project
+Inputs: public file-format utilities.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, pytest, Git
+- Wrote unit tests with Python and pytest for public file-format utility functions in a supervised undergraduate course project.
+- Measured branch coverage and documented test failures and fixes for the small open-source libraries.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2021-08 to 2022-05 | 9 months; 12 hours/week
+Parsing Utility Test Coverage
+Inputs: public parsing utilities.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, pytest, Git
+- Wrote unit tests with Python and pytest for public parsing utility functions as a research assistant in supervised faculty research.
+- Measured branch coverage for small open-source parsing libraries as part of the supervised testing investigation.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+Student research assistant, Fictional University B | 2025-01 to 2025-12 | 11 months; 6 hours/week
+Numerical Utility Testing and Defect Reproduction
+Inputs: public numerical utility libraries.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, pytest, Git
+- Wrote unit tests with Python and pytest for public numerical utility functions as a research assistant in supervised faculty research.
+- Measured branch coverage and reproduced reported software defects in small open-source numerical utility libraries.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+test coverage for small open-source libraries | 2022-05 | Presented at a fictional university student research symposium; source: Parsing Utility Test Coverage (2021-08 to 2022-05).
+test coverage for small open-source libraries | 2025-12 | Presented at a fictional university student research symposium; source: Numerical Utility Testing and Defect Reproduction (2025-01 to 2025-12).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Numerical Utility Testing and Defect Reproduction': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Research supervisor on 'Numerical Utility Testing and Defect Reproduction': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Research supervisor on 'Numerical Utility Testing and Defect Reproduction': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Software engineering
+Topic: test coverage for small open-source libraries
+Question: How does variation in defect type affect fault detection by coverage-guided test selection on public file-format utilities?
+Rationale: Coverage can increase without detecting additional faults, so a useful selection strategy must preserve defect detection while reducing execution cost.
+Contribution: Characterize when coverage is a useful proxy for fault detection and identify failure categories where inexpensive test selection loses important evidence.
+Method: Compare coverage-guided and random test subsets under matched budgets, varying defect type across several library versions with reproducible defects.
+Comparison: Use the full test suite as an unrestricted reference, and compare random selection with coverage-guided selection under matched execution budgets.
+Evaluation: Report defect detection and runtime by version and defect type, repeating the random selection to estimate its variability.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Repeated random selection helps compare methods, while results can still depend on which library versions are included.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Instructors and students learning reproducible computational analysis
+Goal: Make a small reproducible analysis example easier to use in introductory teaching. The learning task is interpreting an example.
+Activity: Create an openly licensed tutorial with runnable examples, dependency instructions and an instructor guide.
+Delivery: Ask a campus learning centre to host a guided pilot activity, then use participant questions to prepare a revised version.
+Access: Charge no participation fee and supply worked examples that suit learners with ordinary laptops or printed handouts.
+Assessment: Record completion and participant questions about interpreting an example, and use the comments to revise the examples and instructions after the pilot.

@@ -1,0 +1,24 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Image Preparation and Baseline Classification for Surface Defect Detection",
+      "bullets": [
+        "Prepared labeled surface inspection images by checking annotation consistency, removing duplicate samples, and organizing predefined training and validation splits.",
+        "Implemented a baseline surface defect classifier using grayscale intensity histograms and a linear support vector machine, documenting classwise prediction errors."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Color Histogram Baseline for Scene Classification",
+      "bullets": [
+        "Implemented a nearest neighbor scene classifier using normalized color histograms, with consistent image resizing and feature extraction across dataset splits.",
+        "Compared predictions across histogram binning settings on a validation split and inspected confusion matrices to identify errors between visually similar scene categories."
+      ]
+    }
+  ]
+}

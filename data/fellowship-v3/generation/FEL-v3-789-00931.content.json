@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Text Classification Course Project",
+      "bullets": [
+        "Cleaned public text records and implemented a bag-of-words classifier using Python, pandas, and scikit-learn for a supervised undergraduate course project.",
+        "Compared classification errors across document lengths within the individual course project on short public text documents."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Public Text Classification Research Assistance",
+      "bullets": [
+        "Cleaned public text records using Python and pandas as a student research assistant contributing to supervised faculty research.",
+        "Documented training and test splits for supervised research on the classification of short public text documents."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Small-Image Classification Research Assistance",
+      "bullets": [
+        "Loaded public small-image datasets using Python, PyTorch, and NumPy as a student research assistant in supervised faculty research.",
+        "Summarized classification errors as a contribution to supervised research on small-image classification under input changes."
+      ]
+    }
+  ]
+}

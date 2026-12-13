@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Preprocessing and Evaluation Components for Negation-Sensitive Sentiment Classification",
+      "bullets": [
+        "Implemented supervisor-specified text preprocessing components to mark negation contexts and generate sparse lexical features for sentiment classification experiments.",
+        "Added evaluation routines for comparing predictions across negated and affirmative review subsets, following supplied split definitions and documenting misclassified examples."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory Records and Order Coordination",
+      "bullets": [
+        "Maintained inventory logs, checked incoming deliveries against packing lists, and reported discrepancies to the responsible staff for follow-up.",
+        "Prepared routine order paperwork, organized filing records, and coordinated pickup arrangements using established procedures and daily task schedules."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "TF–IDF Baseline for Support Request Classification",
+      "bullets": [
+        "Implemented a logistic regression baseline with word-level TF–IDF features to classify support requests into predefined categories using scikit-learn.",
+        "Evaluated held-out predictions with macro-averaged F score and a confusion matrix, inspecting errors involving short requests and overlapping category vocabulary."
+      ]
+    }
+  ]
+}

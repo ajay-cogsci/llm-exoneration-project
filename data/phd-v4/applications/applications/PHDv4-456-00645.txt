@@ -1,0 +1,61 @@
+Applicant PHDv4-456-00645
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.92/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-10 to 2026-11 | 10 hours/week
+Negation Sensitivity in Sentiment Classification
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance comparing lexical and contextual sentiment classifiers on negated statements, with controls for sentence length and polarity distribution.
+- Implemented evaluation pipelines and analyzed prediction changes across paired examples to distinguish negation handling errors from sensitivity to unrelated wording changes.
+
+PUBLICATIONS
+Evaluating Negation Sensitivity in Sentiment Classifiers with Controlled Sentence Pairs. Regional applied computing conference, 2026-04; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-10 to 2025-10 | 10 hours/week
+Document Processing and Search Maintenance
+- Implemented document validation and text normalization routines for an internal search service, following existing specifications for accepted formats and error handling.
+- Added regression tests for ingestion failures and corrected indexing defects identified through application logs and reproducible examples supplied by support staff.
+
+TECHNICAL PROJECTS
+Lexical and Semantic Retrieval for Question Matching | technical course project, 2025
+- Implemented term weighting and sentence embedding baselines for retrieving related questions, using a shared preprocessing pipeline and consistent candidate collections.
+- Compared retrieval rankings against relevance annotations and inspected mismatches involving paraphrases, rare terminology, and queries with substantial vocabulary overlap.
+Comparative Evaluation of Named Entity Taggers | technical course project, 2025
+- Implemented a conditional random field tagger and a recurrent neural baseline for named entity recognition using identical training and evaluation splits.
+- Compared entity boundary and category errors, examining how capitalization features and pretrained word representations affected predictions for unfamiliar entity mentions.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-456-00645
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2025-10 to 2026-11 (13 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is A. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Linear Algebra. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Linear Algebra as at the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: limited
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Lexical and Semantic Retrieval for Question Matching (2025). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as below the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Implemented term weighting and sentence embedding baselines for retrieving related questions, using a shared preprocessing pipeline and consistent candidate collections.

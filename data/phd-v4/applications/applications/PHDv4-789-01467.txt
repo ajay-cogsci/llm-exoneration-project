@@ -1,0 +1,67 @@
+Applicant PHDv4-789-01467
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.58/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B-); Probability and Statistics (C+); Algorithms (B); Machine Learning (B-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Baseline Classification of Customer Support Requests
+Contribution: data preparation and baseline implementation.
+- Prepared labeled support messages by removing duplicate records, normalizing formatting, and applying established category mappings before dataset partitioning.
+- Implemented TF-IDF and logistic regression baselines using prescribed settings, comparing classification errors across request categories and message lengths.
+Research assistant, University Research Group | 2026-07 to 2026-08 | 10 hours/week
+Sentence-Level Sentiment Classification in Product Reviews
+Contribution: dataset preparation and baseline models.
+- Prepared review sentences for sentiment classification by checking label consistency, filtering empty text, and assembling predefined training and evaluation splits.
+- Implemented bag-of-words naive Bayes and linear classifier baselines, documenting confusion patterns involving negation, mixed sentiment, and short review fragments.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2024-01 to 2025-09 | 40 hours/week
+Order Documentation and Dispatch Coordination
+- Checked incoming order forms for missing information, maintained filing records, and routed discrepancies to the appropriate staff for clarification.
+- Coordinated routine dispatch paperwork, tracked outstanding delivery confirmations, and communicated schedule changes to warehouse staff and customer service personnel.
+
+TECHNICAL PROJECTS
+TF-IDF Retrieval for Frequently Asked Questions | technical course project, 2025
+- Implemented a baseline question retrieval pipeline using TF-IDF representations and cosine similarity to rank candidate answers from a fixed collection.
+- Reviewed retrieved results for paraphrased queries and ambiguous wording, documenting failures associated with vocabulary mismatch and shared but irrelevant terms.
+Extractive Summarization with Sentence Frequency Scoring | technical course project, 2025
+- Implemented a frequency-based summarization baseline that scored sentences using normalized word counts and selected excerpts within a specified length limit.
+- Compared selected excerpts with reference summaries, inspecting repeated content and missing context while testing stopword filtering and sentence length normalization.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn
+
+Applicant PHDv4-789-01467
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research intern at Research Lab 1 from 2026-08 to 2026-11 (3 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as at the typical level.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is B-. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Linear Algebra. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Linear Algebra as at the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, TF-IDF Retrieval for Frequently Asked Questions (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as at the typical level.

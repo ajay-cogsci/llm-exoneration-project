@@ -1,0 +1,41 @@
+Applicant PHDv4-456-00184
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.73/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Evaluating Image Classifier Robustness to Camera Degradation
+Contribution: designed experiments and analyzed results.
+- Designed controlled experiments varying blur, sensor noise, and compression to assess classifier sensitivity under matched image corruption settings.
+- Analyzed classwise errors and prediction confidence across degradation levels, separating effects of image quality from differences in category frequency.
+Research assistant, University Research Group | 2025-02 to 2026-08 | 10 hours/week
+Experimental Analysis of Boundary Errors in Road Scene Segmentation
+Contribution: designing experiments and analyzing their results.
+- Designed comparisons of segmentation models using consistent data splits, augmentation settings, and boundary evaluation protocols for road scene images.
+- Analyzed overlap metrics and boundary errors by object size and occlusion, inspecting predictions to characterize recurring failures around thin structures.
+
+PUBLICATIONS
+Boundary Error Patterns in Road Scene Segmentation Across Object Sizes and Occlusion Conditions. Regional applied computing conference, 2025-11; published; author position 3.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-08 to 2025-02 | 10 hours/week
+Image Upload Validation and Processing Maintenance
+- Implemented assigned validation checks for uploaded images, handling unsupported formats, inconsistent dimensions, and malformed metadata within existing processing services.
+- Added regression tests for decoding failures and corrected error reporting paths, documenting reproduction steps and expected behavior for maintenance reviews.
+
+TECHNICAL PROJECTS
+Comparing Feature Representations for Image Classification | technical course project, 2025
+- Implemented histogram of oriented gradients features with a linear classifier and a convolutional baseline for a shared image classification dataset.
+- Compared classification errors under consistent training splits and image resizing, examining confusion matrices to identify categories affected by background variation.
+Comparative Evaluation of Optical Flow Estimation | technical course project, 2025
+- Implemented Lucas–Kanade and Horn–Schunck optical flow methods, testing motion estimates on image pairs with reference displacement fields.
+- Compared endpoint errors across motion boundaries and low texture regions, inspecting the effects of window size and smoothness settings.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Object Detection Robustness Under Image Degradation",
+      "bullets": [
+        "Designed experiments under supervisor guidance to evaluate pretrained object detectors under controlled blur, compression artifacts, and illumination changes.",
+        "Compared detection errors across object sizes and degradation conditions, documenting confidence shifts and localization failures using consistent evaluation settings."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Annotation Sampling for Semantic Segmentation",
+      "bullets": [
+        "Designed experiments with supervisor guidance comparing random and uncertainty-based image selection for semantic segmentation under restricted annotation budgets.",
+        "Implemented evaluation routines in PyTorch and examined classwise overlap scores, tracking how sampling choices affected rare categories and boundary errors."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Processing Service Maintenance",
+      "bullets": [
+        "Implemented image validation and resizing components for an upload service, handling unsupported formats, malformed files, and inconsistent image dimensions.",
+        "Maintained automated tests for processing failures and updated error handling to support diagnosis of failed uploads during routine service operations."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Feature Representations for Image Classification",
+      "bullets": [
+        "Implemented image classification pipelines using histogram of oriented gradients and pretrained convolutional features, training linear classifiers with consistent data splits.",
+        "Compared classification accuracy and confusion patterns across representations, examining sensitivity to feature normalization and classifier regularization settings."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Classical and Learned Image Denoising",
+      "bullets": [
+        "Implemented median filtering, Gaussian smoothing, and a convolutional denoising network for images corrupted by synthetic Gaussian and impulse noise.",
+        "Compared reconstruction quality using peak signal to noise ratio and structural similarity, inspecting edge preservation and residual artifacts across noise conditions."
+      ]
+    }
+  ]
+}

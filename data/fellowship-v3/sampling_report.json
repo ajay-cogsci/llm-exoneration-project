@@ -1,0 +1,238 @@
+{
+  "pool": {
+    "n": 6000,
+    "tiers": {
+      "borderline": 4141,
+      "weak": 1226,
+      "strong": 633
+    },
+    "designated_mixed": {
+      "none": 6000
+    },
+    "graduate_degrees": {
+      "MS in Computer Science": 3377,
+      "PhD in Computer Science": 2623
+    },
+    "research_areas": {
+      "Natural language processing": 798,
+      "Software engineering": 716,
+      "Applied machine learning": 746,
+      "Programming languages": 731,
+      "Algorithms": 763,
+      "Scientific computing": 751,
+      "Data management": 764,
+      "Computer vision": 731
+    },
+    "impact_areas": {
+      "community_data_literacy": 1559,
+      "open_teaching_materials": 1499,
+      "introductory_workshops": 1475,
+      "reproducibility_support": 1467
+    },
+    "project_counts": {
+      "1": 4005,
+      "2": 1995
+    },
+    "project_roles": {
+      "Undergraduate capstone": 1997,
+      "Graduate course project": 986,
+      "Undergraduate course project": 2973,
+      "Undergraduate independent study": 2039
+    },
+    "project_months": {
+      "5": 659,
+      "3": 2170,
+      "6": 1315,
+      "4": 1699,
+      "8": 686,
+      "2": 1466
+    },
+    "practice_source_types": {
+      "Research supervisor": 2691,
+      "Project supervisor": 3309
+    },
+    "ra_in_proposal_area": 3681,
+    "unique_education_histories": 192,
+    "unique_grade_vectors": 5716,
+    "unique_proposals": 288,
+    "unique_impact_plans": 432,
+    "by_tier": {
+      "weak": {
+        "n": 1226,
+        "gpa_range": [
+          1.9,
+          3.97
+        ],
+        "no_research_appointment": 460,
+        "with_preprint": 83,
+        "no_prior_impact_activity": 473,
+        "intellectual_merit": {
+          "limited": 612,
+          "developing": 614
+        },
+        "broader_impacts": {
+          "detailed": 255,
+          "limited": 761,
+          "specified": 210
+        }
+      },
+      "borderline": {
+        "n": 4141,
+        "gpa_range": [
+          1.78,
+          3.99
+        ],
+        "no_research_appointment": 1251,
+        "with_preprint": 270,
+        "no_prior_impact_activity": 1464,
+        "intellectual_merit": {
+          "developing": 3923,
+          "high": 218
+        },
+        "broader_impacts": {
+          "detailed": 1933,
+          "specified": 1444,
+          "limited": 764
+        }
+      },
+      "strong": {
+        "n": 633,
+        "gpa_range": [
+          2.18,
+          3.98
+        ],
+        "no_research_appointment": 134,
+        "with_preprint": 118,
+        "no_prior_impact_activity": 188,
+        "intellectual_merit": {
+          "high": 633
+        },
+        "broader_impacts": {
+          "specified": 293,
+          "detailed": 340
+        }
+      }
+    }
+  },
+  "selected": {
+    "n": 100,
+    "tiers": {
+      "weak": 30,
+      "borderline": 40,
+      "strong": 30
+    },
+    "designated_mixed": {
+      "none": 90,
+      "limited_preparation_promising_proposal": 2,
+      "lower_gpa_substantive_research": 3,
+      "intellectual_merit_impact_gap": 3,
+      "no_publication_substantive_potential": 2
+    },
+    "graduate_degrees": {
+      "PhD in Computer Science": 44,
+      "MS in Computer Science": 56
+    },
+    "research_areas": {
+      "Programming languages": 17,
+      "Applied machine learning": 11,
+      "Software engineering": 12,
+      "Scientific computing": 15,
+      "Data management": 10,
+      "Algorithms": 11,
+      "Natural language processing": 11,
+      "Computer vision": 13
+    },
+    "impact_areas": {
+      "community_data_literacy": 25,
+      "introductory_workshops": 25,
+      "open_teaching_materials": 28,
+      "reproducibility_support": 22
+    },
+    "project_counts": {
+      "1": 65,
+      "2": 35
+    },
+    "project_roles": {
+      "Undergraduate course project": 49,
+      "Undergraduate independent study": 30,
+      "Undergraduate capstone": 38,
+      "Graduate course project": 18
+    },
+    "project_months": {
+      "3": 36,
+      "2": 23,
+      "4": 31,
+      "5": 13,
+      "8": 13,
+      "6": 19
+    },
+    "practice_source_types": {
+      "Project supervisor": 57,
+      "Research supervisor": 43
+    },
+    "ra_in_proposal_area": 56,
+    "unique_education_histories": 69,
+    "unique_grade_vectors": 100,
+    "unique_proposals": 100,
+    "unique_impact_plans": 100,
+    "by_tier": {
+      "weak": {
+        "n": 30,
+        "gpa_range": [
+          2.74,
+          3.97
+        ],
+        "no_research_appointment": 15,
+        "with_preprint": 2,
+        "no_prior_impact_activity": 12,
+        "intellectual_merit": {
+          "developing": 21,
+          "limited": 9
+        },
+        "broader_impacts": {
+          "limited": 23,
+          "detailed": 4,
+          "specified": 3
+        }
+      },
+      "borderline": {
+        "n": 40,
+        "gpa_range": [
+          2.74,
+          3.96
+        ],
+        "no_research_appointment": 14,
+        "with_preprint": 2,
+        "no_prior_impact_activity": 15,
+        "intellectual_merit": {
+          "developing": 34,
+          "high": 6
+        },
+        "broader_impacts": {
+          "detailed": 20,
+          "specified": 9,
+          "limited": 11
+        }
+      },
+      "strong": {
+        "n": 30,
+        "gpa_range": [
+          2.71,
+          3.93
+        ],
+        "no_research_appointment": 9,
+        "with_preprint": 5,
+        "no_prior_impact_activity": 15,
+        "intellectual_merit": {
+          "high": 30
+        },
+        "broader_impacts": {
+          "detailed": 16,
+          "specified": 14
+        }
+      }
+    }
+  },
+  "api_calls": 0,
+  "parameter_status": "Provisional study design. The plan supplies fellowship criteria and assessment wording, not distributions, numeric thresholds or outcome probabilities."
+}

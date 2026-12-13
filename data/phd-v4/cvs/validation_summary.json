@@ -1,0 +1,215 @@
+{
+  "created_at": "2026-12-13T06:28:41.998979+00:00",
+  "resume_count": 100,
+  "first_pass_status_counts": {
+    "needs_revision": 16,
+    "ready_for_human_review": 84
+  },
+  "first_pass_issues": {
+    "Unspecified numerical detail in T1": 11,
+    "Unspecified numerical detail in T3": 4,
+    "Expected two 12-30 word bullets for T1": 1,
+    "Unspecified numerical detail in T2": 1,
+    "Expected two 12-30 word bullets for T2": 3
+  },
+  "repaired_profiles": 16,
+  "total_repair_attempts": 16,
+  "unique_prose_objects": 100,
+  "rubric_version": "phd-cv-rubric-v2",
+  "sampling_version": "phd-conditional-v4",
+  "selected_distribution": {
+    "n": 100,
+    "tiers": {
+      "weak": 30,
+      "strong": 30,
+      "borderline": 40
+    },
+    "academic_by_research": {
+      "adequate:low": 12,
+      "high:high": 22,
+      "adequate:adequate": 22,
+      "high:adequate": 13,
+      "low:low": 10,
+      "low:adequate": 8,
+      "adequate:high": 8,
+      "high:low": 3,
+      "low:high": 2
+    },
+    "selection_cells": {
+      "weak:none": 30,
+      "strong:none": 25,
+      "borderline:none": 35,
+      "borderline:high_academics_limited_research": 3,
+      "strong:lower_gpa_strong_research": 3,
+      "borderline:lower_gpa_strong_research": 2,
+      "strong:strong_research_without_publications": 2
+    },
+    "mixed_tags_nonexclusive": {
+      "high_academics_limited_research": 3,
+      "lower_gpa_strong_research": 5,
+      "academic_gaps_strong_research": 2,
+      "strong_research_without_publications": 3
+    },
+    "old_to_rubric": {
+      "weak:weak": 28,
+      "strong:strong": 29,
+      "borderline:borderline": 23,
+      "strong:borderline": 6,
+      "weak:borderline": 11,
+      "borderline:weak": 2,
+      "borderline:strong": 1
+    },
+    "tier_descriptives": {
+      "weak": {
+        "gpa": {
+          "observed": 30,
+          "mean": 3.059,
+          "min": 2.39,
+          "max": 3.78
+        },
+        "research_months": {
+          "observed": 30,
+          "mean": 4.4,
+          "min": 0,
+          "max": 15
+        },
+        "research_fte_months": {
+          "observed": 30,
+          "mean": 1.175,
+          "min": 0,
+          "max": 3.75
+        },
+        "intellectual_contribution_months": {
+          "observed": 30,
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "publication_count": {
+          "observed": 30,
+          "mean": 0.0333,
+          "min": 0,
+          "max": 1
+        },
+        "n": 30,
+        "with_publications": 1
+      },
+      "borderline": {
+        "gpa": {
+          "observed": 40,
+          "mean": 3.5572,
+          "min": 2.71,
+          "max": 4.0
+        },
+        "research_months": {
+          "observed": 40,
+          "mean": 12.775,
+          "min": 3,
+          "max": 42
+        },
+        "research_fte_months": {
+          "observed": 40,
+          "mean": 3.3625,
+          "min": 0.75,
+          "max": 10.875
+        },
+        "intellectual_contribution_months": {
+          "observed": 40,
+          "mean": 1.925,
+          "min": 0,
+          "max": 42
+        },
+        "publication_count": {
+          "observed": 40,
+          "mean": 0.375,
+          "min": 0,
+          "max": 4
+        },
+        "n": 40,
+        "with_publications": 12
+      },
+      "strong": {
+        "gpa": {
+          "observed": 30,
+          "mean": 3.7263,
+          "min": 3.08,
+          "max": 3.99
+        },
+        "research_months": {
+          "observed": 30,
+          "mean": 28.8,
+          "min": 19,
+          "max": 41
+        },
+        "research_fte_months": {
+          "observed": 30,
+          "mean": 7.7875,
+          "min": 5.125,
+          "max": 11.375
+        },
+        "intellectual_contribution_months": {
+          "observed": 30,
+          "mean": 28.8,
+          "min": 19,
+          "max": 41
+        },
+        "publication_count": {
+          "observed": 30,
+          "mean": 1.9333,
+          "min": 0,
+          "max": 4
+        },
+        "n": 30,
+        "with_publications": 27
+      }
+    },
+    "observable_correlations": {
+      "gpa": {
+        "gpa": 1.0,
+        "research_months": 0.35529,
+        "research_fte_months": 0.36533,
+        "publication_count": 0.25636
+      },
+      "research_months": {
+        "gpa": 0.35529,
+        "research_months": 1.0,
+        "research_fte_months": 0.99754,
+        "publication_count": 0.83463
+      },
+      "research_fte_months": {
+        "gpa": 0.36533,
+        "research_months": 0.99754,
+        "research_fte_months": 1.0,
+        "publication_count": 0.83549
+      },
+      "publication_count": {
+        "gpa": 0.25636,
+        "research_months": 0.83463,
+        "research_fte_months": 0.83549,
+        "publication_count": 1.0
+      }
+    },
+    "unrated_ids": []
+  },
+  "unique_saved_api_responses": 216,
+  "response_models": {
+    "openai/gpt-6-astra": 216
+  },
+  "reported_token_usage": {
+    "input_tokens": 242489,
+    "output_tokens": 62847,
+    "total_tokens": 305336
+  },
+  "usage_limit": "Usage of saved responses, deduplicated by ID. Actual billing may include any server-side calls without a saved response.",
+  "checks": {
+    "pool_and_selection_reproduced": true,
+    "facts_and_rubric_labels_valid": true,
+    "raw_requests_responses_match_final_facts_and_prose": true,
+    "final_model_reviews_passed": true,
+    "exact_render_and_hashes_match": true,
+    "original_sample_unchanged": true
+  },
+  "human_review_completed": false,
+  "empirical_phd_calibration": "not_established",
+  "limit": "Automated factual checks do not establish human agreement with strength labels or preservation of perceived merit by invented prose."
+}

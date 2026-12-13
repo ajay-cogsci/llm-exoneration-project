@@ -1,0 +1,88 @@
+Applicant FEL-v3-789-01893
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.66/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A | undergraduate, 2022-12
+Algorithms: B+ | undergraduate, 2023-05
+Linear Algebra: A | undergraduate, 2022-12
+Probability and Statistics: A- | undergraduate, 2023-05
+Software Engineering: A | undergraduate, 2023-05
+Introduction to Machine Learning: A | undergraduate, 2023-05
+Database Systems: A | undergraduate, 2023-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Natural Language Processing: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, SQL, SQLite, pandas, pytest, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2025-03 to 2025-05 | 2 months; 8 hours/week
+Library Testing Course Project
+Inputs: public data-cleaning libraries.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, pytest, Git
+- Reproduced reported defects in small open-source data-cleaning libraries as part of a supervised undergraduate team course project.
+- Wrote Python unit tests for utility functions using pytest and documented test failures and fixes.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2025-02 to 2025-05 | 3 months; 10 hours/week
+Public Text Classification Assistance
+Inputs: public product-review text.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, scikit-learn, pandas
+- Cleaned public product-review text records using Python and pandas as a student assistant in supervised faculty research.
+- Documented training and test splits for the classification of short public text documents.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 12 hours/week
+Public Data Query Research Assistance
+Inputs: public environmental measurement tables.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, SQL, SQLite
+- Loaded public environmental measurement tables into a relational database using SQLite and SQL during supervised faculty research.
+- Documented query plans as a student research assistant working on query performance for public tabular data.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Public Text Classification Assistance': Worked on the assigned question; the supervisor proposed the next diagnostic step.
+Independence - Research supervisor on 'Public Text Classification Assistance': Used step-by-step supervisory guidance to diagnose implementation errors and organize the analysis.
+Collaboration - Research supervisor on 'Public Text Classification Assistance': Shared working files for review; collaborators requested additional explanation before they could use the contribution.
+
+PROPOSED RESEARCH
+Area: Natural language processing
+Topic: classification of short public text documents
+Question: How does variation in training-set size change the relative performance of linear and compact encoder classifiers on public question-category text?
+Rationale: Overall accuracy can conceal failures on short documents and rare labels, making it difficult to decide when additional training data help those groups.
+Contribution: Show how aggregate accuracy differs between the linear classifier and compact encoder across the selected settings, with illustrative classification errors.
+Method: Fit a linear classifier and a compact encoder to one training split, vary training-set size, and compare the resulting aggregate accuracy values.
+Comparison: Compare against a simple baseline method on the same selected inputs, with the available implementation settings held fixed during the comparison.
+Evaluation: Use overall accuracy from the selected split to rank the settings and summarize several illustrative classification errors.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: A result from one split may depend on its label mix and may not describe performance on a different collection.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2024-06 | 4 hours | prepared public-data plots for a student outreach session. Prepared a single activity resource and shared it with the organizing group.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Community learners seeking to interpret public data visualizations
+Goal: Help participants recognize uncertainty and misleading comparisons in public data displays. The learning task is adapting an example.
+Activity: Prepare a guided session using public datasets and contrasting examples of data visualizations.
+Delivery: Arrange a pilot with volunteer learners at a community education programme, revise the steps they found difficult and run a follow-up session.
+Access: Provide print-ready examples and plain-language descriptions so attendance does not require a laptop or programming knowledge.
+Assessment: Give a short task on adapting an example before and after the activity, review common mistakes and revise the materials using optional feedback.

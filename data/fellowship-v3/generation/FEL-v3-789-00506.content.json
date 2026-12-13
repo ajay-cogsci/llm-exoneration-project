@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Review Text Classification",
+      "bullets": [
+        "Cleaned public product-review text records using Python and pandas during a supervised undergraduate independent study on short-document classification.",
+        "Implemented a bag-of-words classifier with scikit-learn and documented the training and test splits for the public review text."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Static Checks for File-Processing Examples",
+      "bullets": [
+        "Parsed small public file-processing example programs and implemented abstract syntax tree traversal using Python as part of supervised faculty research.",
+        "Documented false-positive cases from static checks for small programming exercises involving public file-processing example programs."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Public Question Text Classification",
+      "bullets": [
+        "Cleaned public question-category text records with Python and pandas and implemented a bag-of-words classifier using scikit-learn as part of supervised faculty research.",
+        "Compared classification errors across document lengths in public question-category text as a student research assistant."
+      ]
+    }
+  ]
+}

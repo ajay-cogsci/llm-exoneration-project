@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evaluating Image Segmentation Robustness under Visual Corruptions",
+      "bullets": [
+        "Designed experiments under supervisor guidance to compare semantic segmentation models under blur, noise, and illumination changes using controlled image corruption protocols.",
+        "Evaluated classwise intersection over union and boundary errors, examining how augmentation choices affected performance across corruption types and scene conditions."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Processing",
+      "bullets": [
+        "Implemented image validation and resizing components in Python, handling unsupported formats, malformed inputs, and aspect ratio preservation within an existing processing service.",
+        "Added regression tests for image processing edge cases and investigated failed uploads using application logs, documenting reproducible issues and verifying fixes."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Image Classification Pipelines",
+      "bullets": [
+        "Implemented image classification pipelines using handcrafted gradient features with a linear classifier and a convolutional neural network trained in PyTorch.",
+        "Compared classification accuracy and confusion patterns using consistent training splits, examining sensitivity to image normalization and limited training data."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Local Feature Matching for Planar Image Alignment",
+      "bullets": [
+        "Implemented corner detection, local patch descriptors, and nearest neighbor matching to estimate planar image alignment with robust homography fitting.",
+        "Compared descriptor normalization and match filtering strategies across viewpoint and illumination changes, inspecting reprojection errors and recurring alignment failures."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Classical and Learned Image Denoising",
+      "bullets": [
+        "Implemented median filtering and a convolutional denoising autoencoder, constructing paired clean and corrupted images with Gaussian and impulse noise.",
+        "Compared reconstruction quality using peak signal to noise ratio and structural similarity, inspecting edge preservation across noise types and intensities."
+      ]
+    }
+  ]
+}

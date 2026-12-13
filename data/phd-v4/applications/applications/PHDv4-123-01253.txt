@@ -1,0 +1,64 @@
+Applicant PHDv4-123-01253
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.21/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-08 to 2026-11 | 10 hours/week
+Probability Calibration Under Class Distribution Shift
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare logistic regression and neural network calibration under controlled changes in class prevalence.
+- Evaluated calibration curves, Brier scores, and log loss across resampled datasets, documenting how validation sampling affected probability estimates.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2025-05 to 2025-08 | 10 hours/week
+Validation and Maintenance of Tabular Data Processing
+- Implemented Python validation checks for incoming tabular records, handling missing fields, inconsistent types, and duplicate entries within existing processing workflows.
+- Added regression tests for parsing edge cases and investigated processing failures using application logs and reproducible sample inputs.
+
+TECHNICAL PROJECTS
+Regularized Regression with Correlated Predictors | technical course project, 2025
+- Implemented ridge and lasso regression experiments using scikit-learn, comparing predictive error across datasets with correlated predictors and varying noise.
+- Used cross-validation to select regularization settings and examined coefficient stability across repeated training splits, keeping preprocessing within each validation fold.
+Kernel Methods for Nonlinear Classification | technical course project, 2025
+- Implemented a comparative evaluation of linear and radial basis function support vector classifiers on synthetic datasets with nonlinear decision boundaries.
+- Compared validation performance and decision boundaries across kernel settings, examining sensitivity to feature scaling, class overlap, and training sample availability.
+Mixture Models for Clustering with Overlapping Groups | technical course project, 2025
+- Implemented expectation-maximization for Gaussian mixture models in NumPy and compared fitted clusters with a scikit-learn k-means baseline.
+- Examined initialization sensitivity and covariance assumptions using synthetic datasets, comparing held-out likelihood for mixture models and label agreement across clustering methods.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-123-01253
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: limited
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2025-08 to 2026-11 (15 months). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Machine Learning, for which the recorded grade is B. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Machine Learning.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Regularized Regression with Correlated Predictors (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. As a specific example of the applicant's work, the writer cites this recorded activity: Used cross-validation to select regularization settings and examined coefficient stability across repeated training splits, keeping preprocessing within each validation fold.

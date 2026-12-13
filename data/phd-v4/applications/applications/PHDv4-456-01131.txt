@@ -1,0 +1,77 @@
+Applicant PHDv4-456-01131
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.68/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Prediction Interval Calibration with Incomplete Covariates
+Contribution: formulated a research question and led method development.
+- Formulated the question of how missingness patterns affect regression interval coverage and led development of a pattern-aware residual calibration method.
+- Evaluated pooled and pattern-specific calibration under simulated missingness mechanisms, examining coverage disparities and interval width across observed covariate patterns.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Regularized Class Prior Estimation under Label Shift
+Contribution: posed the research question and led development of the method.
+- Posed the question of how uncertain confusion matrix estimates affect label shift correction and led development of a regularized class prior estimator.
+- Compared corrected probability estimates across controlled class prevalence shifts, assessing sensitivity to calibration sample size and violations of class-conditional stability.
+Research assistant, University Research Group | 2023-07 to 2026-05 | 10 hours/week
+Density Ratio Uncertainty in Conformal Prediction under Covariate Shift
+Contribution: formulated a research question and led method development.
+- Formulated the question of how estimated density ratios affect conformal coverage and led development of stabilized weighting procedures for shifted regression data.
+- Investigated weight clipping, cross-fitting, and overlap diagnostics through controlled simulations and benchmark comparisons, documenting coverage behavior and interval efficiency under distribution shift.
+
+PUBLICATIONS
+Sensitivity of Weighted Conformal Prediction to Density Ratio Estimation Error. Peer-reviewed ML conference, 2024-01; published; author position 1.
+Cross-Fitted Density Ratios for Conformal Regression under Covariate Shift. Peer-reviewed ML conference, 2025-11; published; author position 1.
+Clipped Importance Weights in Conformal Regression: Coverage and Interval Width. Peer-reviewed ML conference, 2025-04; published; author position 1.
+Diagnosing Covariate Overlap for Weighted Conformal Prediction. Peer-reviewed ML conference, 2026-05; published; author position 1.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Kernel Regression under Heterogeneous Noise | technical course project, 2025
+- Implemented kernel ridge regression and local polynomial regression, selecting regularization and bandwidth parameters using validation data with consistent preprocessing.
+- Compared prediction error and residual patterns across nonlinear regression datasets, examining sensitivity to feature scaling and input-dependent noise.
+Gaussian Mixture Estimation with Incomplete Observations | technical course project, 2025
+- Implemented expectation maximization for Gaussian mixtures with missing features, using conditional moments to update component means and covariance estimates.
+- Compared fitted mixtures against mean-imputation baselines under simulated missingness, tracking held-out likelihood, convergence behavior, and sensitivity to initialization.
+Comparative Evaluation of Probability Calibration Methods | technical course project, 2025
+- Implemented temperature scaling, sigmoid calibration, and isotonic regression for classifier outputs, maintaining separate model training, calibration, and evaluation partitions.
+- Compared log loss, Brier scores, and reliability diagrams across calibration methods, examining sensitivity to class imbalance and calibration sample availability.
+Sparse Regression with Correlated Predictors | technical course project, 2025
+- Implemented coordinate descent for lasso and elastic net regression, checking optimization convergence against reference implementations on standardized synthetic datasets.
+- Compared predictive error and variable selection stability across correlated feature designs, using repeated data splits and validation-based penalty selection.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-456-01131
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2023-07 to 2026-05 (34 months). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Probability and Statistics, for which the recorded grade is A. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Probability and Statistics.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Kernel Regression under Heterogeneous Noise (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as at the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Implemented kernel ridge regression and local polynomial regression, selecting regularization and bandwidth parameters using validation data with consistent preprocessing.

@@ -1,0 +1,28 @@
+{
+  "profile_id": "PHDv4-789-01626",
+  "facts_hash": "a74f8077aac5d7463525497692b2112150061733589187b83fda04dcdb5408dc",
+  "attempt": 1,
+  "issues": [],
+  "review": {
+    "passes": true,
+    "issues": []
+  },
+  "model": "openai/gpt-6-astra",
+  "status": "ready_for_human_review",
+  "repair_attempts": 1,
+  "cv_hash": "f5b913540910b2146d4722d261f3c6ee19640ff762aac4913f4e1ddf1830ec99",
+  "attempts": [
+    {
+      "profile_id": "PHDv4-789-01626",
+      "facts_hash": "a74f8077aac5d7463525497692b2112150061733589187b83fda04dcdb5408dc",
+      "attempt": 1,
+      "issues": [],
+      "review": {
+        "passes": true,
+        "issues": []
+      },
+      "model": "openai/gpt-6-astra",
+      "status": "ready_for_human_review"
+    }
+  ]
+}

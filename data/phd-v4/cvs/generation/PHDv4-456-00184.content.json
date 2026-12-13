@@ -1,0 +1,54 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evaluating Image Classifier Robustness to Camera Degradation",
+      "bullets": [
+        "Designed controlled experiments varying blur, sensor noise, and compression to assess classifier sensitivity under matched image corruption settings.",
+        "Analyzed classwise errors and prediction confidence across degradation levels, separating effects of image quality from differences in category frequency."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Experimental Analysis of Boundary Errors in Road Scene Segmentation",
+      "bullets": [
+        "Designed comparisons of segmentation models using consistent data splits, augmentation settings, and boundary evaluation protocols for road scene images.",
+        "Analyzed overlap metrics and boundary errors by object size and occlusion, inspecting predictions to characterize recurring failures around thin structures."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Boundary Error Patterns in Road Scene Segmentation Across Object Sizes and Occlusion Conditions"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Processing Maintenance",
+      "bullets": [
+        "Implemented assigned validation checks for uploaded images, handling unsupported formats, inconsistent dimensions, and malformed metadata within existing processing services.",
+        "Added regression tests for decoding failures and corrected error reporting paths, documenting reproduction steps and expected behavior for maintenance reviews."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparing Feature Representations for Image Classification",
+      "bullets": [
+        "Implemented histogram of oriented gradients features with a linear classifier and a convolutional baseline for a shared image classification dataset.",
+        "Compared classification errors under consistent training splits and image resizing, examining confusion matrices to identify categories affected by background variation."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparative Evaluation of Optical Flow Estimation",
+      "bullets": [
+        "Implemented Lucas–Kanade and Horn–Schunck optical flow methods, testing motion estimates on image pairs with reference displacement fields.",
+        "Compared endpoint errors across motion boundaries and low texture regions, inspecting the effects of window size and smoothness settings."
+      ]
+    }
+  ]
+}

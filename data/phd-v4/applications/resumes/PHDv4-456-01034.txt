@@ -1,0 +1,33 @@
+Applicant PHDv4-456-01034
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 2.68/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B-); Probability and Statistics (C+); Algorithms (B); Machine Learning (B-)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-10 to 2026-11 | 10 hours/week
+Calibration Evaluation for Binary Classification
+Contribution: implementation work on assigned components.
+- Implemented assigned routines for computing Brier scores and reliability diagrams from classifier predictions using NumPy.
+- Checked evaluation outputs against hand calculated examples and documented how empty probability bins were handled in calibration summaries.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2025-10 to 2026-10 | 10 hours/week
+Inventory and Order Administration
+- Updated inventory records from delivery paperwork, checked received items against packing lists, and flagged discrepancies for supervisor review.
+- Organized order documents, maintained filing records, and coordinated routine status updates with staff handling incoming deliveries.
+
+TECHNICAL PROJECTS
+Logistic Regression Baseline for Customer Churn Classification | technical course project, 2025
+- Implemented a scikit-learn logistic regression baseline using standardized numerical features and one hot encoded categorical variables from a tabular churn dataset.
+- Evaluated held out predictions with precision, recall, and a confusion matrix, checking that preprocessing was fitted only on training data.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

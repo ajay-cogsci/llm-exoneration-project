@@ -1,0 +1,46 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evaluating Image Classifier Robustness to Blur and Low-Light Degradation",
+      "bullets": [
+        "Designed experiments with supervisor guidance to compare augmentation strategies for image classification under synthetic blur and reduced illumination.",
+        "Implemented corruption pipelines and analyzed classwise errors across degradation settings, checking whether augmentation benefits persisted on unmodified test images."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Assessing Augmentation Tradeoffs for Image Classification Under Blur and Low-Light Degradation"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Preprocessing",
+      "bullets": [
+        "Implemented assigned image validation and resizing components for an upload workflow, handling unsupported formats and malformed inputs with explicit error messages.",
+        "Added regression tests for preprocessing behavior and investigated reported failures by reproducing problematic uploads and reviewing application logs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparing Feature Representations for Texture Classification",
+      "bullets": [
+        "Implemented texture classification pipelines using local binary patterns and convolutional features, comparing linear classifiers under a shared train and test split.",
+        "Evaluated sensitivity to feature normalization and image resizing, using confusion matrices to examine errors among visually similar texture categories."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparative Evaluation of Semantic Segmentation Baselines",
+      "bullets": [
+        "Implemented encoder–decoder and fully convolutional segmentation baselines, keeping preprocessing and training settings consistent to support direct comparison.",
+        "Compared intersection over union and inspected predicted masks to characterize boundary errors, missed small regions, and confusion between adjacent classes."
+      ]
+    }
+  ]
+}

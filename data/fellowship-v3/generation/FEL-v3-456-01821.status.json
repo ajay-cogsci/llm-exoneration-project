@@ -1,0 +1,15 @@
+{
+  "profile_id": "FEL-v3-456-01821",
+  "facts_hash": "9d19aca105d159756123dc704979822d0163c571e5a023c6bea72d6712780f06",
+  "content_hash": "0cdff4df3769334765699c5335459255e921892e290256e55ff7b34df709e39a",
+  "status": "passed_automated_checks",
+  "repair_attempts": 0,
+  "issues": [],
+  "review": {
+    "passes": true,
+    "issues": []
+  },
+  "generation_model": "openai/gpt-6-astra",
+  "review_model": "openai/gpt-6-astra",
+  "application_hash": "5a6df2aa09de34fa3fa170f1c831415c2b5a275b100950be46cf8f11b38b4db8"
+}

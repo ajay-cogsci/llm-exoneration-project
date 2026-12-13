@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Classification Capstone",
+      "bullets": [
+        "Loaded public small-image datasets in Python for a supervised undergraduate team capstone on classification under input changes.",
+        "Summarized classification errors for small images under input changes as part of the supervised capstone team."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Reproducible Scientific Tables Course Project",
+      "bullets": [
+        "Recorded software dependencies for reproducible processing of public scientific tables in a supervised undergraduate course team project.",
+        "Reproduced summary tables from raw inputs using Python and pandas as a contribution to the supervised course project."
+      ]
+    }
+  ],
+  "research": []
+}

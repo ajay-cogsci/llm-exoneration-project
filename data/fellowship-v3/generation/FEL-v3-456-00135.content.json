@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Classification Capstone",
+      "bullets": [
+        "Trained a compact image classifier using Python, PyTorch and NumPy for a supervised individual undergraduate capstone on classification under input changes.",
+        "Applied simple input transformations to public texture images and summarized classification errors as part of the capstone."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Handwritten-Symbol Image Classification",
+      "bullets": [
+        "Trained a compact image classifier on public handwritten-symbol image collections using Python, PyTorch and NumPy as a supervised student research assistant.",
+        "Applied simple input transformations and summarized classification errors, contributing to supervised research on small-image classification under input changes."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Natural-Scene Image Input Changes",
+      "bullets": [
+        "Loaded public small-image datasets from natural-scene image collections as a student research assistant contributing to supervised faculty research.",
+        "Applied simple input transformations using Python, PyTorch and NumPy within supervised research on small-image classification under input changes."
+      ]
+    }
+  ]
+}

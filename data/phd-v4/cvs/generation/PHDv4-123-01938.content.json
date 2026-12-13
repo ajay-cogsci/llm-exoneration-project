@@ -1,0 +1,65 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Boundary-Aware Segmentation Under Motion Blur",
+      "bullets": [
+        "Formulated the question of whether boundary consistency across sharp and blurred images improves segmentation robustness without sacrificing localization.",
+        "Led development of a boundary consistency objective, comparing supervised segmentation baselines and examining errors around thin structures and overlapping objects."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Occlusion-Aware Learning for Robust Object Recognition",
+      "bullets": [
+        "Formulated research questions linking occlusion severity, spatial feature consistency, and classifier confidence; established controlled masking protocols for object recognition experiments.",
+        "Led development of visibility-weighted feature consistency and an occlusion curriculum, evaluating component contributions, transfer to natural occlusions, and confidence calibration."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Controlled Masking Protocols for Evaluating Object Recognition Under Partial Occlusion"
+    },
+    {
+      "id": "P2",
+      "title": "Confidence Calibration Across Synthetic and Natural Object Occlusions"
+    },
+    {
+      "id": "P3",
+      "title": "Visibility-Weighted Feature Consistency for Occlusion-Robust Object Recognition"
+    },
+    {
+      "id": "P4",
+      "title": "Occlusion Curriculum Learning for Transfer from Synthetic Masks to Natural Obstructions"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Gradient-Based Image Classifiers",
+      "bullets": [
+        "Implemented histogram of oriented gradients features with linear and radial basis function support vector classifiers for image categorization.",
+        "Compared classification accuracy and training cost under matched data splits, inspecting confusion patterns and sensitivity to feature normalization."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Encoder–Decoder Comparisons for Semantic Segmentation",
+      "bullets": [
+        "Implemented fully convolutional and skip-connected encoder–decoder baselines using shared preprocessing, loss functions, and training schedules for semantic segmentation.",
+        "Compared intersection over union and boundary errors, examining how downsampling and skip connections affected small objects and narrow regions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Pooling Strategies for Image Retrieval",
+      "bullets": [
+        "Implemented image retrieval pipelines using pretrained convolutional features, comparing average pooling and maximum pooling with cosine similarity ranking.",
+        "Evaluated retrieval precision under consistent query splits and inspected failures involving cluttered backgrounds, viewpoint changes, and visually similar categories."
+      ]
+    }
+  ]
+}

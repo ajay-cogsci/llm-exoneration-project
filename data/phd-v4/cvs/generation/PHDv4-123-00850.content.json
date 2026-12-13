@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Robustness of Intent Classification to Conversational Paraphrases",
+      "bullets": [
+        "Designed experiments with supervisor guidance to compare intent classifiers under paraphrase variation, controlling training splits and label distributions across evaluation conditions.",
+        "Evaluated lexical and transformer baselines, inspected confusion patterns, and categorized prediction failures involving implicit requests, negation, and overlapping intent definitions."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Order Processing and Inventory Coordination",
+      "bullets": [
+        "Processed incoming orders, checked quantities against inventory records, and coordinated dispatch schedules with warehouse staff to address missing items and shipment delays.",
+        "Maintained receiving logs, reconciled delivery paperwork with purchase orders, and routed invoice discrepancies to the appropriate staff for review and resolution."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Review Sentiment Classifiers",
+      "bullets": [
+        "Implemented term frequency and TF-IDF representations with logistic regression and naive Bayes classifiers for sentiment prediction on labeled product reviews.",
+        "Compared macro F score across fixed data splits and inspected errors associated with negation, mixed sentiment, and vocabulary absent from training data."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling for Named Entity Recognition",
+      "bullets": [
+        "Implemented a bidirectional recurrent sequence tagger and compared independent token decoding against a conditional random field layer using consistent preprocessing.",
+        "Evaluated entity span precision and recall, then examined boundary errors and performance differences between frequent and infrequent entity types."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Lexical and Dense Retrieval for Question Matching",
+      "bullets": [
+        "Implemented probabilistic lexical retrieval and pretrained sentence embedding retrieval to rank candidate questions for matching user queries against an archived question collection.",
+        "Compared ranking quality using reciprocal rank and recall, and inspected mismatches involving shared keywords, paraphrased questions, and domain-specific terminology."
+      ]
+    }
+  ]
+}

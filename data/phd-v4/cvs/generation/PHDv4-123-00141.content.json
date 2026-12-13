@@ -1,0 +1,62 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Predictive Uncertainty Under Covariate Shift",
+      "bullets": [
+        "Designed experiments comparing split conformal prediction and importance-weighted calibration under controlled changes in tabular feature distributions.",
+        "Analyzed interval coverage and width across shift conditions, separating sensitivity to density-ratio estimation from variation across calibration samples."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Regularized Classification with Incomplete Predictors",
+      "bullets": [
+        "Designed comparisons of imputation strategies for regularized classifiers using simulated missingness mechanisms and consistent training and validation partitions.",
+        "Analyzed discrimination and calibration across missingness patterns, examining whether apparent differences persisted across repeated data splits."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Probability Calibration for Imbalanced Tabular Classification",
+      "bullets": [
+        "Designed evaluation protocols comparing sigmoid and isotonic calibration for logistic regression and boosted trees under varying class imbalance.",
+        "Analyzed reliability diagrams, Brier score decompositions, and bootstrap uncertainty to assess calibration behavior across training sample sizes and subgroup partitions."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Sigmoid and Isotonic Calibration for Imbalanced Tabular Classification"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Documentation Support",
+      "bullets": [
+        "Checked incoming deliveries against packing slips, recorded inventory discrepancies, and routed unresolved quantity or condition issues to the supervisor.",
+        "Prepared order paperwork, organized stockroom supplies, and maintained shift handover notes covering pending deliveries and outstanding customer requests."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Kernel Classification Methods",
+      "bullets": [
+        "Implemented kernel transformations with NumPy and evaluated support vector classifiers using standardized preprocessing and nested cross-validation.",
+        "Compared linear and radial basis kernels across feature scaling choices, documenting validation performance and sensitivity to regularization settings."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Bootstrap and Analytic Intervals for Linear Regression",
+      "bullets": [
+        "Implemented residual and pairs bootstrap procedures for linear regression, alongside analytic coefficient intervals under conventional model assumptions.",
+        "Compared empirical coverage and interval width on simulated datasets with heteroscedastic errors, varying predictor correlation and inspecting residual diagnostics."
+      ]
+    }
+  ]
+}

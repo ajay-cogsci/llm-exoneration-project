@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Review Text Classification",
+      "bullets": [
+        "Cleaned short public product-review text records using Python and pandas as a contribution to a supervised undergraduate course team project.",
+        "Documented training and test splits for the team's classification work on short public text documents."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Public Transit Graph Search",
+      "bullets": [
+        "Constructed graphs from public multimodal transit route tables using Python and NetworkX within a supervised graduate course team project.",
+        "Tested disconnected graph cases as part of assigned work on path search in public transportation networks."
+      ]
+    }
+  ],
+  "research": []
+}

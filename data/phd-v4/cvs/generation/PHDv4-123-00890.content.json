@@ -1,0 +1,54 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Predictive Uncertainty Under Covariate Shift",
+      "bullets": [
+        "Designed experiments comparing standard and importance-weighted conformal prediction under controlled covariate shifts, varying feature distributions while preserving conditional response mechanisms.",
+        "Analyzed empirical coverage and interval width across repeated samples, examining sensitivity to density ratio estimation and calibration set composition."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Probability Calibration Under Class Imbalance",
+      "bullets": [
+        "Designed comparisons of sigmoid and isotonic calibration for probabilistic classifiers, controlling class prevalence, training sample size, and calibration split allocation.",
+        "Analyzed Brier scores, log loss, and reliability diagrams across repeated stratified splits, distinguishing calibration behavior from changes in discrimination."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Calibration Split Allocation and Probability Reliability in Imbalanced Classification"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Batch Prediction Pipeline Maintenance",
+      "bullets": [
+        "Implemented Python components for batch prediction workflows, including input validation, feature transformations, and structured handling of malformed records.",
+        "Added regression tests for preprocessing consistency and investigated failed processing jobs using logs, documenting fixes and operational recovery procedures."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Regression With Correlated Predictors",
+      "bullets": [
+        "Implemented ridge, lasso, and elastic net regression comparisons using synthetic datasets with correlated predictors and controlled variation in signal sparsity.",
+        "Evaluated prediction error and coefficient stability with nested cross-validation, checking how regularization choices affected feature selection across resampled training sets."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Kernel Density Estimation and Mixture Model Comparison",
+      "bullets": [
+        "Implemented kernel density estimation and Gaussian mixture baselines for synthetic distributions with skewness, multiple modes, and overlapping components.",
+        "Compared held-out log likelihood across bandwidth and component selection strategies, inspecting fitted densities for oversmoothing and sensitivity to initialization."
+      ]
+    }
+  ]
+}

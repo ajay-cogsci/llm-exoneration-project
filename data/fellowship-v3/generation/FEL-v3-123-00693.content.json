@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Capstone Static Checks for Programming Exercises",
+      "bullets": [
+        "Parsed small public file-processing example programs using Python and abstract syntax trees as part of a supervised undergraduate capstone team project.",
+        "Documented false-positive cases arising from static checks for small programming exercises within the team's assigned project scope."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Static Checks for String-Processing Examples",
+      "bullets": [
+        "Wrote checks for selected code patterns in small public string-processing example programs using Python as a student research assistant under faculty supervision.",
+        "Parsed small public example programs and implemented syntax-tree traversal using abstract syntax trees for static checks."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Environmental Time-Series Forecasting Assistance",
+      "bullets": [
+        "Implemented a seasonal baseline for forecasting from public air-quality sensor series as a student research assistant under faculty supervision.",
+        "Identified missing observations in public air-quality sensor series as part of the supervised environmental time-series forecasting work."
+      ]
+    }
+  ]
+}

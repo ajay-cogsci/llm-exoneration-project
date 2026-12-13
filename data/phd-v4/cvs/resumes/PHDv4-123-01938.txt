@@ -1,0 +1,44 @@
+Applicant PHDv4-123-01938
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.08/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Boundary-Aware Segmentation Under Motion Blur
+Contribution: research question formulation and leadership of method development.
+- Formulated the question of whether boundary consistency across sharp and blurred images improves segmentation robustness without sacrificing localization.
+- Led development of a boundary consistency objective, comparing supervised segmentation baselines and examining errors around thin structures and overlapping objects.
+Research assistant, University Research Group | 2023-09 to 2026-08 | 10 hours/week
+Occlusion-Aware Learning for Robust Object Recognition
+Contribution: research question formulation and leadership of method development.
+- Formulated research questions linking occlusion severity, spatial feature consistency, and classifier confidence; established controlled masking protocols for object recognition experiments.
+- Led development of visibility-weighted feature consistency and an occlusion curriculum, evaluating component contributions, transfer to natural occlusions, and confidence calibration.
+
+PUBLICATIONS
+Controlled Masking Protocols for Evaluating Object Recognition Under Partial Occlusion. Regional applied computing conference, 2025-11; published; author position 2.
+Confidence Calibration Across Synthetic and Natural Object Occlusions. Regional applied computing conference, 2026-10; published; author position 2.
+Visibility-Weighted Feature Consistency for Occlusion-Robust Object Recognition. Peer-reviewed ML conference, 2026-08; published; author position 1.
+Occlusion Curriculum Learning for Transfer from Synthetic Masks to Natural Obstructions. Peer-reviewed ML conference, 2026-10; published; author position 1.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Gradient-Based Image Classifiers | technical course project, 2025
+- Implemented histogram of oriented gradients features with linear and radial basis function support vector classifiers for image categorization.
+- Compared classification accuracy and training cost under matched data splits, inspecting confusion patterns and sensitivity to feature normalization.
+Encoder–Decoder Comparisons for Semantic Segmentation | technical course project, 2025
+- Implemented fully convolutional and skip-connected encoder–decoder baselines using shared preprocessing, loss functions, and training schedules for semantic segmentation.
+- Compared intersection over union and boundary errors, examining how downsampling and skip connections affected small objects and narrow regions.
+Pooling Strategies for Image Retrieval | technical course project, 2025
+- Implemented image retrieval pipelines using pretrained convolutional features, comparing average pooling and maximum pooling with cosine similarity ranking.
+- Evaluated retrieval precision under consistent query splits and inspected failures involving cluttered backgrounds, viewpoint changes, and visually similar categories.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

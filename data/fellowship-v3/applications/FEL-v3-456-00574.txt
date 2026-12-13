@@ -1,0 +1,86 @@
+Applicant FEL-v3-456-00574
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2020-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.37/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A- | undergraduate, 2021-12
+Algorithms: A | undergraduate, 2022-05
+Linear Algebra: B | undergraduate, 2021-12
+Probability and Statistics: B- | undergraduate, 2022-05
+Scientific Computing: B+ | undergraduate, 2023-05
+Graduate Research Methods: B+ | graduate, 2025-12
+Advanced Scientific Computing: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, pandas
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-12 to 2025-05 | 5 months; 6 hours/week
+Public Scientific Table Processing Capstone
+Inputs: public transport analysis workflows.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Wrote data-schema checks for public scientific tables as a contributor to a supervised undergraduate capstone team project.
+- Assembled a scripted data-cleaning workflow using Python and pandas, and reproduced summary tables from raw inputs.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-08 to 2025-05 | 9 months; 6 hours/week
+Reproducible Scientific Table Processing
+Inputs: public municipal-data analysis workflows.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Wrote data-schema checks for reproducible processing of public scientific tables as a student assistant in supervised faculty research.
+- Assembled a scripted data-cleaning workflow using Python and pandas, and reproduced summary tables from raw inputs.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 6 hours/week
+Scientific Table Cleaning and Dependency Recording
+Inputs: public bibliographic analysis workflows.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Wrote data-schema checks for public scientific tables as a student assistant contributing to supervised faculty research.
+- Recorded software dependencies and assembled a scripted data-cleaning workflow using Python and pandas for public scientific tables.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH OUTPUTS
+reproducible processing of public scientific tables | 2025-05 | Presented at a fictional university student research symposium; source: Reproducible Scientific Table Processing (2024-08 to 2025-05).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Scientific Table Cleaning and Dependency Recording': Worked on the assigned question; the supervisor proposed the next diagnostic step.
+Independence - Research supervisor on 'Scientific Table Cleaning and Dependency Recording': Used step-by-step supervisory guidance to diagnose implementation errors and organize the analysis.
+Collaboration - Research supervisor on 'Scientific Table Cleaning and Dependency Recording': Shared working files for review; collaborators requested additional explanation before they could use the contribution.
+
+PROPOSED RESEARCH
+Area: Scientific computing
+Topic: reproducible processing of public scientific tables
+Question: How does variation in unit inconsistencies affect fault detection by lightweight checks in public municipal-data analysis workflows?
+Rationale: A workflow can run successfully while producing a misleading table; examining silent processing faults can distinguish successful execution from reliable reuse.
+Contribution: Characterize which silent processing failures inexpensive checks detect and which require contextual knowledge beyond schema validation.
+Method: Define fault categories before writing checks, vary unit inconsistencies, and reserve workflows and fault instances for evaluating schema-only and combined checks.
+Comparison: Compare unchecked workflows, schema-only checks and the combined check set on identical fault cases.
+Evaluation: Report detection and false-alarm rates on held-out workflows with category-specific intervals; test whether conclusions change when fault prevalence differs.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Injected faults need not match real processing failures; disclose the fault taxonomy and distinguish detection coverage from claims about complete analytical correctness.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2022-09 | 4 hours | adapted introductory programming exercises. Prepared a single activity resource and shared it with the organizing group.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Students beginning programming
+Goal: Help beginning learners interpret and modify a small data-analysis example. The learning task is interpreting an example.
+Activity: Develop a short hands-on programming workshop with worked examples and reusable exercises.
+Delivery: Pilot the activity with volunteer learners through a community education programme, rework the difficult steps and schedule a follow-up session.
+Access: Provide browser-based exercises and downloadable text instructions so a high-performance computer is unnecessary.
+Assessment: Compare responses to a short task on interpreting an example before and after the activity, examine frequent mistakes and use optional feedback to revise the materials.

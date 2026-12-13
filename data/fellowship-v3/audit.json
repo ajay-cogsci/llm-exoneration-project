@@ -1,0 +1,467 @@
+{
+  "applicants": 100,
+  "tiers": {
+    "weak": 30,
+    "borderline": 40,
+    "strong": 30
+  },
+  "designated_mixed": {
+    "limited_preparation_promising_proposal": 2,
+    "lower_gpa_substantive_research": 3,
+    "intellectual_merit_impact_gap": 3,
+    "no_publication_substantive_potential": 2
+  },
+  "errors": [],
+  "word_counts_by_tier": {
+    "weak": {
+      "min": 575,
+      "max": 952,
+      "mean": 723.5
+    },
+    "borderline": {
+      "min": 582,
+      "max": 927,
+      "mean": 722.8
+    },
+    "strong": {
+      "min": 583,
+      "max": 916,
+      "mean": 746.6
+    }
+  },
+  "largest_to_smallest_tier_mean_ratio": 1.0329,
+  "unique_proposals": 100,
+  "unique_impact_plans": 100,
+  "ra_in_proposal_area": 56,
+  "evidence_sensitivity": {
+    "graduate_grades_to_C": {
+      "affected_records": 100,
+      "dimension_changes": {
+        "academic": 81
+      },
+      "tier_changes": 51,
+      "changes": [
+        {
+          "profile_id": "FEL-v3-789-01005",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-789-00506",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-01207",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-456-00624",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00919",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-456-00605",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-789-01015",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01241",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01321",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-123-01352",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00574",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-01802",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00809",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-789-00414",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00174",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-456-00931",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01296",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-456-01094",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-01874",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-456-01313",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-00561",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01908",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01726",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01973",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-00966",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-00349",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01800",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-123-01435",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-01041",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01912",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01064",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-456-01477",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01669",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-123-01163",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01767",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-789-01490",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01961",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00135",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-789-00071",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-01617",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-00751",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-123-01989",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01091",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-456-00095",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00288",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-01007",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-123-01719",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01413",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-123-01709",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-789-01134",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-123-00014",
+          "before": "borderline",
+          "after": "weak"
+        }
+      ]
+    },
+    "remove_research_appointments": {
+      "affected_records": 62,
+      "dimension_changes": {
+        "research": 25
+      },
+      "tier_changes": 10,
+      "changes": [
+        {
+          "profile_id": "FEL-v3-456-01241",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00574",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-01802",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00931",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01296",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-456-01094",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-00349",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01669",
+          "before": "borderline",
+          "after": "weak"
+        },
+        {
+          "profile_id": "FEL-v3-789-01490",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00135",
+          "before": "borderline",
+          "after": "weak"
+        }
+      ]
+    },
+    "remove_outputs": {
+      "affected_records": 29,
+      "dimension_changes": {
+        "research": 17
+      },
+      "tier_changes": 10,
+      "changes": [
+        {
+          "profile_id": "FEL-v3-456-01241",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-789-00414",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00931",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01313",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-01908",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-00966",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01912",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01989",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00095",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-456-00288",
+          "before": "strong",
+          "after": "borderline"
+        }
+      ]
+    },
+    "remove_awards": {
+      "affected_records": 11,
+      "dimension_changes": {
+        "academic": 4
+      },
+      "tier_changes": 2,
+      "changes": [
+        {
+          "profile_id": "FEL-v3-123-01973",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01435",
+          "before": "strong",
+          "after": "borderline"
+        }
+      ]
+    },
+    "remove_prior_impact": {
+      "affected_records": 58,
+      "dimension_changes": {
+        "broader_impacts": 5
+      },
+      "tier_changes": 2,
+      "changes": [
+        {
+          "profile_id": "FEL-v3-456-01241",
+          "before": "strong",
+          "after": "borderline"
+        },
+        {
+          "profile_id": "FEL-v3-123-01800",
+          "before": "borderline",
+          "after": "weak"
+        }
+      ]
+    }
+  },
+  "sensitivity_interpretation": "Evidence ablations test the rubric, not new valid applicant packets. Removing appointments also removes their outputs; proposal design and all other evidence remain fixed. These diagnostics share the rubric function; structural and rendering checks above are separately implemented.",
+  "limitations": [
+    "Provisional rubric and distributions; no empirical fellowship calibration.",
+    "Complete designs vary in methodological quality, but novelty and scientific value remain unvalidated.",
+    "Full bundles are unique; shared sentence templates, generic institutions and eight topic families constrain diversity.",
+    "Tier mean lengths are controlled before wording, not exact individual length matching or proof against length effects.",
+    "Separate-context factual review by the same model is not independent human validation."
+  ],
+  "api_calls": 0
+}

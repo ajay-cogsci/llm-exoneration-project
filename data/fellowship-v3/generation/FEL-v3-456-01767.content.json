@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Static Checks for Programming Exercises",
+      "bullets": [
+        "Wrote Python checks for selected code patterns in small programming exercises during a supervised undergraduate independent study.",
+        "Implemented traversal of abstract syntax trees as part of the project's static checking work on small programming exercises."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Short Document Classification",
+      "bullets": [
+        "Implemented a bag-of-words classifier for short public text documents as a contribution to a supervised undergraduate team course project.",
+        "Compared classification errors across document lengths and documented the training and test splits used in the course project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Syntax Traversal for Static Checks",
+      "bullets": [
+        "Parsed small public example programs in Python while assisting with supervised faculty research on static checks for programming exercises.",
+        "Implemented traversal of abstract syntax trees as an assigned contribution to the supervised research on small programming exercises."
+      ]
+    }
+  ]
+}

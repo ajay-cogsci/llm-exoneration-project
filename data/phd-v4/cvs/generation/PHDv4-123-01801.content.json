@@ -1,0 +1,32 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Baseline Classification of Customer Support Intents",
+      "bullets": [
+        "Prepared support utterances for intent classification by normalizing text, checking label consistency, and removing duplicate examples across supplied dataset partitions.",
+        "Implemented word and character TF-IDF baselines with logistic regression, comparing validation errors across intent categories and documenting recurring lexical ambiguities."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Data Preparation for Scientific Abstract Classification",
+      "bullets": [
+        "Cleaned scientific abstracts by removing extraction artifacts, standardizing whitespace, and checking topic labels against the supplied annotation guidelines.",
+        "Implemented multinomial naive Bayes and linear support vector machine baselines using bag-of-words features, summarizing classwise precision and recall."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "TF-IDF Baseline for Extractive Document Summarization",
+      "bullets": [
+        "Implemented an extractive summarization baseline that ranked sentences by cosine similarity to a TF-IDF document centroid and selected sentences under length constraints.",
+        "Compared selected summaries with a leading-sentence baseline using ROUGE overlap, examining examples where repeated vocabulary displaced sentences containing central information."
+      ]
+    }
+  ]
+}

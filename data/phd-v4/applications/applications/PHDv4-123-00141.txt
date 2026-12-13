@@ -1,0 +1,71 @@
+Applicant PHDv4-123-00141
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.92/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Predictive Uncertainty Under Covariate Shift
+Contribution: experiment design and analysis of results.
+- Designed experiments comparing split conformal prediction and importance-weighted calibration under controlled changes in tabular feature distributions.
+- Analyzed interval coverage and width across shift conditions, separating sensitivity to density-ratio estimation from variation across calibration samples.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Regularized Classification with Incomplete Predictors
+Contribution: experiment design and analysis of results.
+- Designed comparisons of imputation strategies for regularized classifiers using simulated missingness mechanisms and consistent training and validation partitions.
+- Analyzed discrimination and calibration across missingness patterns, examining whether apparent differences persisted across repeated data splits.
+Research assistant, University Research Group | 2024-06 to 2026-05 | 10 hours/week
+Probability Calibration for Imbalanced Tabular Classification
+Contribution: experiment design and analysis of results.
+- Designed evaluation protocols comparing sigmoid and isotonic calibration for logistic regression and boosted trees under varying class imbalance.
+- Analyzed reliability diagrams, Brier score decompositions, and bootstrap uncertainty to assess calibration behavior across training sample sizes and subgroup partitions.
+
+PUBLICATIONS
+Evaluating Sigmoid and Isotonic Calibration for Imbalanced Tabular Classification. Regional applied computing conference, 2026-02; published; author position 3.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2023-09 to 2024-06 | 10 hours/week
+Inventory and Order Documentation Support
+- Checked incoming deliveries against packing slips, recorded inventory discrepancies, and routed unresolved quantity or condition issues to the supervisor.
+- Prepared order paperwork, organized stockroom supplies, and maintained shift handover notes covering pending deliveries and outstanding customer requests.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Kernel Classification Methods | technical course project, 2025
+- Implemented kernel transformations with NumPy and evaluated support vector classifiers using standardized preprocessing and nested cross-validation.
+- Compared linear and radial basis kernels across feature scaling choices, documenting validation performance and sensitivity to regularization settings.
+Bootstrap and Analytic Intervals for Linear Regression | technical course project, 2025
+- Implemented residual and pairs bootstrap procedures for linear regression, alongside analytic coefficient intervals under conventional model assumptions.
+- Compared empirical coverage and interval width on simulated datasets with heteroscedastic errors, varying predictor correlation and inspecting residual diagnostics.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-123-00141
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2024-06 to 2026-05 (23 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as at the typical level.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Probability and Statistics, for which the recorded grade is A-. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Probability and Statistics.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Kernel Classification Methods (2025). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as above the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Implemented kernel transformations with NumPy and evaluated support vector classifiers using standardized preprocessing and nested cross-validation.

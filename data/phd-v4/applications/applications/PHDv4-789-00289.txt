@@ -1,0 +1,77 @@
+Applicant PHDv4-789-00289
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.67/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Sensitivity-Aware Prediction with Informatively Missing Covariates
+Contribution: posed the research question and led development of the method.
+- Posed the question of how departures from missingness assumptions affect predictive uncertainty; led development of a pattern-mixture sensitivity framework.
+- Implemented sensitivity-adjusted imputations and bootstrap prediction intervals, evaluating coverage and interval width under simulated missingness mechanisms and model misspecification.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Regularized Risk Estimation under Class-Conditional Label Noise
+Contribution: formulated a research question and led method development.
+- Formulated a research question about unstable loss correction under uncertain label noise; led development of a regularized transition-matrix estimator.
+- Used a trusted labeled subset to estimate noise transitions, comparing corrected classifiers across class imbalance, transition misspecification, and regularization settings.
+Research assistant, University Research Group | 2023-09 to 2026-05 | 10 hours/week
+Adaptive Importance Weighting for Prediction Sets under Covariate Shift
+Contribution: posed the research question and led development of the method.
+- Asked how density-ratio estimation error affects prediction-set coverage under covariate shift; led development of an adaptive weight-clipping approach to conformal calibration.
+- Investigated classifier-based density ratios and localized conformity scores, comparing coverage, set size, and clipping sensitivity across controlled shifts and benchmark classification tasks.
+
+PUBLICATIONS
+Weight Clipping for Stable Conformal Calibration under Covariate Shift. Peer-reviewed ML conference, 2024-08; published; author position 4.
+Localized Conformity Scores with Estimated Importance Weights. Peer-reviewed ML conference, 2025-03; published; author position 2.
+Density-Ratio Estimation Error in Importance-Weighted Prediction Sets. Peer-reviewed ML conference, 2024-04; published; author position 3.
+Adaptive Weight Clipping for Prediction Sets under Covariate Shift. Peer-reviewed ML conference, 2026-08; published; author position 1.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Optimization Strategies for Regularized Logistic Regression | technical course project, 2025
+- Implemented batch gradient descent, stochastic gradient descent, and Newton updates for regularized logistic regression using a shared objective and preprocessing pipeline.
+- Compared convergence traces, runtime, and held-out log loss across feature scaling choices, correlated predictors, and regularization strengths.
+Covariance Shrinkage for Gaussian Classification | technical course project, 2025
+- Implemented empirical, diagonal, and shrinkage covariance estimators within Gaussian discriminant classifiers, keeping data partitions and class-prior estimates consistent.
+- Compared classification error, probability calibration, and covariance conditioning as predictor correlation and the sample-to-feature ratio varied in simulated datasets.
+Bandwidth Selection for Kernel Regression | technical course project, 2025
+- Implemented kernel regression with Gaussian and compact-support kernels, selecting bandwidths through cross-validation within a consistent training and evaluation workflow.
+- Compared prediction error and boundary behavior against nearest-neighbor regression and smoothing splines on synthetic functions with varying smoothness and noise.
+Bootstrap Confidence Intervals for Dependent Observations | technical course project, 2025
+- Implemented independent, moving-block, and stationary bootstrap procedures for estimating uncertainty in sample means and regression coefficients from dependent observations.
+- Compared empirical interval coverage and width across simulated autocorrelation patterns, examining sensitivity to block length and departures from stationarity.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-00289
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2023-09 to 2026-05 (32 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Algorithms, for which the recorded grade is A. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Algorithms. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Algorithms as above the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, Optimization Strategies for Regularized Logistic Regression (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as at the typical level.

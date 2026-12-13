@@ -1,0 +1,42 @@
+Applicant PHDv4-789-00214
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.32/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Baseline Classification Under Missing Tabular Features
+Contribution: preparing datasets and implementing baselines.
+- Prepared tabular classification datasets by checking labels, documenting missing values, and separating training and validation records before preprocessing.
+- Implemented logistic regression and random forest baselines with imputation pipelines, comparing discrimination and calibration under predefined missingness conditions.
+Research assistant, University Research Group | 2026-07 to 2026-08 | 10 hours/week
+Regularized Regression for Correlated Predictors
+Contribution: data preparation and baseline implementation.
+- Prepared regression datasets by checking duplicate records, standardizing continuous predictors, and applying supplied training and validation splits.
+- Implemented ridge and lasso regression baselines using scikit-learn, recording validation errors and coefficient patterns across prescribed regularization settings.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2025-07 to 2026-07 | 10 hours/week
+Routine Operations and Supply Coordination
+- Maintained inventory records, checked incoming deliveries against order forms, and routed discrepancies to the appropriate staff for follow-up.
+- Organized routine paperwork, coordinated supply requests, and updated task handover notes to support continuity between scheduled shifts.
+
+TECHNICAL PROJECTS
+Naive Bayes Baseline for Document Classification | technical course project, 2025
+- Implemented a multinomial naive Bayes classifier with bag-of-words features, fitting the vocabulary exclusively on training documents.
+- Evaluated held-out predictions using precision, recall, and confusion matrices, inspecting misclassified documents for overlapping vocabulary and ambiguous labels.
+Nearest-Neighbor Regression for Tabular Prediction | technical course project, 2025
+- Implemented a nearest-neighbor regression baseline with standardized predictors, keeping preprocessing parameters fixed from the training partition.
+- Compared neighborhood sizes through cross-validation and examined residual plots to identify prediction patterns across the target range.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

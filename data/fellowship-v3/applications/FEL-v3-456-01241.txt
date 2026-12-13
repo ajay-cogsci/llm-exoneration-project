@@ -1,0 +1,78 @@
+Applicant FEL-v3-456-01241
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2020-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 2.71/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: C+ | undergraduate, 2021-12
+Algorithms: B- | undergraduate, 2022-05
+Linear Algebra: C+ | undergraduate, 2021-12
+Probability and Statistics: B- | undergraduate, 2022-05
+Programming Languages: B- | undergraduate, 2023-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Programming Languages: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, abstract syntax trees, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2025-01 to 2025-05 | 4 months; 6 hours/week
+Environmental Time Series Forecasting
+Inputs: public river-level measurement series.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, pandas, scikit-learn
+- Identified missing observations in public river-level measurement series as part of a supervised undergraduate team course project.
+- Implemented a seasonal baseline and plotted forecast residuals for environmental time series forecasting using Python, pandas, and scikit-learn.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-01 to 2025-01 | 12 months; 6 hours/week
+Static Checks for Programming Exercises
+Inputs: public string-processing example programs.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, abstract syntax trees, Git
+- Implemented syntax-tree traversal in Python for static checks on small programming exercises as a student assistant in supervised faculty research.
+- Documented false-positive cases from static checks on public string-processing example programs within the supervised research work.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+static checks for small programming exercises | 2025-01 | Presented at a fictional university student research symposium; source: Static Checks for Programming Exercises (2024-01 to 2025-01).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Static Checks for Programming Exercises': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Research supervisor on 'Static Checks for Programming Exercises': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Research supervisor on 'Static Checks for Programming Exercises': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Programming languages
+Topic: static checks for small programming exercises
+Question: How does variation in nesting depth affect false warnings from syntax-pattern checks on public string-processing example programs?
+Rationale: A warning rule that matches a useful surface pattern can still generate false positives when surrounding program context changes its meaning.
+Contribution: Identify contexts where additional syntax information reduces false warnings and document cases where that extra complexity still misses the intended distinction.
+Method: Vary nesting depth in examples reserved by program family, define labeling rules before tuning, and have a collaborator independently recheck a subset of warning labels.
+Comparison: Use context-free pattern matching on the same manually checked examples as the reference method.
+Evaluation: Report precision and recall by context with uncertainty intervals, adjudicate labeling disagreements, and evaluate on program families excluded from rule tuning.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Manual labels and template overlap can distort apparent gains; publish the labeling rules and repeat analysis after excluding near-duplicate program families.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2023-03 | 24 hours | delivered a series of tutorial sessions on reproducible analysis. Delivered a sequence of activities, reviewed participant task responses and revised the materials using that feedback.
+2024-07 | 12 hours | facilitated a tutorial activity for a study group. Delivered the planned activity, retained the materials and recorded participant questions for revision.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Instructors and students learning reproducible computational analysis
+Goal: Make a small reproducible analysis example easier to use in introductory teaching. The learning task is interpreting an example.
+Activity: Create an openly licensed tutorial with runnable examples, dependency instructions and an instructor guide.
+Delivery: Make the materials available through an open online learning group for learners to use on their own schedule.
+Access: Make the materials available online with brief guidance so learners can work through them at a convenient time.
+Assessment: Count material downloads and gather optional comments about interpreting an example to choose which materials to circulate further.

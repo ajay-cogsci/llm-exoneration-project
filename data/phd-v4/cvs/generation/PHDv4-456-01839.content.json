@@ -1,0 +1,78 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Visibility-Aware Consistency for Occluded Keypoint Detection",
+      "bullets": [
+        "Formulated whether visibility estimates could reduce inconsistent keypoint predictions under partial occlusion; led development of a visibility-weighted consistency objective.",
+        "Evaluated the objective using synthetic occluders and held-out image conditions, comparing localization errors against unweighted consistency and standard supervised training."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Foreground-Guided Feature Matching for Visual Anomaly Localization",
+      "bullets": [
+        "Posed whether background variation undermines anomaly localization with limited normal examples; led development of foreground-guided patch matching using pretrained visual features.",
+        "Compared foreground weighting with global nearest-neighbor matching, examining localization maps and failure cases involving textured backgrounds, object boundaries, and subtle defects."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Uncertainty and Boundary Reliability in Cross-Domain Semantic Segmentation",
+      "bullets": [
+        "Posed whether uncertainty filtering preserves segmentation boundaries during cross-domain adaptation; led development of a teacher–student method combining confidence filtering with boundary-aware consistency.",
+        "Evaluated calibration under appearance shifts, compared pseudo-label selection strategies, and developed a boundary-reliability extension through controlled ablations of teacher confidence and edge agreement."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Assessing Segmentation Confidence Under Appearance Shifts in Street Scenes"
+    },
+    {
+      "id": "P2",
+      "title": "Confidence-Filtered Teacher–Student Adaptation with Boundary-Aware Consistency for Semantic Segmentation"
+    },
+    {
+      "id": "P3",
+      "title": "Edge Agreement as a Boundary Reliability Signal for Cross-Domain Pseudo-Label Selection"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Processing Maintenance",
+      "bullets": [
+        "Implemented assigned validation checks for image uploads, handling unsupported formats, inconsistent dimensions, and malformed metadata within an existing processing service.",
+        "Added regression tests for preprocessing behavior, investigated failed processing jobs, and documented error handling changes for routine maintenance and handoff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Local Feature Matching Under Viewpoint and Illumination Changes",
+      "bullets": [
+        "Implemented a local feature matching pipeline with descriptor normalization, nearest-neighbor matching, ratio filtering, and robust estimation of planar image transformations.",
+        "Compared descriptor and filtering choices on image pairs with viewpoint and illumination changes, inspecting incorrect correspondences and geometric alignment failures."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Transfer Learning Strategies for Fine-Grained Image Classification",
+      "bullets": [
+        "Implemented frozen-feature and partial fine-tuning baselines for fine-grained image classification, using consistent preprocessing and matched training splits across experiments.",
+        "Compared augmentation and regularization settings through validation performance, class confusion patterns, and sensitivity to visually similar categories and background cues."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Encoder–Decoder Baselines for Foreground Segmentation",
+      "bullets": [
+        "Implemented encoder–decoder segmentation baselines with alternative skip connections and loss functions, maintaining identical data splits and image resizing procedures.",
+        "Compared region overlap and boundary quality, examining prediction errors around thin structures, low-contrast edges, and foreground objects at different scales."
+      ]
+    }
+  ]
+}

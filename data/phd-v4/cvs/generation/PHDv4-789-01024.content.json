@@ -1,0 +1,46 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Image Classification Robustness Under Lighting Variation",
+      "bullets": [
+        "Designed experiments under supervisor guidance to compare image augmentation strategies for convolutional classifiers exposed to brightness shifts and uneven illumination.",
+        "Implemented controlled perturbations and evaluated classification performance across lighting conditions, examining classwise errors and sensitivity to augmentation settings."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Image Augmentation Strategies for Classification Under Brightness Shifts and Uneven Illumination"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Preprocessing",
+      "bullets": [
+        "Implemented assigned image validation and resizing components for an upload pipeline, handling unsupported formats and preserving aspect ratios.",
+        "Added regression tests for malformed files and inconsistent image dimensions, and investigated preprocessing failures using application logs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Foreground Segmentation Methods",
+      "bullets": [
+        "Implemented intensity thresholding and color clustering baselines for foreground segmentation, using shared preprocessing and manually annotated reference masks.",
+        "Compared mask overlap and boundary errors across scenes with varying contrast, documenting failure cases involving shadows and similar foreground colors."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Image Retrieval with Color Histograms and Convolutional Features",
+      "bullets": [
+        "Implemented image retrieval pipelines using color histograms and pretrained convolutional features, applying consistent feature normalization and similarity ranking.",
+        "Compared retrieval precision across query categories and inspected mismatched results to distinguish sensitivity to background appearance from object content."
+      ]
+    }
+  ]
+}

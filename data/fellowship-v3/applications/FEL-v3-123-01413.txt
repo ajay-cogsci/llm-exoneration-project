@@ -1,0 +1,86 @@
+Applicant FEL-v3-123-01413
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2020-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.49/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A- | undergraduate, 2021-12
+Algorithms: B | undergraduate, 2022-05
+Linear Algebra: A- | undergraduate, 2021-12
+Probability and Statistics: B+ | undergraduate, 2022-05
+Introduction to Machine Learning: B- | undergraduate, 2023-05
+Graduate Research Methods: B+ | graduate, 2025-12
+Advanced Applied Machine Learning: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+NumPy, PyTorch, Python, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2025-02 to 2025-05 | 3 months; 6 hours/week
+Environmental Time Series Course Project
+Inputs: public temperature sensor series.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, pandas, scikit-learn
+- Aligned public temperature sensor time series and identified missing observations using Python and pandas in a supervised undergraduate team course project.
+- Plotted forecast residuals for the course project's analysis of forecasting from public environmental time series.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-05 to 2024-11 | 6 months; 10 hours/week
+Small-Image Classification Under Input Changes
+Inputs: public texture image collections.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, PyTorch, NumPy
+- Loaded public small-image datasets from texture image collections using Python as a student research assistant in supervised faculty research.
+- Summarized classification errors and applied simple input transformations for the investigation of small-image classification under input changes.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 10 hours/week
+Rainfall Time Series Research Assistance
+Inputs: public rainfall measurement series.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, pandas, scikit-learn
+- Identified missing observations in public rainfall measurement series as a student research assistant in supervised faculty research.
+- Aligned public sensor time series using Python and pandas for forecasting from environmental measurements.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+small-image classification under input changes | 2024-11 | Presented at a fictional university student research symposium; source: Small-Image Classification Under Input Changes (2024-05 to 2024-11).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Environmental Time Series Course Project': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Project supervisor on 'Environmental Time Series Course Project': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Project supervisor on 'Environmental Time Series Course Project': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Applied machine learning
+Topic: forecasting from public environmental time series
+Question: How does variation in missing-observation frequency affect imputation and short-horizon forecasting on public air-quality sensor series?
+Rationale: A low average forecast error may hide failure during extended outages; comparing missingness patterns can clarify when imputation ceases to be useful.
+Contribution: Characterize conditions where simple imputation preserves forecast usefulness and where uncertainty or long outages undermine that conclusion.
+Method: Vary missing-observation frequency across chronological evaluation windows, preserve a final holdout period, and compare imputation with seasonal-naive and unaltered-input reference forecasts. Fill missing historical inputs using past observations only, then forecast one step ahead with lagged-input ridge regression fitted only on earlier observations.
+Comparison: Compare the resulting ridge forecasts with seasonal-naive forecasts on the same test dates. Also apply the same ridge model to unaltered historical inputs as a reference.
+Evaluation: Report sensor-level error distributions and uncertainty across windows; test whether conclusions hold for long contiguous outages in the final holdout period.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Observed sensor failures can have different causes from injected missingness; compare several patterns and avoid interpreting associations as causal outage effects.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Community learners seeking to interpret public data visualizations
+Goal: Help participants recognize uncertainty and misleading comparisons in public data displays. The learning task is adapting an example.
+Activity: Prepare a guided session using public datasets and contrasting examples of data visualizations.
+Delivery: Post the materials through a student-led computing club so interested learners can work through them at their own pace.
+Access: Publish the materials online with short instructions so learners can decide when and how to use them.
+Assessment: Record how often the materials are opened and invite optional comments about adapting an example to decide which ones to share more widely.

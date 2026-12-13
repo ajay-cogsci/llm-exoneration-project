@@ -1,0 +1,41 @@
+Applicant PHDv4-456-00809
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.26/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Probability Calibration Under Covariate Shift
+Contribution: experimental design with supervisor guidance.
+- Designed experiments with supervisor guidance to compare temperature scaling and isotonic calibration under controlled shifts in tabular feature distributions.
+- Evaluated calibration error and predictive discrimination across shifted test sets, separating calibration fitting data from final evaluation samples.
+Research assistant, University Research Group | 2025-11 to 2026-08 | 10 hours/week
+Regularization and Feature Correlation in Sparse Regression
+Contribution: designing experiments with guidance from the supervisor.
+- Planned experiments with supervisor guidance to examine how feature correlation and noise affect ridge, lasso, and elastic net regression.
+- Implemented synthetic data generators and repeated validation procedures, summarizing coefficient stability and prediction error across prespecified experimental conditions.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Missing Data Strategies | technical course project, 2025
+- Implemented median and nearest neighbor imputation pipelines for tabular classification, fitting preprocessing steps exclusively within training folds.
+- Compared logistic regression and random forest classifiers under simulated missingness, examining predictive performance and sensitivity to imputation choices.
+Bootstrap Confidence Intervals for Regression Estimates | technical course project, 2025
+- Implemented percentile and basic bootstrap intervals for linear regression coefficients using NumPy resampling routines and synthetic datasets.
+- Compared empirical interval coverage and width across skewed error distributions, documenting differences between bootstrap procedures and conventional normal approximations.
+Kernel Methods for Nonlinear Classification | technical course project, 2025
+- Implemented scikit-learn pipelines comparing linear and radial basis function support vector classifiers on synthetic datasets with nonlinear decision boundaries.
+- Used nested cross-validation to select regularization and kernel parameters, comparing held-out classification error and sensitivity to feature scaling.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

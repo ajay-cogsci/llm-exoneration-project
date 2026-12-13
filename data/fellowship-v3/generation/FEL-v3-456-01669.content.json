@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Municipal Service Query Performance",
+      "bullets": [
+        "Wrote SQL aggregation and join queries for public municipal service tables as my contribution to a supervised undergraduate capstone team project.",
+        "Compared indexed and unindexed queries in SQLite while examining query performance on public tabular data."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Numerical Library Test Coverage",
+      "bullets": [
+        "Measured branch coverage for small open-source numerical utility libraries as a student research assistant working under faculty supervision.",
+        "Wrote unit tests for utility functions using Python and pytest, and documented test failures and fixes."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Bibliographic Table Query Performance",
+      "bullets": [
+        "Loaded public bibliographic tables into a SQLite relational database as part of supervised faculty research on query performance.",
+        "Wrote SQL aggregation and join queries for the bibliographic tables and compared indexed and unindexed queries."
+      ]
+    }
+  ]
+}

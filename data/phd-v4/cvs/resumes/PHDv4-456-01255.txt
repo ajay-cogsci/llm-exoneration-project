@@ -1,0 +1,44 @@
+Applicant PHDv4-456-01255
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.30/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Semantic Segmentation Robustness Under Low-Light Image Degradation
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare segmentation models under controlled brightness reduction, sensor noise, and contrast degradation.
+- Evaluated classwise intersection over union and inspected boundary errors to distinguish illumination sensitivity from failures on small image regions.
+Research assistant, University Research Group | 2025-05 to 2026-08 | 10 hours/week
+Data Augmentation for Surface Defect Recognition with Limited Labels
+Contribution: experiment design under supervisor guidance.
+- Planned supervised comparisons of geometric and photometric augmentation under supervisor guidance, using specimen-separated splits to prevent leakage between related images.
+- Evaluated pretrained convolutional classifiers across restricted training subsets and reviewed confusion patterns for visually similar defect categories.
+
+PUBLICATIONS
+Comparing Geometric and Photometric Augmentation for Surface Defect Recognition with Limited Labels. Regional applied computing conference, 2025-12; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-11 to 2025-05 | 10 hours/week
+Image Upload Validation and Preprocessing
+- Implemented Python routines for validating uploaded images, standardizing dimensions, and reporting malformed files within an existing application workflow.
+- Added regression tests for preprocessing edge cases and investigated inconsistent image handling using application logs and reproducible input examples.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Classical Edge Detectors | technical course project, 2025
+- Implemented Sobel filtering and Canny edge detection, including gradient computation, nonmaximum suppression, and threshold-based edge linking.
+- Compared detector outputs against annotated boundaries under added noise, examining precision, recall, and sensitivity to smoothing and threshold settings.
+Transfer Learning Strategies for Scene Classification | technical course project, 2025
+- Implemented frozen-feature and partial fine-tuning configurations for a pretrained convolutional network using a shared scene classification training pipeline.
+- Compared validation accuracy, classwise recall, and training behavior while keeping dataset partitions and image preprocessing consistent across configurations.
+Local Matching Methods for Stereo Depth Estimation | technical course project, 2025
+- Implemented block matching with absolute-difference and normalized cross-correlation costs to estimate disparity from rectified stereo image pairs.
+- Compared disparity errors across matching window sizes and examined failure patterns in low-texture regions, occlusions, and depth discontinuities.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

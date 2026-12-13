@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Robustness of Intent Classification to Conversational Rephrasing",
+      "bullets": [
+        "Designed supervised experiments under supervisor guidance to compare intent classifiers on original utterances and meaning-preserving conversational rephrasings.",
+        "Evaluated lexical and neural baselines using matched data splits, examining prediction changes across paraphrase types and ambiguous intent boundaries."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Support Ticket Import Validation",
+      "bullets": [
+        "Implemented assigned validation checks for incoming support ticket records, handling missing fields, duplicate identifiers, and inconsistent text encodings.",
+        "Added regression tests for import failures and updated error messages to help operations staff identify records requiring correction."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Sentiment Classifiers",
+      "bullets": [
+        "Implemented sentiment classification pipelines using term-frequency features with logistic regression and a recurrent neural baseline for short product reviews.",
+        "Compared macro-averaged classification scores on shared splits and inspected errors involving negation, mixed sentiment, and infrequent vocabulary."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Extractive Summarization of News Articles",
+      "bullets": [
+        "Implemented lead-sentence, word-frequency, and graph-based sentence ranking baselines for extractive summarization, applying consistent tokenization and summary length limits.",
+        "Compared summaries using reference overlap measures and manual checks for redundancy, missing context, and coverage of central events."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Lexical Retrieval for Frequently Asked Questions",
+      "bullets": [
+        "Implemented TF-IDF cosine similarity and BM twenty-five retrieval baselines to rank frequently asked questions against paraphrased user queries.",
+        "Compared ranking metrics with shared relevance labels and examined retrieval failures associated with vocabulary mismatch, abbreviations, and underspecified queries."
+      ]
+    }
+  ]
+}

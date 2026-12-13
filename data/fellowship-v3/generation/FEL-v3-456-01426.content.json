@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Static Checks for Programming Exercises",
+      "bullets": [
+        "Wrote checks for selected code patterns using Python and abstract syntax trees in a supervised undergraduate independent study on small programming exercises.",
+        "Documented false-positive cases encountered in static checks for the project's public string-processing example programs."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Library Test Coverage Course Project",
+      "bullets": [
+        "Measured branch coverage for small open-source libraries using Python and pytest as part of a supervised undergraduate team course project.",
+        "Documented test failures and fixes for public parsing utilities as a contribution to the team's test coverage work."
+      ]
+    }
+  ],
+  "research": []
+}

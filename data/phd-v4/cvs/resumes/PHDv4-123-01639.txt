@@ -1,0 +1,39 @@
+Applicant PHDv4-123-01639
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.53/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-10 to 2026-11 | 10 hours/week
+Sentiment Classification Under Negation and Domain Shift
+Contribution: designing experiments with guidance from the supervisor.
+- Designed experiments with supervisor guidance to examine how negation and domain shifts affect sentiment classifiers, using matched evaluation subsets and controlled preprocessing.
+- Compared linear and transformer classifiers, inspected prediction errors, and documented how label ambiguity and sentence length informed interpretation of robustness evaluations.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2025-07 to 2025-10 | 10 hours/week
+Inventory Records and Routine Operations Support
+- Checked incoming supplies against delivery records, updated inventory logs, and referred discrepancies to the responsible staff member for resolution.
+- Maintained shift handover notes, organized routine paperwork, and coordinated supply requests with staff to support daily operations.
+
+TECHNICAL PROJECTS
+Lexical and Semantic Retrieval for Document Search | technical course project, 2025
+- Implemented term frequency weighting and sentence embedding baselines for document retrieval, using consistent text preprocessing and a shared evaluation query set.
+- Compared ranking quality across exact keyword matches and paraphrased queries, examining retrieval errors associated with vocabulary mismatch and ambiguous terminology.
+Comparative Models for Named Entity Recognition | technical course project, 2025
+- Implemented a conditional random field baseline and a bidirectional recurrent tagging model for named entity recognition using shared data partitions.
+- Evaluated entity span precision and recall, comparing boundary errors and confusion between entity categories under consistent tokenization and annotation conventions.
+Confidence Calibration for Intent Classification | technical course project, 2025
+- Implemented linear and neural intent classifiers, then applied temperature scaling to assess confidence calibration using a separate validation partition.
+- Compared reliability diagrams and classification performance, examining whether confidence thresholds separated ambiguous requests from examples with clearly expressed intents.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

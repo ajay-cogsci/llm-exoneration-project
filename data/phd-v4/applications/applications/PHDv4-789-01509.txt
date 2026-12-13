@@ -1,0 +1,69 @@
+Applicant PHDv4-789-01509
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.78/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Occlusion Sensitivity in Object Detection
+Contribution: experiment design and analysis of results.
+- Designed controlled evaluations of pretrained object detectors using synthetic occluders, stratifying test images by object size, visibility, and scene density.
+- Analyzed localization and classification errors across occlusion conditions, examining whether confidence scores reflected detection failures on partially visible objects.
+Research assistant, University Research Group | 2025-03 to 2026-08 | 10 hours/week
+Semantic Segmentation Under Illumination Shift
+Contribution: experiment design and analysis of results.
+- Designed experiments comparing photometric augmentation strategies for semantic segmentation, controlling training configurations and separating evaluation images by lighting condition.
+- Analyzed classwise overlap scores, boundary errors, and prediction confidence to characterize augmentation effects on low-light scenes and visually ambiguous regions.
+
+PUBLICATIONS
+Photometric Augmentation Under Illumination Shift: Classwise and Boundary Error Analysis for Semantic Segmentation. Peer-reviewed ML conference, 2026-10; published; author position 4.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-06 to 2025-03 | 10 hours/week
+Image Upload Validation and Processing
+- Implemented image upload validation and thumbnail generation within an existing service, handling unsupported formats, malformed files, and image orientation metadata.
+- Added regression tests for processing failures and investigated bug reports by reproducing upload conditions and tracing errors through existing service logs.
+
+TECHNICAL PROJECTS
+Image Classification with Handcrafted and Learned Features | technical course project, 2025
+- Implemented image classification pipelines using gradient histograms with linear classifiers and a compact convolutional network on a shared labeled dataset.
+- Compared classification errors under consistent data splits, examining sensitivity to image resolution, training augmentation, and confusion between visually similar categories.
+Comparative Evaluation of Optical Flow Methods | technical course project, 2025
+- Implemented Lucas–Kanade and Horn–Schunck optical flow methods, including image pyramids for evaluating motion estimation across different displacement scales.
+- Compared endpoint errors on image pairs with reference flow, inspecting failure cases near motion boundaries, occlusions, and low-texture regions.
+Visual Retrieval with Color and Convolutional Descriptors | technical course project, 2025
+- Implemented image retrieval using color histograms and pooled pretrained convolutional features, applying consistent normalization and distance calculations across descriptor types.
+- Evaluated ranked retrieval results using category relevance labels, comparing precision and inspecting sensitivity to background clutter, viewpoint changes, and color similarity.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-01509
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2025-03 to 2026-08 (17 months). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Probability and Statistics, for which the recorded grade is A. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Probability and Statistics.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: limited
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Image Classification with Handcrafted and Learned Features (2025). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as below the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Implemented image classification pipelines using gradient histograms with linear classifiers and a compact convolutional network on a shared labeled dataset.

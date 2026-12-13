@@ -1,0 +1,24 @@
+{
+  "research": [],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Documentation Support",
+      "bullets": [
+        "Checked incoming deliveries against packing slips, recorded discrepancies, and routed incomplete shipment documentation to the appropriate staff for follow-up.",
+        "Organized order paperwork, updated routine inventory logs, and prepared supply requests based on stock checks and established replenishment procedures."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Gradient-Based Baseline for Image Classification",
+      "bullets": [
+        "Implemented a histogram of oriented gradients baseline with a linear support vector classifier for recognizing object categories in labeled images.",
+        "Standardized image preprocessing, separated training and evaluation data, and inspected confusion matrices to identify recurring errors between visually similar categories."
+      ]
+    }
+  ]
+}

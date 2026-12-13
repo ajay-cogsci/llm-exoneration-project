@@ -1,0 +1,24 @@
+{
+  "research": [],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory Records and Order Coordination",
+      "bullets": [
+        "Maintained inventory logs, checked incoming deliveries against purchase records, and referred discrepancies to the appropriate staff for resolution.",
+        "Prepared order paperwork, coordinated pickup schedules with dispatch staff, and organized filing records for routine operational reviews."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Image Classification with Gradient Features and Linear Classifiers",
+      "bullets": [
+        "Implemented a baseline image classification pipeline using histogram of oriented gradients features and a linear support vector machine.",
+        "Compared feature normalization settings on a validation split and inspected confusion matrices to characterize errors between visually similar categories."
+      ]
+    }
+  ]
+}

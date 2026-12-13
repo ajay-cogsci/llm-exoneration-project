@@ -1,0 +1,41 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Negation Sensitivity in Sentiment Classification",
+      "bullets": [
+        "Designed experiments under supervisor guidance comparing sentiment classifiers on original reviews and manually checked variants containing negation or polarity shifts.",
+        "Evaluated prediction consistency across lexical and neural baselines, examining errors by negation placement and documenting limitations of controlled text edits."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Processing Support",
+      "bullets": [
+        "Checked incoming deliveries against packing slips, recorded discrepancies, and organized received items in designated storage areas.",
+        "Prepared order paperwork, maintained stock records, and coordinated routine collection arrangements with colleagues during scheduled shifts."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of News Topic Classifiers",
+      "bullets": [
+        "Implemented term frequency and TF-IDF representations for news classification, comparing multinomial naive Bayes with logistic regression on shared data splits.",
+        "Evaluated macro F score and classwise recall, inspecting confusion patterns and vocabulary coverage to explain differences between feature configurations."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Recurrent and Convolutional Models for Sequence Labeling",
+      "bullets": [
+        "Implemented recurrent and temporal convolutional baselines for part-of-speech tagging, using shared tokenization, embedding dimensions, and training splits for comparison.",
+        "Compared token accuracy across frequent and unseen words, inspecting sentence-level predictions to characterize contextual errors and padding-related implementation issues."
+      ]
+    }
+  ]
+}

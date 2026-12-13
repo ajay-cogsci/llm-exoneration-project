@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Environmental Time Series Forecasting",
+      "bullets": [
+        "Implemented a seasonal forecasting baseline for public air-quality sensor series in a supervised undergraduate course project.",
+        "Aligned public sensor time series and plotted forecast residuals using Python, pandas, and scikit-learn."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Walking-Route Graph Search",
+      "bullets": [
+        "Constructed graphs from public walking-route tables using Python and NetworkX as a supervised student research assistant.",
+        "Implemented shortest-path queries on public walking-route networks and tested cases involving disconnected graphs."
+      ]
+    }
+  ]
+}

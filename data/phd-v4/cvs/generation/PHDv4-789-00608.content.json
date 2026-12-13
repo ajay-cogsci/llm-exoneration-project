@@ -1,0 +1,65 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Missing-Data Mechanisms and Predictive Uncertainty",
+      "bullets": [
+        "Designed experiments comparing imputation strategies under random and feature-dependent missingness, holding downstream classifiers and evaluation partitions fixed.",
+        "Analyzed discrimination and calibration across missingness conditions, using bootstrap intervals to distinguish consistent patterns from sampling variability."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Calibration and Conformal Prediction Under Covariate Shift",
+      "bullets": [
+        "Designed controlled covariate-shift experiments comparing probability recalibration and conformal prediction procedures across synthetic distributions and tabular classification datasets.",
+        "Analyzed calibration error, prediction-set coverage, and set size, examining how calibration sample composition and importance-weight estimation affected performance."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Importance-Weight Estimation and Conformal Prediction Coverage Under Covariate Shift"
+    },
+    {
+      "id": "P2",
+      "title": "Probability Recalibration Under Controlled Covariate Shift: The Role of Calibration Sample Composition"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Logistic Regression With Correlated Predictors",
+      "bullets": [
+        "Implemented logistic regression with ridge and lasso penalties, using standardized predictors and validation splits to select regularization settings.",
+        "Compared predictive loss and coefficient stability across correlated feature designs, examining sensitivity to irrelevant predictors and training sample composition."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Kernel Methods for Nonlinear Regression",
+      "bullets": [
+        "Implemented kernel ridge regression with linear and radial basis kernels, tuning bandwidth and regularization through cross-validation.",
+        "Compared held-out error and residual patterns against polynomial regression across smooth and discontinuous synthetic response functions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Gaussian Mixture Estimation and Initialization Sensitivity",
+      "bullets": [
+        "Implemented expectation-maximization for Gaussian mixtures with diagonal and full covariance matrices, tracking likelihood changes and convergence behavior.",
+        "Compared clustering assignments and held-out likelihood across initialization schemes, component overlap conditions, and alternative covariance assumptions."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Bootstrap Confidence Intervals for Regression Estimates",
+      "bullets": [
+        "Implemented residual and pairs bootstrap procedures for linear regression, constructing percentile intervals for coefficients under contrasting noise assumptions.",
+        "Compared empirical interval coverage and width in repeated simulations, examining heteroscedasticity and influential observations as sources of disagreement."
+      ]
+    }
+  ]
+}

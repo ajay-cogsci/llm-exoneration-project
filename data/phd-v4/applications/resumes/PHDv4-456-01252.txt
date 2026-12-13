@@ -1,0 +1,41 @@
+Applicant PHDv4-456-01252
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.60/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Conformal Prediction Under Covariate Shift
+Contribution: experimental design with supervisor guidance.
+- Designed experiments with supervisor guidance to examine conformal prediction coverage under controlled changes in feature distributions while preserving conditional outcomes.
+- Compared standard and importance-weighted calibration procedures, tracking interval width and empirical coverage across shift conditions and repeated data splits.
+Research assistant, University Research Group | 2025-05 to 2026-08 | 10 hours/week
+Probability Calibration Under Class Imbalance
+Contribution: designing experiments with guidance from the supervisor.
+- Designed experiments with supervisor guidance to investigate how training class proportions affect probability calibration in logistic regression and random forest classifiers.
+- Evaluated sigmoid and isotonic recalibration using held-out calibration sets, reliability diagrams, Brier scores, and stratified analyses of minority-class predictions.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Regularized Regression with Correlated Predictors | technical course project, 2025
+- Implemented ridge and lasso regression workflows with standardized features and cross-validation to select regularization strengths on synthetic regression datasets.
+- Compared prediction error and coefficient stability across correlated feature settings, examining how irrelevant predictors influenced shrinkage and variable selection.
+Clustering with Gaussian Mixture Models | technical course project, 2025
+- Implemented expectation-maximization for Gaussian mixture models and compared clustering assignments with k-means on synthetic datasets with overlapping groups.
+- Examined sensitivity to initialization and covariance structure using held-out likelihood for mixture models and adjusted Rand scores for both methods.
+Kernel Classification with Noisy Features | technical course project, 2025
+- Implemented comparative evaluation of linear and radial basis function support vector classifiers using standardized inputs and nested cross-validation for hyperparameter selection.
+- Compared classification error and decision boundaries across nonlinear synthetic datasets, varying label noise and irrelevant features to examine generalization behavior.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

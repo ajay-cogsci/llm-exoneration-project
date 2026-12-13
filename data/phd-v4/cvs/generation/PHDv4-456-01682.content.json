@@ -1,0 +1,70 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Occlusion Sensitivity in Semantic Segmentation",
+      "bullets": [
+        "Designed controlled experiments varying occluder placement and texture to assess segmentation sensitivity while keeping training data and evaluation partitions fixed.",
+        "Analyzed classwise intersection over union and boundary errors to distinguish failures near occlusion edges from broader scene interpretation errors."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Classifier Calibration Under Visual Corruption",
+      "bullets": [
+        "Designed experiments comparing temperature scaling and augmentation strategies for image classification under blur, noise, and contrast shifts.",
+        "Analyzed reliability diagrams, calibration error, and selective prediction curves to characterize confidence behavior across corruption types and severity levels."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Confidence Under Corruption: Evaluating Temperature Scaling and Augmentation for Image Classifiers"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Ingestion Validation and Error Handling",
+      "bullets": [
+        "Implemented validation checks for uploaded image files, including decoding failures, unsupported formats, and inconsistent metadata within an existing ingestion service.",
+        "Added regression tests for malformed inputs and investigated processing failures using service logs, documenting reproduction steps and verified fixes."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Transfer Learning for Fine-Grained Image Classification",
+      "bullets": [
+        "Implemented frozen feature extraction and partial fine tuning with pretrained convolutional networks for classification of visually similar object categories.",
+        "Compared classification accuracy and confusion patterns under matched data splits, examining how augmentation choices affected errors between similar categories."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Encoder–Decoder Comparisons for Road Scene Segmentation",
+      "bullets": [
+        "Implemented segmentation pipelines using encoder–decoder architectures with and without skip connections, keeping preprocessing and training schedules consistent.",
+        "Compared classwise overlap and boundary quality, inspecting predictions for thin structures, distant objects, and visually ambiguous road regions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Local Feature Matching for Image Alignment",
+      "bullets": [
+        "Implemented image alignment using local feature descriptors, nearest neighbor matching, and robust homography estimation for overlapping image pairs.",
+        "Compared descriptor choices and matching thresholds using reprojection error and alignment failures under viewpoint changes and repetitive textures."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Comparative Evaluation of Image Denoising Methods",
+      "bullets": [
+        "Implemented median filtering, bilateral filtering, and a convolutional denoising baseline for images degraded by synthetic impulse and Gaussian noise.",
+        "Compared reconstruction metrics and inspected edge preservation across noise conditions, using separate training and evaluation images for the learned baseline."
+      ]
+    }
+  ]
+}

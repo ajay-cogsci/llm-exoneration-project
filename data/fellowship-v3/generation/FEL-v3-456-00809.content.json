@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Short Public Text Classification Capstone",
+      "bullets": [
+        "Implemented a bag-of-words classifier for short public text documents using Python, scikit-learn and pandas in a supervised undergraduate capstone project.",
+        "Compared classification errors across document lengths for the capstone's short public question-category text documents."
+      ]
+    }
+  ],
+  "research": []
+}

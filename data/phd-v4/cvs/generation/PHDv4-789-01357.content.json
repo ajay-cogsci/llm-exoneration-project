@@ -1,0 +1,54 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evaluating Semantic Segmentation Robustness Under Illumination Shifts",
+      "bullets": [
+        "Designed controlled illumination perturbation experiments with supervisor guidance to assess segmentation robustness while separating augmentation effects from model architecture differences.",
+        "Implemented training and evaluation pipelines in PyTorch, comparing classwise overlap metrics and reviewing boundary errors across clean and perturbed street scenes."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Illumination Augmentation and Classwise Robustness in Street Scene Semantic Segmentation"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Ingestion and Validation Pipelines",
+      "bullets": [
+        "Implemented Python components for image ingestion, validating file formats and metadata before routing accepted assets into downstream processing workflows.",
+        "Maintained regression tests for malformed inputs and processing failures, and investigated service logs to resolve recurring image handling defects."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Image Classification Baselines",
+      "bullets": [
+        "Implemented image classification baselines using histogram of oriented gradients with linear classifiers and a compact convolutional network.",
+        "Compared classification performance across consistent training splits, inspecting confusion matrices and misclassified examples to characterize sensitivity to background variation."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Feature Matching for Planar Image Alignment",
+      "bullets": [
+        "Implemented a planar alignment pipeline using corner detection, local patch descriptors, nearest neighbor matching, and robust homography estimation.",
+        "Compared descriptor normalization and match filtering choices using reprojection errors and visual overlays under changes in viewpoint and illumination."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Image Denoising with Classical Filters and Convolutional Models",
+      "bullets": [
+        "Implemented median filtering, Gaussian smoothing, and a convolutional denoising baseline for images corrupted by synthetic Gaussian and impulse noise.",
+        "Compared reconstruction metrics and edge preservation across corruption settings, using matched image splits to distinguish noise removal from excessive smoothing."
+      ]
+    }
+  ]
+}

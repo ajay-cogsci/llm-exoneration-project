@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Text Preprocessing Components for Support Request Classification",
+      "bullets": [
+        "Implemented supervisor-assigned text normalization and label mapping components for a support request classification pipeline using predefined preprocessing rules.",
+        "Checked processed examples against annotation guidelines and documented tokenization inconsistencies for supervisor review before integration into the shared pipeline."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Order Processing and Inventory Record Support",
+      "bullets": [
+        "Reviewed incoming order forms for missing information, maintained filing records, and routed incomplete requests to the appropriate staff for clarification.",
+        "Checked delivery paperwork against inventory logs, recorded discrepancies, and coordinated routine follow-up with receiving staff to keep operational records current."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "TF-IDF Baseline for Review Sentiment Classification",
+      "bullets": [
+        "Implemented a baseline sentiment classifier using TF-IDF features and logistic regression, fitting vocabulary and feature weights exclusively on training reviews.",
+        "Evaluated held-out predictions with macro F score and a confusion matrix, then inspected misclassified reviews for negation and mixed sentiment."
+      ]
+    }
+  ]
+}

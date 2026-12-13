@@ -1,0 +1,33 @@
+Applicant PHDv4-789-01114
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.34/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-10 to 2026-11 | 10 hours/week
+Regularized Logistic Regression Under Class Imbalance
+Contribution: assigned implementation tasks.
+- Implemented assigned class weighting configurations for logistic regression using scikit-learn, following an existing evaluation protocol for imbalanced classification.
+- Checked stratified data splits and summarized precision, recall, and calibration curves across prescribed regularization settings for group review.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2026-04 to 2026-10 | 10 hours/week
+Inventory Records and Order Coordination
+- Updated inventory records from receiving documents, checked delivery contents against packing slips, and flagged discrepancies for supervisor review.
+- Organized order paperwork, tracked pending fulfillment requests, and coordinated routine status updates between storage staff and the operations supervisor.
+
+TECHNICAL PROJECTS
+Baseline Regression for Residential Energy Demand | technical course project, 2025
+- Implemented linear and ridge regression baselines for residential energy demand, using standardized weather and occupancy features in scikit-learn pipelines.
+- Selected regularization settings through cross-validation on training data and inspected held-out residuals for systematic errors across temperature ranges.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

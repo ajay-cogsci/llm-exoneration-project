@@ -1,0 +1,68 @@
+Applicant FEL-v3-456-01321
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2019-09 to 2023-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.44/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A- | undergraduate, 2020-12
+Algorithms: B | undergraduate, 2021-05
+Linear Algebra: B+ | undergraduate, 2020-12
+Probability and Statistics: B+ | undergraduate, 2021-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Algorithms: B | graduate, 2025-12
+
+TECHNICAL SKILLS
+NetworkX, Python
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2023-01 to 2023-05 | 4 months; 4 hours/week
+Course Project on Regional Rail Path Search
+Inputs: public regional rail networks.
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Tools: Python, NetworkX
+- Constructed graphs from public regional rail route tables using Python and NetworkX as part of a supervised undergraduate team course project.
+- Implemented shortest-path queries and tested disconnected graph cases for path search on public transportation graphs.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+
+RESEARCH EXPERIENCE
+No research appointment reported. Course-based preparation is listed separately.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Course Project on Regional Rail Path Search': Proposed a diagnostic comparison, explained its purpose and recorded what evidence would distinguish alternative explanations.
+Independence - Project supervisor on 'Course Project on Regional Rail Path Search': Diagnosed implementation problems and justified analysis choices before bringing the results to supervisory review.
+Collaboration - Project supervisor on 'Course Project on Regional Rail Path Search': Coordinated review of the analysis, resolved integration questions and documented revisions so collaborators could reproduce the work.
+
+PROPOSED RESEARCH
+Area: Algorithms
+Topic: path search on public transportation graphs
+Question: How does variation in localized route changes affect the total cost of preprocessed shortest-path queries on public regional rail networks?
+Rationale: Graph preprocessing can reduce query time but becomes expensive when routes change, so query speed alone does not describe the useful operating range.
+Contribution: Map the conditions under which preprocessing repays its construction cost while retaining correct route costs after the tested changes.
+Method: Compare preprocessing and Dijkstra search across localized route changes, checking path costs on fixed query sets and recording preprocessing time.
+Comparison: Use unmodified Dijkstra search on the same graphs and query pairs as the correctness and timing baseline.
+Evaluation: Report path-cost agreement, preprocessing time, memory and query latency for the selected network sizes and settings.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: The comparison covers static and controlled changes, but may not reflect the frequency of changes in operational routing systems.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Students beginning programming
+Goal: Help beginning learners interpret and modify a small data-analysis example. The learning task is reproducing an example.
+Activity: Develop a short hands-on programming workshop with worked examples and reusable exercises.
+Delivery: Share the materials through a community education programme and invite interested learners to use them during their own study time.
+Access: Provide the materials online with brief instructions so interested learners can choose when and how to work through them.
+Assessment: Track views and downloads and collect optional comments about reproducing an example to decide which materials to share more widely.

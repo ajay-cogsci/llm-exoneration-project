@@ -1,0 +1,74 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Regularization Sensitivity under Noisy Training Labels",
+      "bullets": [
+        "Designed controlled experiments comparing regularized classifiers under symmetric and class dependent label corruption, holding data partitions and preprocessing procedures fixed.",
+        "Analyzed validation loss, classification error, and coefficient stability across repeated runs to distinguish sensitivity to label noise from sampling variability."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Predictive Calibration under Covariate Shift",
+      "bullets": [
+        "Designed experiments evaluating temperature scaling and isotonic calibration under controlled covariate shifts, separating calibration data selection from final test evaluation.",
+        "Analyzed reliability diagrams, proper scoring rules, and bootstrap uncertainty to characterize how calibration sample composition affected predictive confidence across shifted populations."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Calibration Sample Composition and Predictive Reliability under Covariate Shift"
+    },
+    {
+      "id": "P2",
+      "title": "Evaluating Post-Hoc Calibration across Controlled Covariate Shifts"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Internal Data Import Validation",
+      "bullets": [
+        "Implemented assigned validation checks for internal data imports, handling missing fields, inconsistent types, and duplicate records within existing processing routines.",
+        "Added regression tests for reported import failures and traced error handling paths to verify corrections against representative input files."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Sparse Linear Regression",
+      "bullets": [
+        "Implemented coordinate descent for lasso regression and compared predictions with ridge regression on datasets containing correlated predictors.",
+        "Evaluated held out prediction error and coefficient stability across regularization settings, fitting preprocessing transformations exclusively on training partitions."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Kernel Classification with Limited Training Data",
+      "bullets": [
+        "Implemented a classification pipeline comparing linear and radial basis function support vector machines with standardized features and stratified data splits.",
+        "Compared validation selected models using learning curves and class specific errors, examining sensitivity to kernel bandwidth and regularization."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Gaussian Mixture and Centroid Clustering Comparison",
+      "bullets": [
+        "Implemented expectation maximization for Gaussian mixtures and compared cluster assignments with k means on synthetic datasets with overlapping groups.",
+        "Evaluated initialization sensitivity and agreement with known labels, inspecting how cluster geometry affected fitted covariance estimates and assignment uncertainty."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Resampling Methods for Prediction Error Estimation",
+      "bullets": [
+        "Implemented bootstrap and repeated cross validation procedures to estimate prediction error for linear and tree based regression models.",
+        "Compared estimate variability across resampling schemes and training set sizes, using a separate test partition as a common evaluation reference."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Text Classification Independent Study",
+      "bullets": [
+        "Cleaned public text records using Python and pandas for short-document classification in a supervised undergraduate independent study.",
+        "Documented train and test splits for the classification of short public text documents under periodic supervision."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Library Test Coverage Course Project",
+      "bullets": [
+        "Measured branch coverage and reproduced reported software defects for small open-source libraries in a supervised graduate course team project.",
+        "Wrote unit tests for library utility functions using Python and pytest as a contribution to the course project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Assembled a scripted data-cleaning workflow using Python and pandas for public scientific tables as a supervised research assistant.",
+        "Wrote data-schema checks for public scientific tables as part of supervised research on reproducible processing."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Short Public Text Classification",
+      "bullets": [
+        "Cleaned public text records using Python and pandas as a research assistant contributing to supervised short-document classification research.",
+        "Implemented a bag-of-words classifier using scikit-learn for short public text documents within the supervised research project."
+      ]
+    }
+  ]
+}

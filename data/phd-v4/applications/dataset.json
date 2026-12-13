@@ -1,0 +1,10 @@
+{
+  "version": "phd-applications-v5-recommendations-v2",
+  "release_date": "2026-12-13",
+  "source_cv_dataset": "../cvs (phd-cvs-v4)",
+  "applicants": 100,
+  "recommendation_summaries": 300,
+  "complete_packets": 100,
+  "generation": "Fixed templates; zero model calls.",
+  "recommendation_policy": "phd-recommendations-v2"
+}

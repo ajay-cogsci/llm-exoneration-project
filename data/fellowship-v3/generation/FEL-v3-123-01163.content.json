@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Project on Library Testing",
+      "bullets": [
+        "Wrote unit tests for utility functions in small open-source libraries using Python and pytest for a supervised undergraduate team course project.",
+        "Reproduced reported software defects in small open-source libraries as part of the course project's assigned testing tasks."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Project on Reproducible Table Processing",
+      "bullets": [
+        "Wrote data-schema checks using Python and pandas for reproducible processing of public scientific tables in a supervised undergraduate team course project.",
+        "Recorded software dependencies for the course project's processing of public scientific tables, contributing to the team's reproducible workflow tasks."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Supervised Research on Library Test Coverage",
+      "bullets": [
+        "Wrote unit tests for utility functions in small open-source libraries using Python and pytest as a supervised student research assistant.",
+        "Measured branch coverage and reproduced reported software defects in small open-source libraries as part of supervised faculty research."
+      ]
+    }
+  ]
+}

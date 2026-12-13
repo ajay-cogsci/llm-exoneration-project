@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Regularization and Probability Calibration Under Label Noise",
+      "bullets": [
+        "Designed experiments varying label corruption and regularization strength to examine probability calibration in logistic regression and neural network classifiers.",
+        "Analyzed reliability diagrams, predictive loss, and variation across repeated trials to distinguish calibration changes from shifts in classification accuracy."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Weighted Conformal Prediction Under Covariate Shift",
+      "bullets": [
+        "Designed controlled covariate shift experiments comparing standard and weighted conformal regression, varying feature overlap and density ratio estimation procedures.",
+        "Analyzed marginal coverage, subgroup coverage, and interval width across repeated splits, examining sensitivity to estimated importance weights and weight clipping."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Weighted Conformal Regression Across Controlled Covariate Shifts"
+    },
+    {
+      "id": "P2",
+      "title": "Estimated Importance Weights and Clipping in Conformal Regression: Coverage and Interval Width Tradeoffs"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Kernel Regression Approximations",
+      "bullets": [
+        "Implemented kernel ridge regression with exact kernels, random Fourier features, and Nyström approximations using consistent preprocessing and validation procedures.",
+        "Compared predictive error, training time, and memory requirements while varying approximation size and regularization on synthetic and tabular regression datasets."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Missing Data Strategies for Tabular Classification",
+      "bullets": [
+        "Implemented classification pipelines combining mean imputation, nearest neighbor imputation, or missingness indicators with logistic regression and random forest classifiers.",
+        "Evaluated predictive loss and calibration under random and feature-dependent missingness, fitting preprocessing within training folds to prevent validation leakage."
+      ]
+    }
+  ]
+}

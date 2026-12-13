@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Query Performance on Public Tables",
+      "bullets": [
+        "Compared indexed and unindexed queries on public municipal service tables in a supervised undergraduate independent study.",
+        "Wrote aggregation and join queries using SQL and SQLite, and documented query plans for the query performance comparison."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Public Text Classification Course Project",
+      "bullets": [
+        "Cleaned public question-category text records using Python and pandas as a contribution to a supervised graduate course team project.",
+        "Documented training and test splits for the team's classification work on short public text documents."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Static Checks for Programming Exercises",
+      "bullets": [
+        "Implemented syntax-tree traversal in Python for static checks on small programming exercises under faculty research supervision.",
+        "Wrote checks for selected code patterns in public file-processing example programs as a student research assistant."
+      ]
+    }
+  ]
+}

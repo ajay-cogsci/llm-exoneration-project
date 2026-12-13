@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Classification Baselines for Tabular Data with Missing Values",
+      "bullets": [
+        "Prepared tabular datasets by checking feature types, documenting missingness patterns, and fitting imputation procedures exclusively on training partitions.",
+        "Implemented logistic regression and random forest baselines under prescribed evaluation settings, comparing discrimination and calibration across missingness conditions."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Regression Baselines under Temporal Distribution Shift",
+      "bullets": [
+        "Organized timestamped observations into chronological training and evaluation partitions, checking duplicate records and excluding features unavailable at prediction time.",
+        "Implemented ridge regression and gradient boosting baselines using specified configurations, summarizing prediction errors across time periods and target ranges."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Maintenance of Batch Data Validation Components",
+      "bullets": [
+        "Maintained Python validation routines for incoming tabular files, checking required columns, field types, and duplicate identifiers before downstream processing.",
+        "Added regression tests for reported parsing defects and updated error messages to distinguish malformed records from unsupported input formats."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Baseline Comparison for Imbalanced Binary Classification",
+      "bullets": [
+        "Implemented logistic regression and decision tree classifiers with stratified data splits and training-only preprocessing for an imbalanced tabular dataset.",
+        "Compared precision-recall curves and confusion matrices across classification thresholds, documenting how threshold selection affected minority-class detection and false positives."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Regularized Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented ordinary least squares, ridge, and lasso baselines on synthetic datasets with correlated predictors using NumPy and scikit-learn.",
+        "Selected regularization parameters through cross-validation and examined coefficient stability and held-out prediction error under alternative predictor correlation settings."
+      ]
+    }
+  ]
+}

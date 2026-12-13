@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Preprocessing Components for Support Ticket Classification",
+      "bullets": [
+        "Implemented supervisor-assigned text normalization and label mapping components for a support ticket classification pipeline, following existing preprocessing specifications.",
+        "Checked processed examples for empty text, duplicate records, and inconsistent labels, documenting discrepancies for supervisor review before baseline evaluation."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory Records and Delivery Coordination",
+      "bullets": [
+        "Maintained inventory logs and reconciled incoming delivery paperwork with purchase records, referring missing items and discrepancies to the responsible staff.",
+        "Prepared routine order documentation, organized filing records, and coordinated delivery schedules with internal teams to support daily operations."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "TF-IDF Baseline for Movie Review Sentiment Classification",
+      "bullets": [
+        "Implemented a baseline sentiment classifier using TF-IDF features and logistic regression, fitting text transformations exclusively on the training split.",
+        "Evaluated predictions using precision, recall, and a confusion matrix, then inspected misclassified reviews for negation and mixed sentiment."
+      ]
+    }
+  ]
+}

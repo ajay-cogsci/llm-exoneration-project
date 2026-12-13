@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Classification Capstone",
+      "bullets": [
+        "Trained a compact image classifier using Python and PyTorch for a supervised undergraduate team capstone on small-image classification under input changes.",
+        "Summarized classification errors on public texture image collections as part of the assigned capstone contribution."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Walking-Route Graph Search Course Project",
+      "bullets": [
+        "Constructed graphs from public walking-route tables using Python and NetworkX within a supervised graduate course team project.",
+        "Implemented shortest-path queries and compared search times on sampled graphs as assigned contributions to the course project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Regional Rail Graph Search Assistance",
+      "bullets": [
+        "Constructed graphs from public regional rail route tables using Python and NetworkX as a supervised student research assistant.",
+        "Implemented shortest-path queries and compared search times on sampled regional rail graphs within supervised faculty research."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Urban Bus Graph Search Assistance",
+      "bullets": [
+        "Constructed graphs from public urban bus route tables using Python and NetworkX as a supervised student research assistant.",
+        "Implemented shortest-path queries and compared search times on sampled urban bus graphs within supervised faculty research."
+      ]
+    }
+  ]
+}

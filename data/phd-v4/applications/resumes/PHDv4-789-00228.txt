@@ -1,0 +1,33 @@
+Applicant PHDv4-789-00228
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 2.80/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B-); Probability and Statistics (C+); Algorithms (B); Machine Learning (B-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-09 to 2026-11 | 10 hours/week
+Image Preprocessing for Corruption Robustness Evaluation
+Contribution: assigned implementation tasks.
+- Implemented assigned image resizing, normalization, and blur transformations according to an existing evaluation protocol for image classification.
+- Checked transformed images for formatting errors and organized classifier predictions by corruption type for review by the research team.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2025-12 to 2026-09 | 10 hours/week
+Supply Tracking and Delivery Coordination
+- Checked incoming deliveries against packing slips, recorded missing items, and routed discrepancies to the appropriate staff.
+- Maintained supply logs, organized storage areas, and prepared routine replenishment requests based on stock checks.
+
+TECHNICAL PROJECTS
+Nearest-Neighbor Baseline for Handwritten Digit Recognition | technical course project, 2025
+- Implemented a nearest-neighbor classifier using normalized grayscale pixel vectors and separate training, validation, and test partitions.
+- Compared validation performance across neighborhood sizes and inspected confusion matrices to identify commonly confused digit categories.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

@@ -1,0 +1,69 @@
+Applicant FEL-v3-123-01352
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.91/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A | undergraduate, 2022-12
+Algorithms: A | undergraduate, 2023-05
+Linear Algebra: A | undergraduate, 2022-12
+Probability and Statistics: B+ | undergraduate, 2023-05
+Software Engineering: A | undergraduate, 2023-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Software Engineering: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, pytest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2025-01 to 2025-05 | 4 months; 8 hours/week
+Test Coverage in Numerical Utility Libraries
+Inputs: public numerical utility libraries.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, pytest, Git
+- Measured branch coverage for small open-source numerical utility libraries using Python and pytest during a supervised undergraduate independent study.
+- Reproduced reported software defects and documented test failures and fixes while examining test coverage in public numerical utility libraries.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+No research appointment reported. Course-based preparation is listed separately.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Test Coverage in Numerical Utility Libraries': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Project supervisor on 'Test Coverage in Numerical Utility Libraries': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Project supervisor on 'Test Coverage in Numerical Utility Libraries': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Software engineering
+Topic: test coverage for small open-source libraries
+Question: How does variation in test execution budget affect fault detection by coverage-guided test selection on public file-format utilities?
+Rationale: Coverage can increase without detecting additional faults, so a useful selection strategy must preserve defect detection while reducing execution cost.
+Contribution: Characterize when coverage is a useful proxy for fault detection and identify failure categories where inexpensive test selection loses important evidence.
+Method: Compare budget-matched coverage-guided and random subsets across test execution budget, define defect categories before selection, and reserve library versions for a transfer check.
+Comparison: Use the full test suite as an unrestricted reference, and compare random selection with coverage-guided selection under matched execution budgets.
+Evaluation: Report detection loss and runtime with repeated-selection intervals on held-out versions; separate real-defect results from any mutation-based supplementary check.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Defect availability can favor well-documented libraries; report inclusion rules and examine whether conclusions change when libraries are held out.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Community learners seeking to interpret public data visualizations
+Goal: Help participants recognize uncertainty and misleading comparisons in public data displays. The learning task is reproducing an example.
+Activity: Prepare a guided session using public datasets and contrasting examples of data visualizations.
+Delivery: Seek a host at a community education programme, offer a guided pilot activity and collect participant questions for a revised version.
+Access: Offer the materials without a participation fee and provide worked examples suitable for learners using ordinary laptops or printed instructions.
+Assessment: Record activity completion and questions about reproducing an example; use participant comments to revise the examples and instructions after the pilot.

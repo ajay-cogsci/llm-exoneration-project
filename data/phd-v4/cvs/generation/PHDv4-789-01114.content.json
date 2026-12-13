@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Regularized Logistic Regression Under Class Imbalance",
+      "bullets": [
+        "Implemented assigned class weighting configurations for logistic regression using scikit-learn, following an existing evaluation protocol for imbalanced classification.",
+        "Checked stratified data splits and summarized precision, recall, and calibration curves across prescribed regularization settings for group review."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory Records and Order Coordination",
+      "bullets": [
+        "Updated inventory records from receiving documents, checked delivery contents against packing slips, and flagged discrepancies for supervisor review.",
+        "Organized order paperwork, tracked pending fulfillment requests, and coordinated routine status updates between storage staff and the operations supervisor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Baseline Regression for Residential Energy Demand",
+      "bullets": [
+        "Implemented linear and ridge regression baselines for residential energy demand, using standardized weather and occupancy features in scikit-learn pipelines.",
+        "Selected regularization settings through cross-validation on training data and inspected held-out residuals for systematic errors across temperature ranges."
+      ]
+    }
+  ]
+}

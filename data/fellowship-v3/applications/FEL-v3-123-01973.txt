@@ -1,0 +1,86 @@
+Applicant FEL-v3-123-01973
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2020-09 to 2025-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-08 to 2030-08 (enrolled; expected completion)
+Undergraduate GPA: 3.57/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B | undergraduate, 2021-12
+Algorithms: A | undergraduate, 2022-05
+Linear Algebra: A- | undergraduate, 2021-12
+Probability and Statistics: B+ | undergraduate, 2022-05
+Introduction to Machine Learning: A | undergraduate, 2023-05
+Graduate Research Methods: A | graduate, 2025-12
+Advanced Computer Vision: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+NetworkX, NumPy, PyTorch, Python
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2025-02 to 2025-05 | 3 months; 8 hours/week
+Small-Image Classification Course Project
+Inputs: public small-object image collections.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, PyTorch, NumPy
+- Loaded public small-image datasets from small-object image collections for a supervised individual undergraduate course project.
+- Applied simple input transformations and summarized classification errors using Python, PyTorch, and NumPy for small-image classification under input changes.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+Graduate course project, Fictional University B | 2025-09 to 2025-12 | 3 months; 4 hours/week
+Transportation Graph Path Search Course Project
+Inputs: public walking-route networks.
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Tools: Python, NetworkX
+- Constructed graphs from public walking-route tables as my contribution to a supervised graduate course team project.
+- Implemented shortest-path queries using Python and NetworkX for path search on public transportation graphs.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 12 hours/week
+Small-Image Classification Research Assistance
+Inputs: public natural-scene image collections.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, PyTorch, NumPy
+- Applied simple input transformations to public natural-scene images as a student assistant in supervised faculty research.
+- Summarized classification errors for small-image classification under input changes using Python, PyTorch, and NumPy.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+Departmental undergraduate academic commendation | 2025-05
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Small-Image Classification Research Assistance': Worked on the assigned question; the supervisor proposed the next diagnostic step.
+Independence - Research supervisor on 'Small-Image Classification Research Assistance': Used step-by-step supervisory guidance to diagnose implementation errors and organize the analysis.
+Collaboration - Research supervisor on 'Small-Image Classification Research Assistance': Shared working files for review; collaborators requested additional explanation before they could use the contribution.
+
+PROPOSED RESEARCH
+Area: Computer vision
+Topic: small-image classification under input changes
+Question: How does variation in blur intensity affect the benefit and cost of training augmentation on public handwritten-symbol image collections?
+Rationale: An augmentation can improve transformed-image accuracy while harming unchanged images, making aggregate accuracy an incomplete guide to robustness.
+Contribution: Map where an augmentation improves transformed-image performance without unacceptable loss on unchanged inputs, including settings where the tradeoff reverses.
+Method: Vary blur intensity under matched budgets and repeated training seeds, reserve transformation intensities for evaluation, and separate tuning images from the final test set.
+Comparison: Compare with an unaugmented classifier and a fixed combined-augmentation baseline using the same train and test split.
+Evaluation: Report paired accuracy differences and repeated-seed intervals for unchanged and held-out transformations; examine whether improvements persist beyond the tuning intensities.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Artificial transformations approximate only some imaging changes; distinguish tested perturbation tolerance from claims about deployment conditions or general visual robustness.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2025-03 | 4 hours | prepared public-data plots for a student outreach session. Prepared a single activity resource and shared it with the organizing group.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Community learners seeking to interpret public data visualizations
+Goal: Help participants recognize uncertainty and misleading comparisons in public data displays. The learning task is interpreting an example.
+Activity: Prepare a guided session using public datasets and contrasting examples of data visualizations.
+Delivery: Arrange a guided pilot session with a student-led computing club and note participant questions to inform a revised version.
+Access: Keep participation free and provide worked examples that run on ordinary laptops or can be followed from printed instructions.
+Assessment: Note which participants complete the activity and their questions about interpreting an example; revise the examples and instructions using their comments after the pilot.

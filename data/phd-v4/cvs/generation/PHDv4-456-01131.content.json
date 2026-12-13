@@ -1,0 +1,81 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Prediction Interval Calibration with Incomplete Covariates",
+      "bullets": [
+        "Formulated the question of how missingness patterns affect regression interval coverage and led development of a pattern-aware residual calibration method.",
+        "Evaluated pooled and pattern-specific calibration under simulated missingness mechanisms, examining coverage disparities and interval width across observed covariate patterns."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Regularized Class Prior Estimation under Label Shift",
+      "bullets": [
+        "Posed the question of how uncertain confusion matrix estimates affect label shift correction and led development of a regularized class prior estimator.",
+        "Compared corrected probability estimates across controlled class prevalence shifts, assessing sensitivity to calibration sample size and violations of class-conditional stability."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Density Ratio Uncertainty in Conformal Prediction under Covariate Shift",
+      "bullets": [
+        "Formulated the question of how estimated density ratios affect conformal coverage and led development of stabilized weighting procedures for shifted regression data.",
+        "Investigated weight clipping, cross-fitting, and overlap diagnostics through controlled simulations and benchmark comparisons, documenting coverage behavior and interval efficiency under distribution shift."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Sensitivity of Weighted Conformal Prediction to Density Ratio Estimation Error"
+    },
+    {
+      "id": "P2",
+      "title": "Cross-Fitted Density Ratios for Conformal Regression under Covariate Shift"
+    },
+    {
+      "id": "P3",
+      "title": "Clipped Importance Weights in Conformal Regression: Coverage and Interval Width"
+    },
+    {
+      "id": "P4",
+      "title": "Diagnosing Covariate Overlap for Weighted Conformal Prediction"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Kernel Regression under Heterogeneous Noise",
+      "bullets": [
+        "Implemented kernel ridge regression and local polynomial regression, selecting regularization and bandwidth parameters using validation data with consistent preprocessing.",
+        "Compared prediction error and residual patterns across nonlinear regression datasets, examining sensitivity to feature scaling and input-dependent noise."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Gaussian Mixture Estimation with Incomplete Observations",
+      "bullets": [
+        "Implemented expectation maximization for Gaussian mixtures with missing features, using conditional moments to update component means and covariance estimates.",
+        "Compared fitted mixtures against mean-imputation baselines under simulated missingness, tracking held-out likelihood, convergence behavior, and sensitivity to initialization."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Comparative Evaluation of Probability Calibration Methods",
+      "bullets": [
+        "Implemented temperature scaling, sigmoid calibration, and isotonic regression for classifier outputs, maintaining separate model training, calibration, and evaluation partitions.",
+        "Compared log loss, Brier scores, and reliability diagrams across calibration methods, examining sensitivity to class imbalance and calibration sample availability."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Sparse Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented coordinate descent for lasso and elastic net regression, checking optimization convergence against reference implementations on standardized synthetic datasets.",
+        "Compared predictive error and variable selection stability across correlated feature designs, using repeated data splits and validation-based penalty selection."
+      ]
+    }
+  ]
+}

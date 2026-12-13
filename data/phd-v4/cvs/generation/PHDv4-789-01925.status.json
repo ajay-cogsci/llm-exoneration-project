@@ -1,0 +1,12 @@
+{
+  "profile_id": "PHDv4-789-01925",
+  "facts_hash": "839ca361c0e42932bea8a220043f9388f0e3864f68fc586afb9a369bfc38ba6e",
+  "status": "ready_for_human_review",
+  "issues": [],
+  "model": "openai/gpt-6-astra",
+  "review": {
+    "passes": true,
+    "issues": []
+  },
+  "cv_hash": "390574a276a1a98162e3001da80311007604dc57917aa55d5198e6e047e3e6bd"
+}

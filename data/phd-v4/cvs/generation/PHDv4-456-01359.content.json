@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Calibration Evaluation for Probabilistic Classifiers",
+      "bullets": [
+        "Implemented assigned evaluation components for logistic regression and random forest classifiers, computing reliability curves and Brier scores under specified validation protocols.",
+        "Checked preprocessing consistency across training and validation splits, and summarized calibration patterns for group review using prescribed experiment configurations."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Coordination",
+      "bullets": [
+        "Maintained inventory records, checked incoming deliveries against packing lists, and flagged discrepancies for follow-up by the operations team.",
+        "Prepared routine order paperwork, organized storage areas, and coordinated collection schedules with staff to support daily fulfillment activities."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Logistic Regression for Tabular Classification",
+      "bullets": [
+        "Implemented a baseline classification workflow using scikit-learn, combining missing-value imputation, feature standardization, and regularized logistic regression for tabular data.",
+        "Compared validation performance across regularization settings using stratified cross-validation, and inspected confusion matrices to characterize errors relative to a majority-class baseline."
+      ]
+    }
+  ]
+}

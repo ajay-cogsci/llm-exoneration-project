@@ -1,0 +1,46 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Negation Sensitivity in Sentiment Classification",
+      "bullets": [
+        "Designed experiments under supervisor guidance comparing lexical and contextual sentiment classifiers on negated statements, with controls for sentence length and polarity distribution.",
+        "Implemented evaluation pipelines and analyzed prediction changes across paired examples to distinguish negation handling errors from sensitivity to unrelated wording changes."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Negation Sensitivity in Sentiment Classifiers with Controlled Sentence Pairs"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Document Processing and Search Maintenance",
+      "bullets": [
+        "Implemented document validation and text normalization routines for an internal search service, following existing specifications for accepted formats and error handling.",
+        "Added regression tests for ingestion failures and corrected indexing defects identified through application logs and reproducible examples supplied by support staff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Lexical and Semantic Retrieval for Question Matching",
+      "bullets": [
+        "Implemented term weighting and sentence embedding baselines for retrieving related questions, using a shared preprocessing pipeline and consistent candidate collections.",
+        "Compared retrieval rankings against relevance annotations and inspected mismatches involving paraphrases, rare terminology, and queries with substantial vocabulary overlap."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparative Evaluation of Named Entity Taggers",
+      "bullets": [
+        "Implemented a conditional random field tagger and a recurrent neural baseline for named entity recognition using identical training and evaluation splits.",
+        "Compared entity boundary and category errors, examining how capitalization features and pretrained word representations affected predictions for unfamiliar entity mentions."
+      ]
+    }
+  ]
+}

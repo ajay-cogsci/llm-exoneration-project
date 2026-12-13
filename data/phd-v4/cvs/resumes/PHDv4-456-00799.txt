@@ -1,0 +1,37 @@
+Applicant PHDv4-456-00799
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.52/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-11 to 2026-11 | 10 hours/week
+Probability Calibration Under Covariate Shift
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare logistic regression and boosted tree calibration under controlled shifts in tabular feature distributions.
+- Evaluated sigmoid and isotonic calibration using held-out splits, reliability diagrams, and bootstrap uncertainty estimates, documenting sensitivity to calibration sample composition.
+
+PUBLICATIONS
+Evaluating Probability Calibration for Tabular Classifiers Under Controlled Covariate Shift. Regional applied computing conference, 2026-09; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-04 to 2025-09 | 40 hours/week
+Batch Data Validation and Processing
+- Implemented Python validation routines for incoming tabular records, checking required fields, type consistency, and duplicate entries before downstream processing.
+- Maintained batch processing components, added regression tests for malformed inputs, and investigated failures using application logs and reproducible test cases.
+
+TECHNICAL PROJECTS
+Regularized Regression With Correlated Predictors | technical course project, 2025
+- Implemented ridge, lasso, and elastic net regression comparisons using standardized features and cross-validation for selecting regularization settings.
+- Compared prediction error and coefficient stability across resampled datasets, examining how correlated predictors affected variable selection and shrinkage.
+Missing-Data Imputation for Tabular Classification | technical course project, 2025
+- Implemented preprocessing pipelines comparing median and nearest-neighbor imputation before logistic regression, fitting all transformations within training folds.
+- Evaluated classification performance under random and feature-dependent missingness, examining sensitivity to missingness indicators and the choice of imputation method.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

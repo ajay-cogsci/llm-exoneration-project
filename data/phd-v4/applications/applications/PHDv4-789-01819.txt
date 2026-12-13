@@ -1,0 +1,69 @@
+Applicant PHDv4-789-01819
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.91/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Conformal Prediction Under Covariate Shift
+Contribution: experiment design and analysis of results.
+- Designed controlled covariate shift experiments comparing standard and importance-weighted conformal prediction while holding regression models and calibration sample sizes fixed.
+- Analyzed empirical coverage and interval width across shifted feature distributions, examining sensitivity to density ratio estimation and calibration sample composition.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Missing Data Mechanisms and Predictive Uncertainty
+Contribution: designed experiments and analyzed results.
+- Designed experiments comparing imputation strategies under random and feature-dependent missingness, using matched data splits to isolate effects on classification performance.
+- Analyzed discrimination and probability calibration across missingness patterns, distinguishing variation attributable to imputation choices from variation across training samples.
+Research assistant, University Research Group | 2024-06 to 2026-05 | 10 hours/week
+Probability Calibration for Imbalanced Classification
+Contribution: designed experiments and analyzed results.
+- Designed experiments evaluating sigmoid and isotonic calibration under class imbalance, separating model fitting, calibration, and evaluation data to prevent leakage.
+- Analyzed Brier scores, reliability diagrams, and subgroup calibration across class prevalence settings, using bootstrap resampling to characterize uncertainty in observed differences.
+
+PUBLICATIONS
+Evaluating Probability Calibration Across Class Prevalence Settings in Imbalanced Classification. Regional applied computing conference, 2026-06; published; author position 4.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Regularized Regression with Correlated Predictors | technical course project, 2025
+- Implemented ridge and lasso regression workflows with standardized predictors and nested cross-validation to compare regularization choices without test set leakage.
+- Compared prediction error and coefficient stability on synthetic datasets with correlated features, examining sensitivity to noise and regularization strength.
+Kernel Density Estimation for Anomaly Detection | technical course project, 2025
+- Implemented Gaussian kernel density estimation and Gaussian mixture baselines, selecting bandwidths and mixture complexity using held-out likelihood.
+- Compared anomaly rankings on synthetic datasets with varying distribution shapes, examining sensitivity to density estimation choices and anomaly detection thresholds.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-01819
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer supervised the applicant as Research assistant at University Research Group from 2024-06 to 2026-05 (23 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation. As a specific example of the applicant's work, the writer cites this recorded activity: Analyzed Brier scores, reliability diagrams, and subgroup calibration across class prevalence settings, using bootstrap resampling to characterize uncertainty in observed differences.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is A. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Linear Algebra.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, Regularized Regression with Correlated Predictors (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as at the typical level.

@@ -1,0 +1,74 @@
+Applicant PHDv4-123-00811
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.72/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Evidence Ordering Effects in Retrieval-Augmented Question Answering
+Contribution: designing experiments and analyzing their results.
+- Designed controlled experiments varying retrieved passage order and distractor relevance to examine answer sensitivity under fixed retrieval and generation settings.
+- Analyzed answer correctness and citation support across question categories, separating retrieval failures from unsupported generation through structured error review.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Cross-Domain Robustness of Negation-Sensitive Sentiment Classification
+Contribution: designing experiments and analyzing their results.
+- Designed comparisons of lexical and transformer classifiers across review domains, controlling training splits and testing performance on negation-focused examples.
+- Analyzed prediction changes under meaning-preserving paraphrases, grouping errors by negation scope, contrastive clauses, and domain-specific sentiment vocabulary.
+Research assistant, University Research Group | 2025-01 to 2026-05 | 10 hours/week
+Confidence Calibration for Imbalanced Intent Classification
+Contribution: designed experiments and analyzed results.
+- Designed experiments comparing temperature scaling and uncalibrated intent classifiers under class imbalance, using held-out validation data for calibration.
+- Analyzed reliability diagrams, classwise calibration errors, and selective prediction behavior to characterize confidence failures affecting infrequent and confusable intents.
+
+PUBLICATIONS
+Classwise Confidence Calibration and Selective Prediction in Imbalanced Intent Classification. Regional applied computing conference, 2026-02; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-04 to 2025-01 | 10 hours/week
+Text Processing Service Maintenance
+- Implemented input validation and text normalization routines for document processing endpoints, handling malformed requests and inconsistent character encodings.
+- Added regression tests for parsing failures and updated error handling to preserve diagnostic information during document ingestion.
+
+TECHNICAL PROJECTS
+Lexical and Dense Retrieval for Passage Search | technical course project, 2025
+- Implemented lexical retrieval and pretrained sentence embedding baselines over a shared passage collection, using consistent query preprocessing and relevance labels.
+- Compared ranking quality across short and descriptive queries, examining failures involving vocabulary mismatch, ambiguous entities, and semantically related distractors.
+Sequence Labeling Approaches to Named Entity Recognition | technical course project, 2025
+- Implemented conditional random field and transformer token classification baselines, aligning tokenization and entity labels for comparable training and evaluation.
+- Compared entity-level precision and recall, inspecting boundary errors and performance differences between frequent entity types and sparsely represented categories.
+Extractive Summarization with Graph Ranking and Centroid Scoring | technical course project, 2025
+- Implemented graph-based sentence ranking and centroid similarity baselines for extractive summarization, applying shared sentence segmentation and summary length constraints.
+- Compared reference overlap and sentence redundancy, reviewing summaries for missing central claims and sensitivity to document length.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-123-00811
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer supervised the applicant as Research assistant at University Research Group from 2025-01 to 2026-05 (16 months). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as above the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Designed experiments comparing temperature scaling and uncalibrated intent classifiers under class imbalance, using held-out validation data for calibration.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Machine Learning, for which the recorded grade is A. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Machine Learning. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Machine Learning as at the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, Lexical and Dense Retrieval for Passage Search (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work.

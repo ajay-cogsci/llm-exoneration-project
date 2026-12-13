@@ -1,0 +1,74 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Uncertainty-Aware Dialogue State Tracking under Schema Shift",
+      "bullets": [
+        "Formulated the question of how changing slot descriptions affects dialogue state tracking, distinguishing schema mismatch from ambiguity in user utterances.",
+        "Led development of description-conditioned slot representations with uncertainty-based clarification, designing held-out schema evaluations and ablations of description wording and dialogue context."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Evidence Attribution and Selective Answering for Retrieval-Augmented Question Answering",
+      "bullets": [
+        "Posed the question of when retrieved passages justify generated answers, leading development of evidence attribution objectives and calibrated abstention mechanisms.",
+        "Designed evaluations spanning distracting passages, conflicting evidence, and domain shifts; directed ablations linking passage attribution, answer support, and selective prediction behavior."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Passage Attribution Objectives for Evidence-Supported Question Answering"
+    },
+    {
+      "id": "P2",
+      "title": "Distracting and Conflicting Evidence in Retrieval-Augmented Question Answering"
+    },
+    {
+      "id": "P3",
+      "title": "Calibrating Abstention with Evidence Attribution in Retrieval-Augmented Question Answering"
+    },
+    {
+      "id": "P4",
+      "title": "Selective Question Answering under Retrieval Domain Shift"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Customer Support Text Processing and Search",
+      "bullets": [
+        "Implemented ticket text normalization, duplicate detection, and search indexing within an existing support platform, following established interface specifications and review procedures.",
+        "Maintained ingestion validation and regression tests, investigated malformed records and search failures, and coordinated fixes with application maintainers."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparing Sparse and Dense Retrieval for Document Search",
+      "bullets": [
+        "Implemented probabilistic sparse retrieval and pretrained sentence embedding retrieval over a shared document collection, standardizing tokenization, query preparation, and relevance evaluation.",
+        "Compared retrieval rankings and query latency, examining errors involving rare terminology, paraphrases, and queries requiring evidence distributed across passages."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling Approaches to Named Entity Recognition",
+      "bullets": [
+        "Implemented conditional random field and bidirectional recurrent tagging baselines, using consistent entity labels, data partitions, and token alignment procedures.",
+        "Compared span-level precision and recall, inspected boundary and entity-type errors, and evaluated sensitivity to capitalization and previously unseen entity mentions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Negation Sensitivity in Sentiment Classification",
+      "bullets": [
+        "Implemented linear bag-of-words and convolutional sentiment classifiers, keeping preprocessing and evaluation partitions consistent across model comparisons.",
+        "Evaluated predictions on negated phrases and mixed-sentiment examples, comparing classification errors and the effects of including word bigrams."
+      ]
+    }
+  ]
+}

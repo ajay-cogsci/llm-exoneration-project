@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Reproduced summary tables from raw public scientific inputs using Python and pandas within a supervised undergraduate capstone team.",
+        "Recorded software dependencies for the team's reproducible processing of public scientific tables under supervision."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Scientific Table Schema Checks",
+      "bullets": [
+        "Wrote data-schema checks for public scientific tables using Python and pandas in a supervised graduate course team project.",
+        "Reproduced summary tables from raw inputs as part of the course project's public scientific table processing tasks."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Static Checks for Programming Exercises",
+      "bullets": [
+        "Implemented syntax-tree traversal using Python and abstract syntax trees for static checks of small programming exercises as a supervised research assistant.",
+        "Wrote checks for selected code patterns and documented false-positive cases within the supervised faculty research."
+      ]
+    }
+  ]
+}

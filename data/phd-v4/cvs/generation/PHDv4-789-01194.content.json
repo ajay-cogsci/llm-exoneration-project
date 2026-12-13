@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Image Preprocessing for Surface Defect Classification",
+      "bullets": [
+        "Implemented assigned image resizing and intensity normalization routines in Python for a surface defect classification pipeline following provided specifications.",
+        "Checked preprocessing outputs against sample images and documented label mismatches and image loading failures for review by the research team."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Processing Support",
+      "bullets": [
+        "Maintained inventory records, checked incoming deliveries against packing lists, and flagged discrepancies for follow-up by the responsible staff.",
+        "Prepared routine order paperwork, organized filing records, and coordinated pickup schedules with staff to support daily operations."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Handwritten Digit Classification with Linear Baselines",
+      "bullets": [
+        "Implemented a logistic regression baseline in scikit-learn using flattened grayscale digit images and pixel scaling within a prescribed classification workflow.",
+        "Evaluated predictions on a held-out split using accuracy and a confusion matrix, then inspected misclassified images for recurring shape ambiguities."
+      ]
+    }
+  ]
+}

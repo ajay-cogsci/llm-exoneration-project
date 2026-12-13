@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Rainfall Time Series Forecasting Capstone",
+      "bullets": [
+        "Aligned public rainfall sensor time series and identified missing observations using Python and pandas for a supervised individual undergraduate capstone.",
+        "Implemented a seasonal baseline for forecasting public rainfall measurements within the supervised capstone project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Regional Rail Path Search Course Project",
+      "bullets": [
+        "Tested disconnected graph cases for path search on public regional rail networks as a contributor to a supervised graduate course team project.",
+        "Compared search times on sampled regional rail graphs using Python and NetworkX within the course project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Walking Route Graph Research Assistance",
+      "bullets": [
+        "Constructed graphs from public walking-route tables using Python and NetworkX as a student research assistant working under faculty supervision.",
+        "Implemented shortest-path queries on public walking-route graphs as part of assigned, supervised transportation graph research."
+      ]
+    }
+  ]
+}

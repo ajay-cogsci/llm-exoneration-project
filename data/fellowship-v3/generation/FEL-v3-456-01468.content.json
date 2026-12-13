@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Unit Testing for Small Open-Source Libraries",
+      "bullets": [
+        "Wrote unit tests for utility functions using Python and pytest in a supervised undergraduate course project on small open-source library test coverage.",
+        "Documented test failures and fixes while using Git in the supervised project on small open-source libraries."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Environmental Time Series Forecasting",
+      "bullets": [
+        "Aligned public sensor time series using Python and pandas in a supervised graduate course project on environmental forecasting.",
+        "Implemented a seasonal baseline and plotted forecast residuals, using scikit-learn as part of the supervised course project."
+      ]
+    }
+  ],
+  "research": []
+}

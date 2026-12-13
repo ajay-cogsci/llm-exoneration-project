@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Classifier Calibration Under Covariate Shift",
+      "bullets": [
+        "Designed experiments under supervisor guidance to compare probability calibration methods across controlled covariate shifts in synthetic and tabular classification datasets.",
+        "Implemented evaluation pipelines measuring calibration error and predictive loss, examining sensitivity to validation sample composition and documenting uncertainty across repeated splits."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Batch Data Validation and Processing",
+      "bullets": [
+        "Implemented Python components for validating incoming records, handling malformed inputs, and transforming accepted data into consistent formats for downstream processing.",
+        "Maintained automated tests for transformation logic and investigated failed processing jobs using logs, reproducing defects and verifying fixes before deployment."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularization for Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented ridge and lasso regression experiments using synthetic datasets with correlated predictors, comparing predictive error against an ordinary least squares baseline.",
+        "Used nested cross validation to select regularization parameters and examined coefficient stability across resampled training sets with standardized preprocessing."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparative Evaluation of Density Estimation Methods",
+      "bullets": [
+        "Implemented kernel density and Gaussian mixture estimation pipelines, comparing held out log likelihood on synthetic distributions with varying modality and dimensionality.",
+        "Evaluated bandwidth and mixture component selection using validation splits, inspecting fitted densities to identify oversmoothing and sensitivity to initialization."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Bootstrap and Conformal Prediction Intervals",
+      "bullets": [
+        "Implemented residual bootstrap and split conformal prediction intervals for regression, comparing empirical coverage and interval width under matched training conditions.",
+        "Examined interval behavior with input dependent noise, using repeated data splits and residual plots to characterize differences in conditional coverage."
+      ]
+    }
+  ]
+}

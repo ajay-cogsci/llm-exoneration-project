@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Transportation Graph Capstone",
+      "bullets": [
+        "Constructed graphs from public urban bus route tables using Python and NetworkX as part of a supervised undergraduate team capstone.",
+        "Tested disconnected graph cases for path search on public transportation graphs within the capstone project's assigned tasks."
+      ]
+    }
+  ],
+  "research": []
+}

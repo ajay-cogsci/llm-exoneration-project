@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Negation Sensitivity in Natural Language Inference",
+      "bullets": [
+        "Designed experiments with supervisor guidance to examine how negation placement affects inference predictions, using controlled sentence edits and matched evaluation subsets.",
+        "Compared lexical and transformer baselines, inspected label consistency after edits, and analyzed prediction changes across negation types and sentence structures."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Processing Support",
+      "bullets": [
+        "Checked incoming deliveries against packing lists, recorded stock discrepancies, and routed damaged or missing items to the appropriate staff for resolution.",
+        "Prepared order paperwork, maintained organized supply storage, and coordinated routine pickup arrangements while keeping daily processing records current."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Sparse and Contextual Representations for Sentiment Classification",
+      "bullets": [
+        "Implemented sentiment classifiers using term frequency weighting with logistic regression and a pretrained transformer, applying consistent preprocessing and dataset partitions.",
+        "Compared classification performance across review lengths and inspected errors involving negation, mixed sentiment, and vocabulary absent from the training data."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling Approaches to Named Entity Recognition",
+      "bullets": [
+        "Implemented token classification with a bidirectional recurrent model and a pretrained transformer, aligning subword predictions with entity annotations for evaluation.",
+        "Compared entity span precision and recall, then categorized boundary errors and entity type confusions using a shared held out evaluation set."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Lexical and Dense Retrieval for Question Matching",
+      "bullets": [
+        "Implemented lexical ranking and pretrained sentence embedding retrieval for matching questions to relevant passages, using the same document collection and relevance judgments.",
+        "Compared ranking quality across exact term matches and paraphrased queries, inspecting retrieval failures involving ambiguous wording and passages with overlapping terminology."
+      ]
+    }
+  ]
+}

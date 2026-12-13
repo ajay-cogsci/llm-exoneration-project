@@ -1,0 +1,57 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Negation Sensitivity in Natural Language Inference",
+      "bullets": [
+        "Designed controlled comparisons of inference models using sentence pairs that varied negation placement while preserving vocabulary and syntactic structure.",
+        "Analyzed prediction changes across contradiction and entailment cases, separating errors associated with lexical overlap from failures involving negation scope."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Retrieval Robustness for Paraphrased Questions",
+      "bullets": [
+        "Designed retrieval experiments comparing lexical and dense representations under question paraphrases, with controls for answer availability and document length.",
+        "Analyzed retrieval errors by paraphrase type and inspected retrieved passages to distinguish vocabulary mismatch from ambiguity in information needs."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Intent Classification and Confidence Under Domain Shift",
+      "bullets": [
+        "Designed experiments evaluating intent classifiers across source and target text collections, comparing confidence calibration under vocabulary shifts and class imbalance.",
+        "Analyzed reliability diagrams, classwise errors, and abstention behavior to characterize how domain shift affected confidence estimates and intent confusion."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Confidence Calibration and Selective Prediction for Intent Classification Under Domain Shift"
+    },
+    {
+      "id": "P2",
+      "title": "Analyzing Vocabulary Shift and Classwise Errors in Cross-Domain Intent Classification"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Sentiment Classification Baselines",
+      "bullets": [
+        "Implemented sentiment classifiers using term frequency features, logistic regression, and a recurrent neural baseline with consistent preprocessing and evaluation splits.",
+        "Compared classification errors across review lengths and negation patterns, inspecting examples to identify differences between lexical and sequential representations."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Extractive Summarization with Frequency and Graph-Based Ranking",
+      "bullets": [
+        "Implemented frequency-based and graph-based sentence ranking for extractive summarization, applying shared tokenization and summary length constraints across both approaches.",
+        "Compared summaries using reference overlap and manual inspection, documenting redundancy, missing context, and sensitivity to sentence position in source documents."
+      ]
+    }
+  ]
+}

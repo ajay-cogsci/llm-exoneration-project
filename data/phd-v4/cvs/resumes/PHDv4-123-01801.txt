@@ -1,0 +1,36 @@
+Applicant PHDv4-123-01801
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.76/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Baseline Classification of Customer Support Intents
+Contribution: preparing datasets and implementing baselines.
+- Prepared support utterances for intent classification by normalizing text, checking label consistency, and removing duplicate examples across supplied dataset partitions.
+- Implemented word and character TF-IDF baselines with logistic regression, comparing validation errors across intent categories and documenting recurring lexical ambiguities.
+Research assistant, University Research Group | 2026-06 to 2026-08 | 10 hours/week
+Data Preparation for Scientific Abstract Classification
+Contribution: data preparation and baseline implementation.
+- Cleaned scientific abstracts by removing extraction artifacts, standardizing whitespace, and checking topic labels against the supplied annotation guidelines.
+- Implemented multinomial naive Bayes and linear support vector machine baselines using bag-of-words features, summarizing classwise precision and recall.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+TF-IDF Baseline for Extractive Document Summarization | technical course project, 2025
+- Implemented an extractive summarization baseline that ranked sentences by cosine similarity to a TF-IDF document centroid and selected sentences under length constraints.
+- Compared selected summaries with a leading-sentence baseline using ROUGE overlap, examining examples where repeated vocabulary displaced sentences containing central information.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

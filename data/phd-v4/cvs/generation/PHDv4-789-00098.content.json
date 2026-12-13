@@ -1,0 +1,32 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Intent Classification for Customer Support Messages",
+      "bullets": [
+        "Prepared customer support utterances by standardizing intent labels, removing duplicate messages, and constructing stratified training and evaluation splits.",
+        "Implemented word and character TF-IDF classification baselines using logistic regression, examining confusion patterns among overlapping support intents."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Stance Classification in Claim–Response Pairs",
+      "bullets": [
+        "Prepared claim–response datasets by checking stance annotations, normalizing text fields, and keeping responses to each claim within a single split.",
+        "Implemented majority-class and lexical classification baselines under an established evaluation protocol, reviewing errors involving negation and indirect expressions of disagreement."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Bag-of-Words Baselines for Review Sentiment Classification",
+      "bullets": [
+        "Implemented multinomial naive Bayes and logistic regression baselines for review sentiment classification using bag-of-words features and a held-out test split.",
+        "Compared unigram and bigram representations using validation macro F score, inspecting misclassified reviews for negation, mixed sentiment, and domain-specific vocabulary."
+      ]
+    }
+  ]
+}

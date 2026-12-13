@@ -1,0 +1,57 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Semantic Segmentation Robustness Under Image Degradation",
+      "bullets": [
+        "Designed controlled experiments comparing segmentation models under blur, compression, and illumination changes while holding preprocessing and evaluation settings constant.",
+        "Analyzed classwise segmentation errors and boundary degradation to distinguish sensitivity to image corruption from differences in object size and scene composition."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Confidence Calibration in Image Classification Under Distribution Shift",
+      "bullets": [
+        "Designed experiments evaluating temperature scaling across image classifiers, using separate calibration partitions and controlled changes in image acquisition conditions.",
+        "Analyzed reliability diagrams, calibration errors, and misclassification patterns to examine how confidence estimates changed across visual categories and shifted evaluation sets."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Processing",
+      "bullets": [
+        "Implemented image validation and resizing routines within an existing upload service, following established requirements for supported formats and failure handling.",
+        "Added regression tests for malformed files and orientation metadata, and investigated processing failures using application logs and reproducible input examples."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Classical Optical Flow Methods",
+      "bullets": [
+        "Implemented local and global optical flow methods and evaluated motion estimates on image pairs with reference displacement fields.",
+        "Compared endpoint errors and visual artifacts across motion boundaries, textureless regions, and brightness changes using consistent preprocessing and parameter selection procedures."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Image Retrieval with Color and Convolutional Features",
+      "bullets": [
+        "Implemented image retrieval pipelines using color histograms and pretrained convolutional features, with shared query sets and consistent similarity scoring.",
+        "Compared ranking precision and inspected retrieval failures associated with background similarity, viewpoint variation, and visually similar objects from different categories."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Transfer Learning Strategies for Visual Classification",
+      "bullets": [
+        "Implemented frozen feature extraction and partial fine tuning for a pretrained image classifier, keeping training partitions and augmentation settings consistent.",
+        "Compared validation performance and learning curves across adaptation strategies, and inspected confusion patterns to identify categories sensitive to limited training examples."
+      ]
+    }
+  ]
+}

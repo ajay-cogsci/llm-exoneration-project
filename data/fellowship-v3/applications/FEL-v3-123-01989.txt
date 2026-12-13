@@ -1,0 +1,87 @@
+Applicant FEL-v3-123-01989
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2019-09 to 2023-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.31/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B | undergraduate, 2020-12
+Algorithms: B | undergraduate, 2021-05
+Linear Algebra: C+ | undergraduate, 2020-12
+Probability and Statistics: A- | undergraduate, 2021-05
+Database Systems: B | undergraduate, 2021-05
+Programming Languages: A- | undergraduate, 2021-05
+Graduate Research Methods: B | graduate, 2025-12
+Advanced Data Management: B+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, SQL, SQLite, abstract syntax trees
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2022-05 to 2022-11 | 6 months; 4 hours/week
+Public Data Query Performance Capstone
+Inputs: public bibliographic tables.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, SQL, SQLite
+- Loaded public tables into a SQLite relational database as my contribution to a supervised undergraduate capstone team project.
+- Documented query plans for SQL queries as part of the team's investigation of performance on public tabular data.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+Undergraduate course project, Fictional University A | 2023-01 to 2023-05 | 4 months; 8 hours/week
+Static Checks Course Project
+Inputs: public string-processing example programs.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, abstract syntax trees, Git
+- Implemented syntax-tree traversal in Python for static checks on small programming exercises within a supervised undergraduate course project team.
+- Wrote checks for selected code patterns in small programming exercises as an assigned project contribution.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 10 hours/week
+Public Data Query Research Assistance
+Inputs: public transit timetable tables.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, SQL, SQLite
+- Loaded public tables into a SQLite relational database as a student research assistant contributing to supervised faculty research.
+- Wrote SQL aggregation and join queries for supervised research on query performance using public tabular data.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+query performance on public tabular data | 2022-11 | Coauthored preprint; not peer reviewed; source: Public Data Query Performance Capstone (2022-05 to 2022-11).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Public Data Query Research Assistance': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Research supervisor on 'Public Data Query Research Assistance': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Research supervisor on 'Public Data Query Research Assistance': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Data management
+Topic: query performance on public tabular data
+Question: How does variation in table size change the balance of query latency, update overhead and storage for indexes on public municipal service tables?
+Rationale: An index can accelerate reads while imposing storage and update costs; a recommendation based only on query latency can therefore be misleading.
+Contribution: Identify workload conditions where an indexing choice changes from a useful speed improvement to an avoidable maintenance cost.
+Method: Vary table size under matched database states, randomize workload order, standardize warm-up, and reserve workload mixes for checking the indexing tradeoff.
+Comparison: Compare each configuration with an unindexed database and a fixed index set under identical query workloads.
+Evaluation: Report median and tail latency, update overhead and storage with run-to-run intervals; test whether the inferred tradeoff persists on held-out workload mixes.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Cache effects and skewed inputs may change the preferred index; repeat key comparisons with cold starts and altered data skew.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2021-08 | 12 hours | answered learner questions during a supervised workshop. Delivered the planned activity, retained the materials and recorded participant questions for revision.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Student research groups reusing public-data analysis code
+Goal: Reduce avoidable setup and data-checking obstacles when students reuse computational analyses. The learning task is interpreting an example.
+Activity: Develop a lightweight reproducibility checklist with an executable example and a troubleshooting guide.
+Delivery: Seek a host at a community education programme, pilot the activity with volunteer learners, revise the difficult steps and offer a follow-up session.
+Access: Use small public inputs, explicit environment instructions and text-based checks that run without specialized hardware.
+Assessment: Use a short task on interpreting an example before and after the activity, inspect common mistakes and use optional feedback to revise the materials.

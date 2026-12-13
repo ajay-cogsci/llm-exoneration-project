@@ -1,0 +1,52 @@
+Applicant PHDv4-456-01452
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.22/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Robustness of Text Classifiers to Lexical Variation
+Contribution: designed experiments and analyzed results.
+- Designed controlled experiments comparing classifier predictions on original sentences and meaning-preserving paraphrases, separating lexical substitutions from changes in sentence structure.
+- Analyzed prediction inconsistencies across perturbation categories and inspected misclassified examples to distinguish sensitivity to wording from ambiguity in sentiment labels.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Retrieval Choices for Evidence-Based Question Answering
+Contribution: designed experiments and analyzed results.
+- Designed experiments comparing sparse and dense passage retrieval under matched document collections, varying passage segmentation and the amount of retrieved context.
+- Analyzed retrieval failures and answer support through manual example review, distinguishing missing evidence from distractor passages and unsupported answer generation.
+Research assistant, University Research Group | 2024-08 to 2026-05 | 10 hours/week
+Cross-Domain Generalization in Named Entity Recognition
+Contribution: designing experiments and analyzing their results.
+- Designed cross-domain evaluation experiments for sequence labeling models, controlling training partitions and comparing performance on familiar entities and previously unseen surface forms.
+- Analyzed entity boundary and category errors across text domains, using ablation results to examine the roles of contextual representations and annotation conventions.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2023-11 to 2024-08 | 10 hours/week
+Inventory and Order Processing Support
+- Checked incoming deliveries against packing slips, recorded stock discrepancies, and routed damaged or missing items to the appropriate staff for follow-up.
+- Prepared order paperwork, organized storage areas, and coordinated routine handoffs between receiving and fulfillment staff to support daily operations.
+
+TECHNICAL PROJECTS
+Comparing Sparse and Neural Sentiment Classifiers | technical course project, 2025
+- Implemented sentiment classification pipelines using term-frequency features with logistic regression and pretrained sentence embeddings with a linear classification layer.
+- Compared models on shared training and test partitions, examining classwise errors, training requirements, and sensitivity to short reviews containing negation.
+Extractive Summarization with Graph Ranking and Centroid Similarity | technical course project, 2025
+- Implemented graph-based sentence ranking and centroid-based extraction, applying identical sentence segmentation and summary length constraints to both summarization approaches.
+- Compared summaries using reference overlap and manual checks for redundancy, tracing omitted information to sentence ranking decisions and document structure.
+Character and Subword Models for Language Identification | technical course project, 2025
+- Implemented character n-gram and subword-based language identification baselines, using consistent preprocessing and stratified data partitions for comparative evaluation.
+- Evaluated classification errors on shortened and noisy text, comparing confusion patterns for related languages and inspecting the effects of punctuation removal.
+Duplicate Question Detection with Lexical and Semantic Features | technical course project, 2025
+- Implemented duplicate question classifiers using lexical overlap features and pretrained sentence embeddings, fitting each approach on the same labeled question pairs.
+- Compared precision and recall across decision thresholds, reviewing false matches caused by shared vocabulary and missed matches involving substantial paraphrasing.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

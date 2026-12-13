@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Transit Graph Course Project",
+      "bullets": [
+        "Constructed graphs from public multimodal transit route tables using Python and NetworkX as part of a supervised undergraduate team course project.",
+        "Tested disconnected graph cases for path search on public transportation graphs within the assigned course project contribution."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Regional Rail Path Search",
+      "bullets": [
+        "Implemented shortest-path queries on public regional rail network graphs using Python and NetworkX as a supervised student research assistant.",
+        "Tested disconnected graph cases for path search on public regional rail networks within supervised faculty research."
+      ]
+    }
+  ]
+}

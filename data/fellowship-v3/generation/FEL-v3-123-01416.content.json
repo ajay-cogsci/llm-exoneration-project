@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Library Test Coverage",
+      "bullets": [
+        "Measured branch coverage for small open-source data-cleaning libraries as part of a supervised undergraduate independent study.",
+        "Wrote unit tests for utility functions in the libraries using Python and pytest."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Small-Image Classification Under Input Changes",
+      "bullets": [
+        "Trained a compact image classifier using Python and PyTorch on public natural-scene image collections as a supervised student research assistant.",
+        "Applied simple input transformations to public natural-scene images for research on small-image classification under input changes."
+      ]
+    }
+  ]
+}

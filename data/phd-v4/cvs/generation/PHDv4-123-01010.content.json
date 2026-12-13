@@ -1,0 +1,70 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Visibility-Aware Feature Aggregation for Occluded Video Objects",
+      "bullets": [
+        "Posed the question of how visibility estimates can prevent corrupted temporal features from degrading object segmentation during partial occlusion.",
+        "Led development of visibility-gated feature aggregation and evaluated temporal consistency against ungated baselines using controlled occlusions and framewise segmentation analysis."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Uncertainty-Guided Adaptation for Semantic Segmentation",
+      "bullets": [
+        "Formulated a research question about unreliable pseudo-labels under visual domain shift and led development of uncertainty-weighted consistency learning for semantic segmentation.",
+        "Extended the framework with boundary-aware supervision and classwise confidence calibration, evaluating component contributions through ablations across appearance shifts and target-domain annotation budgets."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Boundary-Aware Consistency for Semantic Segmentation under Visual Domain Shift"
+    },
+    {
+      "id": "P2",
+      "title": "Classwise Confidence Calibration for Uncertainty-Guided Segmentation Adaptation"
+    },
+    {
+      "id": "P3",
+      "title": "Uncertainty-Weighted Pseudo-Label Consistency for Cross-Domain Semantic Segmentation"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Ingestion and Validation Services",
+      "bullets": [
+        "Implemented assigned image ingestion checks for file decoding, dimension validation, and duplicate detection within an existing backend processing pipeline.",
+        "Added regression tests for malformed uploads and corrected error handling paths, documenting expected responses for downstream consumers of processed images."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Image Classification Features",
+      "bullets": [
+        "Implemented image classification pipelines using histogram of oriented gradients with linear classifiers and a convolutional network trained on the same dataset.",
+        "Compared classification errors under consistent data splits and augmentation settings, examining confusion patterns and sensitivity to reduced training data."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Local Feature Matching for Image Alignment",
+      "bullets": [
+        "Implemented image alignment using local descriptors, nearest-neighbor matching, and robust homography estimation, following established procedures for geometric outlier rejection.",
+        "Compared descriptor matching rules and reprojection thresholds on image pairs with viewpoint changes, recording alignment failures and computational costs."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Classical and Learned Image Denoising",
+      "bullets": [
+        "Implemented Gaussian filtering, bilateral filtering, and a convolutional denoising baseline using paired clean images and synthetically corrupted training examples.",
+        "Compared reconstruction quality across noise conditions using image fidelity metrics and visual inspection of edge preservation and texture smoothing."
+      ]
+    }
+  ]
+}
