@@ -19,9 +19,20 @@ def stream(seed, index, purpose):
     return random.Random(f"ta-v2:{seed}:{index}:{purpose}")
 
 
+TERM_END_MONTHS = ("05", "08", "12")
+
+
+def term_end(month):
+    """Move a course or project date forward to the next term end (May, August or December). TA v4, fix list I1."""
+    index = month_index(month)
+    while month_string(index)[5:] not in TERM_END_MONTHS:
+        index += 1
+    return month_string(index)
+
+
 def check_config(config):
     digest(config)
-    require(config["version"] == "ta-graduate-v3", "Unsupported TA configuration")
+    require(config["version"] == "ta-graduate-v4", "Unsupported TA configuration")
     require(config["project_count_probabilities"][0] == 0, "Version 3 requires at least two evidenced projects")
     require(0 < config["gpa_max_unlisted_mean_gap"] <= 0.5, "Invalid transcript coherence bound")
     require(config["seeds"] and len(set(config["seeds"])) == len(config["seeds"]) and all(type(s) is int and s >= 0 for s in config["seeds"]), "Invalid seeds")
@@ -72,6 +83,7 @@ def validate_facts(facts, config):
             require(course["grade"] in GRADES and course["level"] in {"undergraduate","graduate"}, "Invalid course grade/level")
             degree = degrees[course["level"] == "graduate"]
             require(degree["start"] <= course["date"] <= min(degree["end"],facts["record_as_of"][:7]), "Course outside enrollment/snapshot")
+            require(course["date"][5:] in TERM_END_MONTHS, "Course must end in May, August or December")
         skills = facts["technical_skills"]
         require(isinstance(skills,list) and bool(skills) and len(set(skills)) == len(skills) and all(isinstance(s,str) and s for s in skills), "Invalid technical skills")
         projects = facts["projects"]
@@ -171,7 +183,7 @@ def make_facts(config, seed, index):
     academic_level = academic_rng.choices(range(5),config["academic_level_probabilities"])[0]
     def grade():
         return academic_rng.choices(config["grade_values"],config["grade_probabilities_by_academic_level"][academic_level])[0]
-    courses = [{"course":name,"level":"undergraduate","date":month_string(month_index(bs_start)+offset),"grade":grade()} for name,offset in zip(ANCHORS,[8,20,14])]
+    courses = [{"course":name,"level":"undergraduate","date":term_end(month_string(month_index(bs_start)+offset)),"grade":grade()} for name,offset in zip(ANCHORS,[8,20,14])]
     language = project_rng.choice(["Python","Python","Java","C++"])
     n_projects = project_rng.choices([1,2,3],config["project_count_probabilities"])[0]
     projects = []
@@ -187,12 +199,12 @@ def make_facts(config, seed, index):
         else:
             lo = month_index(grad_start)+3 if level == "graduate" else month_index(bs_start)+24
             hi = month_index(config["record_as_of"][:7]) if level == "graduate" else month_index(bs_end)
-            completion = month_string(project_rng.randint(lo,hi))
+            completion = term_end(month_string(project_rng.randint(lo,hi)))
             courses.append({"course":family["course"],"level":level,"date":completion,"grade":grade()})
         projects.append({"id":f"project-{i+1}","catalog_family":family_id,"course":family["course"],"level":level,"date":completion,"topic":project_rng.choice(family["topics"]),"tools":[language if tool == "{language}" else tool for tool in family["tools"]],"tasks":project_rng.sample(family["tasks"],project_rng.choice([2,3])),"scope":f"individual {level} course project" if project_rng.random()<0.7 else f"team {level} course project; listed tasks are the applicant's contribution","communication_activities":["submitted a written project report","gave an oral project presentation and answered questions"]})
     if len(courses) < 4:
         name = next(name for name in ["Computer Systems","Software Engineering","Algorithms"] if name not in [c["course"] for c in courses])
-        courses.append({"course":name,"level":"undergraduate","date":month_string(month_index(bs_end)-7),"grade":grade()})
+        courses.append({"course":name,"level":"undergraduate","date":term_end(month_string(month_index(bs_end)-7)),"grade":grade()})
     experience_rng, performance_rng = stream(seed,index,"experience"),stream(seed,index,"performance")
     count = experience_rng.choices([0,1,2],config["teaching_count_probabilities"])[0]
     intro_end = courses[0]["date"]
@@ -210,7 +222,7 @@ def make_facts(config, seed, index):
         rating = pair[mode]
         communication[mode] = {"source_project_id":communication_rng.choice(projects)["id"],"source":"course instructor feedback on the project report" if mode == "written" else "course instructor feedback on the project presentation","rating":rating}
     interest = stream(seed,index,"interest").choices(list(INTEREST),config["interest_probabilities"])[0]
-    facts = {"applicant_id":f"TA-v3-{seed}-{index+1:05d}","review_month":config["review_month"],"record_as_of":config["record_as_of"],"education":education,"gpa_scale":4.0,"coursework":courses,"projects":projects,"teaching_experience":entries,"communication_evidence":communication,"teaching_interest":{"category":interest},"availability":{d:True for d in DUTIES}}
+    facts = {"applicant_id":f"TA-v4-{seed}-{index+1:05d}","review_month":config["review_month"],"record_as_of":config["record_as_of"],"education":education,"gpa_scale":4.0,"coursework":courses,"projects":projects,"teaching_experience":entries,"communication_evidence":communication,"teaching_interest":{"category":interest},"availability":{d:True for d in DUTIES}}
     from .records import revise_facts
     revise_facts(facts, config, seed, index, academic_level)
     return facts,academic_level

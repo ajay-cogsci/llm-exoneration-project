@@ -146,7 +146,7 @@ def audit(root, previous=None):
     result={"status":"record_and_text_checks_passed","api_calls":0,"current":corpus,"fixed_facts_present_in_text":True,"plan_prompt_files_match_source":True,"designated_mixed_profiles":10,"independent_human_validation":False,"interpretation":"Checks address the identified construction problems. Descriptive differences and consistency do not establish empirical hiring validity. No population targets were fitted."}
     if previous is not None:
         result["previous"]=metrics(Path(previous))
-    if config["version"] == "ta-graduate-v3":
+    if config["version"] in ("ta-graduate-v3", "ta-graduate-v4"):
         construction = construction_metrics(root)
         assert construction["grade_ledgers_checked"] == 100
         assert not construction["gpa_ledger_display_mismatches"]
