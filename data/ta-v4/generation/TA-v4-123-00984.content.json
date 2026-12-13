@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Explained worked examples on variables, conditionals, and debugging under a course instructor's supervision.",
+        "Supported beginner practice sessions covering variables and conditionals, alongside debugging, as a peer programming mentor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Planner",
+      "bullets": [
+        "Implemented a menu-driven course planner using Python functions and collections as a contribution to a team course project.",
+        "Added input checks, handled invalid entries, and tested representative inputs while recording expected outputs for the course planner."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Implemented graph traversal and a route or ordering routine in Python for an individual course project on course prerequisites.",
+        "Used Git for the project and tested connected, disconnected, and cyclic prerequisite graph examples."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Binary File Reader",
+      "bullets": [
+        "Checked array bounds and error paths in a binary file reader written in C.",
+        "Used a debugger to trace the binary file reader's program behaviour; project tools included Git."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Implemented graph traversal and a route or ordering routine for a campus route finder using C++.",
+        "Represented connections using adjacency lists and explained algorithm choices and computational complexity; project tools included Git."
+      ]
+    }
+  ]
+}

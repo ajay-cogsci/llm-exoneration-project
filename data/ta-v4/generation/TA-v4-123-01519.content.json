@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Assisted introductory programming lab sessions covering variables and conditionals, along with functions, for students.",
+        "Graded programming exercises using an instructor-provided rubric and answered student questions during office hours."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Date Parser Testing",
+      "bullets": [
+        "Documented expected behaviour and regression checks for a date parser in a team course project using Python and Git.",
+        "Designed boundary and invalid-input test cases for the team's date parser course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Book Lending Records",
+      "bullets": [
+        "Wrote SQL queries joining and aggregating sample book lending records in a team course project using SQLite.",
+        "Checked missing values and duplicate records in the sample book lending data for the team project."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Binary File Reader",
+      "bullets": [
+        "Traced program behaviour using a debugger for a binary file reader written in C as an individual course project.",
+        "Documented the binary file reader's program structure and test cases in the course project, which used Git."
+      ]
+    }
+  ]
+}

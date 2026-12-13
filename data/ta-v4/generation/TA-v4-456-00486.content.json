@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutor",
+      "bullets": [
+        "Guided beginning programmers through practice exercises covering functions and debugging during individual tutoring sessions.",
+        "Prepared practice questions for individual tutoring sessions and discussed debugging approaches with beginning programmers."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Document Lookup",
+      "bullets": [
+        "Compared alternative data structures for document lookup operations in an individual course project using Python and Git.",
+        "Documented operation costs and boundary cases, and wrote tests for insertion, lookup and deletion."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Dependency Ordering",
+      "bullets": [
+        "Represented connections using adjacency lists for dependency ordering in an individual course project using Python and Git.",
+        "Explained algorithm choices and computational complexity, and tested connected, disconnected and cyclic examples."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Local Book Search Interface",
+      "bullets": [
+        "Implemented event handling and input validation for a local book search interface using JavaScript, HTML and CSS as part of a team course project.",
+        "Documented the interface and its local data flow as an assigned contribution to the team project."
+      ]
+    }
+  ]
+}

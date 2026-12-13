@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutoring: Loops and Collections",
+      "bullets": [
+        "Discussed debugging approaches during programming tutoring sessions focused on loops, lists, and arrays.",
+        "Asked learners to explain the steps in their solutions involving loops, lists, and arrays."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Programming Tutoring: Loops and Debugging",
+      "bullets": [
+        "Asked learners to explain the steps in their solutions during tutoring on loops and debugging.",
+        "Prepared practice questions on loops and debugging for use in individual tutoring sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Tested the C++ finite-state machine simulator implementation against hand-worked cases for the course project.",
+        "Explained the connection between formal definitions and the C++ implementation of the finite-state machine simulator."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Planner",
+      "bullets": [
+        "Implemented a menu-driven program using C++ functions and collections as a contribution to the team's course planner.",
+        "Tested representative inputs, recorded expected outputs, and documented how course planner records are added, searched, and updated."
+      ]
+    }
+  ]
+}

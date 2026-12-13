@@ -1,0 +1,29 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Maze Traversal",
+      "bullets": [
+        "Represented connections using adjacency lists as a contribution to a team maze traversal course project using C++ and Git.",
+        "Tested connected, disconnected and cyclic maze examples, and explained algorithm choices and computational complexity."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Command-Line Text Utility",
+      "bullets": [
+        "Checked array bounds and error paths in an individual command-line text utility course project using C and Git.",
+        "Documented the program structure and test cases for the command-line text utility course project."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Flashcard Practice Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs using JavaScript, HTML and CSS for a team flashcard practice course project.",
+        "Implemented event handling and input validation, and tested keyboard interaction and alternate input cases."
+      ]
+    }
+  ]
+}

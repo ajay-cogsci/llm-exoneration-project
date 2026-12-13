@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Answered student questions during office hours and assisted introductory programming lab sessions covering variables, conditionals, and loops.",
+        "Graded programming exercises on variables, conditionals, and loops using a rubric provided by the instructor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Book Lending Records",
+      "bullets": [
+        "Designed related tables and key constraints in SQLite for an individual course project on book lending records.",
+        "Wrote SQL queries joining and aggregating sample records, and checked for missing values and duplicate records."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Contributed graph traversal and a route or ordering routine to a team campus route finder project, using Java and Git.",
+        "Explained algorithm choices and computational complexity, and tested connected, disconnected, and cyclic graph examples."
+      ]
+    }
+  ]
+}

@@ -14,7 +14,7 @@ tmp/
 # Finished exports are committed under results/.
 runs/
 
-# Only the four published applicant banks belong under data/.
+# Only the published applicant banks belong under data/ (TA v4 added 2026-12-13, fix list I1).
 /data/*
 !/data/phd/
 !/data/fellowship/
@@ -24,6 +24,7 @@ runs/
 # Superseded TA releases and alternate implementations stay out of the tree.
 /datasets/ta-*/
 /data/ta-*/
+!/data/ta-v4/
 /data/ta/applications-v*/
 /ta_applicants*/
 /src/generate/ta_applicants*/

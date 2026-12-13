@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistance",
+      "bullets": [
+        "Graded programming exercises on debugging, variables, and conditionals using an instructor-provided rubric.",
+        "Helped organise assignment materials and submission records for programming exercises covering debugging, variables, and conditionals."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Dependency Ordering",
+      "bullets": [
+        "Tested connected, disconnected, and cyclic examples for an individual dependency ordering course project using Python and Git.",
+        "Explained algorithm choices and computational complexity in the context of the dependency ordering project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "File Validation Utility",
+      "bullets": [
+        "Contributed to a team file validation utility project by isolating a defect using a minimal reproducing example.",
+        "Wrote automated tests for a small software module within the team project, using Python and Git."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python program functions for an individual graph property checker course project.",
+        "Constructed examples and counterexamples for the represented rules, and explained the connection between formal definitions and implementation."
+      ]
+    }
+  ]
+}

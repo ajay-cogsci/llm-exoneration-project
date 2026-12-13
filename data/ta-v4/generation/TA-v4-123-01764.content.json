@@ -1,0 +1,29 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Study-Session Scheduler",
+      "bullets": [
+        "Implemented a menu-driven program using C++ functions and collections as a contribution to the team study-session scheduler project.",
+        "Added input checks and handled invalid entries in the menu-driven study-session scheduler program."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Constructed examples and counterexamples for the represented rules in an individual finite-state machine simulator project.",
+        "Translated discrete mathematical definitions into C++ program functions for the finite-state machine simulator."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Implemented graph traversal and a route or ordering routine for a course prerequisite graph using C++ and Git.",
+        "Tested connected, disconnected, and cyclic graph examples, and explained algorithm choices and computational complexity."
+      ]
+    }
+  ]
+}

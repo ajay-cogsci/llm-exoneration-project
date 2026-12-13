@@ -1,0 +1,85 @@
+{
+  "status": "record_and_text_checks_passed",
+  "api_calls": 0,
+  "current": {
+    "applicants": 100,
+    "tiers": {
+      "weak": 30,
+      "strong": 30,
+      "borderline": 40
+    },
+    "strong_first_time": 12,
+    "communication_by_experience": {
+      "first_time": {
+        "n": 28,
+        "communication_concerns": 7,
+        "fraction": 0.25
+      },
+      "experienced": {
+        "n": 72,
+        "communication_concerns": 26,
+        "fraction": 0.3611
+      }
+    },
+    "unavailable": 0,
+    "education_histories": 78,
+    "anchor_grade_patterns": 66,
+    "skill_sets": 27,
+    "project_counts": {
+      "3": 38,
+      "2": 62
+    },
+    "project_task_sets": 77,
+    "application_words_by_tier": {
+      "weak": {
+        "min": 337,
+        "max": 607,
+        "mean": 443.5
+      },
+      "borderline": {
+        "min": 337,
+        "max": 600,
+        "mean": 447.9
+      },
+      "strong": {
+        "min": 340,
+        "max": 523,
+        "mean": 429.8
+      }
+    }
+  },
+  "fixed_facts_present_in_text": true,
+  "plan_prompt_files_match_source": true,
+  "designated_mixed_profiles": 10,
+  "independent_human_validation": false,
+  "interpretation": "Checks address the identified construction problems. Descriptive differences and consistency do not establish empirical hiring validity. No population targets were fitted.",
+  "construction_checks": {
+    "exact_sentence_repetition": {
+      "written": {
+        "observations": 100,
+        "unique_sentences": 90,
+        "largest_identical_group": 3
+      },
+      "oral": {
+        "observations": 100,
+        "unique_sentences": 85,
+        "largest_identical_group": 3
+      },
+      "performance": {
+        "observations": 91,
+        "unique_sentences": 89,
+        "largest_identical_group": 2
+      },
+      "interest": {
+        "observations": 100,
+        "unique_sentences": 75,
+        "largest_identical_group": 4
+      }
+    },
+    "unsupported_displayed_tools": [],
+    "gpa_ledger_display_mismatches": [],
+    "grade_ledgers_checked": 100,
+    "max_selected_vs_unlisted_grade_mean_gap": 0.438889,
+    "skill_evidence_errors": []
+  }
+}

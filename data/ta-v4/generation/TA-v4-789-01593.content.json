@@ -1,0 +1,46 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Tutor",
+      "bullets": [
+        "Prepared practice questions for individual tutoring sessions covering debugging, variables, and conditionals for beginning programmers.",
+        "Guided beginning programmers through practice exercises and discussed debugging approaches during individual tutoring sessions."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Prepared worked examples for instructor review and assisted introductory programming lab sessions covering debugging, lists, and arrays.",
+        "Graded programming exercises on debugging, lists, and arrays using an instructor-provided rubric as a teaching assistant."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Date Parser Testing",
+      "bullets": [
+        "Documented expected behaviour and regression checks for the team's date parser course project using Java and Git.",
+        "Designed boundary and invalid-input test cases for the date parser as part of the team project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Command-Line Text Utility",
+      "bullets": [
+        "Traced program behaviour using a debugger and checked array bounds and error paths for the team's command-line text utility in C.",
+        "Documented program structure and test cases for the team's command-line text utility project, which used Git."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Study Planner Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for an individual study planner project using JavaScript, HTML, and CSS.",
+        "Tested keyboard interaction and alternate input cases, and documented the study planner interface and its local data flow."
+      ]
+    }
+  ]
+}

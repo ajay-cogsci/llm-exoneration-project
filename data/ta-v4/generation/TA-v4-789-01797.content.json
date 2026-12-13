@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Translated discrete mathematical definitions into Java program functions for an individual graph property checker project.",
+        "Explained the connection between formal mathematical definitions and their implementation in the graph property checker."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "String Utility Library Testing",
+      "bullets": [
+        "Designed boundary and invalid-input test cases and wrote automated Java tests for a small string utility library module.",
+        "Isolated a defect using a minimal reproducing example; project tools included Java and Git."
+      ]
+    }
+  ]
+}

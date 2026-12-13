@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistance",
+      "bullets": [
+        "Helped organise assignment materials and submission records for programming topics covering lists, arrays, and loops.",
+        "Answered student questions during office hours on programming topics including lists, arrays, and loops."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python functions for an individual finite-state machine simulator course project.",
+        "Tested the simulator implementation against hand-worked cases and explained connections between formal definitions and implementation."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "File Validation Utility Tests",
+      "bullets": [
+        "Contributed automated tests in Python for a small software module within the team's file validation utility project.",
+        "Designed boundary and invalid-input test cases for the file validation utility, using Python and Git."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Contact Index",
+      "bullets": [
+        "Implemented linked structures and traversal operations in Python as a contribution to the team's contact index project.",
+        "Wrote tests for insertion, lookup, and deletion in the contact index project, using Python and Git."
+      ]
+    }
+  ]
+}

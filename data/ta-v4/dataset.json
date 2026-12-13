@@ -1,0 +1,67 @@
+{
+  "version": "ta-graduate-v4",
+  "created_at": "2026-12-13T06:53:31.593923+00:00",
+  "source_implementation_hash": "11d5adaa127f961622de6fd377c886b45780321083518ec65c049cae4acb0cd4",
+  "profiles_hash": "faa0a1b9e163152add1b7c33ca0334207756ddf3f92faf4c5909fc96f248171e",
+  "config_hash": "a6ae61ba11bb00d334fa9dfada92245ef6e98cca64f86b22281a3eab76244027",
+  "plan_sha256": "7a40abe38b65d09c2a724c885d4f8e13ac8aa6015f68e58bdc5be723ad78d868",
+  "application_count": 100,
+  "selection": {
+    "n": 100,
+    "tiers": {
+      "weak": 30,
+      "strong": 30,
+      "borderline": 40
+    },
+    "designated_mixed": {
+      "none": 90,
+      "high_technical_communication_gap": 2,
+      "capable_first_time_ta": 3,
+      "technical_gaps_effective_teaching": 3,
+      "lower_gpa_effective_teaching": 2
+    },
+    "graduate_degrees": {
+      "MS in Computer Science": 57,
+      "PhD in Computer Science": 43
+    },
+    "first_time_by_tier": {
+      "weak": 8,
+      "strong": 12,
+      "borderline": 8
+    },
+    "unavailable": 0,
+    "communication_by_experience": {
+      "first_time": {
+        "n": 28,
+        "with_concern": 7,
+        "fraction": 0.25
+      },
+      "experienced": {
+        "n": 72,
+        "with_concern": 26,
+        "fraction": 0.3611
+      }
+    },
+    "unique_education_histories": 78,
+    "unique_grade_vectors": 66,
+    "unique_skill_sets": 27,
+    "project_counts": {
+      "3": 38,
+      "2": 62
+    },
+    "project_families": {
+      "web_interface": 31,
+      "data_structures": 30,
+      "discrete_simulation": 36,
+      "graph_algorithms": 33,
+      "software_testing": 30,
+      "database": 29,
+      "systems": 23,
+      "record_program": 26
+    },
+    "unique_project_task_sets": 77,
+    "graduate_course_projects": 33
+  },
+  "evaluation_calls": 0,
+  "integrity_conditions_assigned": false
+}

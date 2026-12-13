@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutor",
+      "bullets": [
+        "Prepared practice questions for individual tutoring sessions focused on debugging and loops.",
+        "Discussed debugging approaches during tutoring sessions and guided beginning programmers through practice exercises."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Represented campus route connections using adjacency lists in a Python course project using Git.",
+        "Explained algorithm choices and computational complexity, and tested connected, disconnected, and cyclic examples."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python program functions for a finite-state machine simulator.",
+        "Explained the connection between formal definitions and their implementation in the finite-state machine simulator."
+      ]
+    }
+  ]
+}

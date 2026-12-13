@@ -37,6 +37,8 @@ class ApprovedTAAuditTests(unittest.TestCase):
                 "datasets/ta-applicants-v2/profiles.jsonl": 0,
                 "datasets/ta-applicants-v1/profiles.jsonl": 0,
                 "data/ta/profiles.jsonl": 1,
+                "data/ta-v4/profiles.jsonl": 1,
+                "data/ta-v5/profiles.jsonl": 0,
                 "datasets/ta-applicants-v4/profiles.jsonl": 0,
                 "datasets/ta-pilot/profiles.jsonl": 0,
                 "runs/ta-draft/profiles.jsonl": 0,

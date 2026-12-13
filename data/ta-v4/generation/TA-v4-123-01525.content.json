@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutoring",
+      "bullets": [
+        "Prepared practice questions for individual tutoring sessions covering debugging, lists, and arrays.",
+        "Guided beginning programmers through practice exercises and discussed debugging approaches during tutoring sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Implemented graph traversal and a route or ordering routine in Python for a campus route finder.",
+        "Represented connections using adjacency lists and tested connected, disconnected, and cyclic examples."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Memory Allocation Exercise",
+      "bullets": [
+        "Implemented a small systems program in C with explicit memory handling for a memory allocation exercise.",
+        "Traced program behaviour using a debugger and documented the program structure and test cases."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "File Validation Utility",
+      "bullets": [
+        "Wrote automated tests in Python for a small software module involving file validation.",
+        "Designed boundary and invalid-input test cases for the file validation utility course project."
+      ]
+    }
+  ]
+}

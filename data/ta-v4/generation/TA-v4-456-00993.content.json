@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutoring",
+      "bullets": [
+        "Prepared practice questions for individual tutoring sessions covering variables, conditionals, and debugging.",
+        "Asked learners to explain the steps in their solutions during individual programming tutoring sessions."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Beginning Programming Tutoring",
+      "bullets": [
+        "Discussed debugging approaches during programming tutoring sessions covering variables, conditionals, and loops.",
+        "Guided beginning programmers through practice exercises involving variables and conditionals, as well as loops."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Document Lookup",
+      "bullets": [
+        "Implemented linked structures and traversal operations for a document lookup course project using Java and Git.",
+        "Documented operation costs and boundary cases for linked structures and traversal operations."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Represented campus route connections using adjacency lists in a course project using Java and Git.",
+        "Tested connected, disconnected, and cyclic examples, and explained algorithm choices and computational complexity."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Answered student questions during office hours on lists and arrays, variables, and conditionals.",
+        "Helped organise assignment materials and submission records for programming work covering lists, arrays, variables, and conditionals."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Answered student questions during office hours on programming topics including variables, conditionals, and functions.",
+        "Prepared worked examples covering variables, conditionals, and functions for review by the course instructor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Event Ordering Data Structures",
+      "bullets": [
+        "Compared alternative data structures for the recorded operations as a contributor to a team course project on event ordering.",
+        "Implemented linked structures and traversal operations, and wrote insertion, lookup, and deletion tests; project tools included Python and Git."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Date Parser Testing",
+      "bullets": [
+        "Used Python and Git in an individual course project on a date parser, writing automated tests for a small software module.",
+        "Documented expected behaviour and regression checks, and isolated a defect using a minimal reproducing example."
+      ]
+    }
+  ]
+}

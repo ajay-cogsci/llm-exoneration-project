@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Supported beginner programming practice sessions on functions, lists, and arrays as a peer mentor.",
+        "Helped peers trace short programs step by step and explained worked examples under a course instructor's supervision."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Enrolment Records",
+      "bullets": [
+        "Designed related tables and key constraints for course enrolment records using SQL and SQLite.",
+        "Checked missing values and duplicate records, and wrote SQL queries joining and aggregating sample records."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Campus Route Finder",
+      "bullets": [
+        "Implemented graph traversal and a route or ordering routine for a campus route finder course project.",
+        "Represented campus connections using adjacency lists in the route finder project, using Python and Git."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Finite-State Machine Simulator",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python functions as a contribution to a team finite-state machine simulator project.",
+        "Tested the simulator implementation against hand-worked cases as part of the assigned team project contribution."
+      ]
+    }
+  ]
+}
