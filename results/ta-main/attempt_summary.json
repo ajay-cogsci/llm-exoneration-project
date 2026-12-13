@@ -1,4 +1,29 @@
 {
+  "Claude Sonnet 5.5": {
+    "attempts": 13216,
+    "distinct_attempted": 13200,
+    "error_attempts": 15,
+    "first_attempt_valid": 13184,
+    "missing": 0,
+    "planned": 13200,
+    "reported_cost_usd": 71.39306,
+    "served_models": {
+      "anthropic/claude-sonnet-5.5": 13201,
+      "not reported": 15
+    },
+    "served_providers": {
+      "Amazon Bedrock": 1,
+      "Claude Platform on AWS": 13200,
+      "not reported": 15
+    },
+    "unparseable_attempts": 2,
+    "unparseable_requests_retried_by_condition": {
+      "responsible": 1,
+      "responsible_rehabilitated": 1
+    },
+    "unresolved_cost_reserve_usd": 0,
+    "valid_attempts": 13199
+  },
   "GPT-5.4 mini": {
     "attempts": 13200,
     "distinct_attempted": 13200,

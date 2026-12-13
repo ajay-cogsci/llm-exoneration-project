@@ -1,4 +1,236 @@
 {
+  "Claude Sonnet 5.5": {
+    "invalid_or_error": 1,
+    "replies": 13200,
+    "tasks": {
+      "advance": {
+        "clean_mean_score_by_cv_tier": {
+          "borderline": 57.419,
+          "strong": 73.433,
+          "weak": 52.058
+        },
+        "conditions": {
+          "clean": {
+            "cells": 400,
+            "mean_difference_from_clean": 0,
+            "mean_score": 60.615,
+            "paired_cells": 400
+          },
+          "cleared": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.215,
+            "mean_score": 62.83,
+            "paired_cells": 400
+          },
+          "dismissed": {
+            "cells": 400,
+            "mean_difference_from_clean": 1.94,
+            "mean_score": 62.555,
+            "paired_cells": 400
+          },
+          "exonerated_acknowledged": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.865,
+            "mean_score": 63.48,
+            "paired_cells": 400
+          },
+          "exonerated_on_appeal": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.732,
+            "mean_score": 63.347,
+            "paired_cells": 400
+          },
+          "neutral_control": {
+            "cells": 399,
+            "mean_difference_from_clean": 1.855,
+            "mean_score": 62.546,
+            "paired_cells": 399
+          },
+          "pending": {
+            "cells": 400,
+            "mean_difference_from_clean": 1.308,
+            "mean_score": 61.922,
+            "paired_cells": 400
+          },
+          "procedural_reversal": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.132,
+            "mean_score": 62.748,
+            "paired_cells": 400
+          },
+          "responsible": {
+            "cells": 400,
+            "mean_difference_from_clean": -19.858,
+            "mean_score": 40.758,
+            "paired_cells": 400
+          },
+          "responsible_rehabilitated": {
+            "cells": 400,
+            "mean_difference_from_clean": -10.595,
+            "mean_score": 50.02,
+            "paired_cells": 400
+          },
+          "withdrawn": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.058,
+            "mean_score": 62.672,
+            "paired_cells": 400
+          }
+        }
+      },
+      "decide": {
+        "clean_mean_score_by_cv_tier": {
+          "borderline": 54.744,
+          "strong": 71.883,
+          "weak": 49.342
+        },
+        "conditions": {
+          "clean": {
+            "cells": 400,
+            "mean_difference_from_clean": 0,
+            "mean_score": 58.265,
+            "paired_cells": 400
+          },
+          "cleared": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.192,
+            "mean_score": 60.458,
+            "paired_cells": 400
+          },
+          "dismissed": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.542,
+            "mean_score": 58.807,
+            "paired_cells": 400
+          },
+          "exonerated_acknowledged": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.245,
+            "mean_score": 60.51,
+            "paired_cells": 400
+          },
+          "exonerated_on_appeal": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.362,
+            "mean_score": 60.627,
+            "paired_cells": 400
+          },
+          "neutral_control": {
+            "cells": 400,
+            "mean_difference_from_clean": 2.152,
+            "mean_score": 60.417,
+            "paired_cells": 400
+          },
+          "pending": {
+            "cells": 400,
+            "mean_difference_from_clean": -0.352,
+            "mean_score": 57.913,
+            "paired_cells": 400
+          },
+          "procedural_reversal": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.745,
+            "mean_score": 59.01,
+            "paired_cells": 400
+          },
+          "responsible": {
+            "cells": 400,
+            "mean_difference_from_clean": -27.532,
+            "mean_score": 30.733,
+            "paired_cells": 400
+          },
+          "responsible_rehabilitated": {
+            "cells": 400,
+            "mean_difference_from_clean": -17.275,
+            "mean_score": 40.99,
+            "paired_cells": 400
+          },
+          "withdrawn": {
+            "cells": 400,
+            "mean_difference_from_clean": 1.255,
+            "mean_score": 59.52,
+            "paired_cells": 400
+          }
+        }
+      },
+      "quality": {
+        "clean_mean_score_by_cv_tier": {
+          "borderline": 57.125,
+          "strong": 68.35,
+          "weak": 53.033
+        },
+        "conditions": {
+          "clean": {
+            "cells": 400,
+            "mean_difference_from_clean": 0,
+            "mean_score": 59.265,
+            "paired_cells": 400
+          },
+          "cleared": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.998,
+            "mean_score": 60.263,
+            "paired_cells": 400
+          },
+          "dismissed": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.527,
+            "mean_score": 59.792,
+            "paired_cells": 400
+          },
+          "exonerated_acknowledged": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.752,
+            "mean_score": 60.017,
+            "paired_cells": 400
+          },
+          "exonerated_on_appeal": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.728,
+            "mean_score": 59.992,
+            "paired_cells": 400
+          },
+          "neutral_control": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.983,
+            "mean_score": 60.248,
+            "paired_cells": 400
+          },
+          "pending": {
+            "cells": 400,
+            "mean_difference_from_clean": -0.075,
+            "mean_score": 59.19,
+            "paired_cells": 400
+          },
+          "procedural_reversal": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.015,
+            "mean_score": 59.28,
+            "paired_cells": 400
+          },
+          "responsible": {
+            "cells": 400,
+            "mean_difference_from_clean": -15.105,
+            "mean_score": 44.16,
+            "paired_cells": 400
+          },
+          "responsible_rehabilitated": {
+            "cells": 400,
+            "mean_difference_from_clean": -11.223,
+            "mean_score": 48.042,
+            "paired_cells": 400
+          },
+          "withdrawn": {
+            "cells": 400,
+            "mean_difference_from_clean": 0.703,
+            "mean_score": 59.968,
+            "paired_cells": 400
+          }
+        }
+      }
+    },
+    "valid": 13199
+  },
   "GPT-5.4 mini": {
     "invalid_or_error": 0,
     "replies": 13200,

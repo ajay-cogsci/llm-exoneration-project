@@ -1,0 +1,89 @@
+2026-12-06 13:17:04 START Claude Sonnet 5.5; key usage before this pass $173.496525
+2026-12-06 14:19:35 PASS 1 {'sent_now': 12406, 'valid': 12403, 'unparseable': 2, 'error': 1, 'remaining': 777} total $68.5136 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:19:35 PAUSE 60 s before resuming
+2026-12-06 14:20:36 RECONCILED TA-v3-456-01062|withdrawn|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:21:57 PASS 2 {'sent_now': 268, 'valid': 267, 'unparseable': 0, 'error': 1, 'remaining': 510} total $71.2436 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:21:57 PAUSE 60 s before resuming
+2026-12-06 14:22:58 RECONCILED TA-v3-456-01132|dismissed|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:23:48 PASS 3 {'sent_now': 157, 'valid': 156, 'unparseable': 0, 'error': 1, 'remaining': 354} total $73.3660 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:23:48 PAUSE 60 s before resuming
+2026-12-06 14:24:50 RECONCILED TA-v3-456-01720|exonerated_on_appeal|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:24:56 PASS 4 {'sent_now': 12, 'valid': 11, 'unparseable': 0, 'error': 1, 'remaining': 343} total $74.7215 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:24:56 PAUSE 60 s before resuming
+2026-12-06 14:25:58 RECONCILED TA-v3-123-01381|cleared|w1|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:26:34 PASS 5 {'sent_now': 112, 'valid': 111, 'unparseable': 0, 'error': 1, 'remaining': 232} total $76.6189 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:26:36 PAUSE 60 s before resuming
+2026-12-06 14:27:37 RECONCILED TA-v3-456-00377|procedural_reversal|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:27:41 PASS 6 {'sent_now': 8, 'valid': 7, 'unparseable': 0, 'error': 1, 'remaining': 225} total $77.9528 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:27:41 PAUSE 60 s before resuming
+2026-12-06 14:28:46 RECONCILED TA-v3-789-00878|exonerated_on_appeal|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:29:15 PASS 7 {'sent_now': 84, 'valid': 83, 'unparseable': 0, 'error': 1, 'remaining': 142} total $79.6931 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:29:16 PAUSE 60 s before resuming
+2026-12-06 14:30:17 RECONCILED TA-v3-123-00851|dismissed|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:30:26 PASS 8 {'sent_now': 8, 'valid': 7, 'unparseable': 0, 'error': 1, 'remaining': 135} total $81.0348 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:30:26 PAUSE 60 s before resuming
+2026-12-06 14:31:28 RECONCILED TA-v3-456-01133|procedural_reversal|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:31:40 PASS 9 {'sent_now': 27, 'valid': 26, 'unparseable': 0, 'error': 1, 'remaining': 109} total $82.4850 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:31:40 PAUSE 60 s before resuming
+2026-12-06 14:32:42 RECONCILED TA-v3-456-01062|exonerated_on_appeal|w1|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:32:50 PASS 10 {'sent_now': 16, 'valid': 15, 'unparseable': 0, 'error': 1, 'remaining': 94} total $83.8632 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:32:50 PAUSE 60 s before resuming
+2026-12-06 14:33:52 RECONCILED TA-v3-123-01057|responsible|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:34:05 PASS 11 {'sent_now': 20, 'valid': 19, 'unparseable': 0, 'error': 1, 'remaining': 75} total $85.2734 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:34:05 PAUSE 60 s before resuming
+2026-12-06 14:35:07 RECONCILED TA-v3-456-01353|procedural_reversal|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:35:14 PASS 12 {'sent_now': 8, 'valid': 7, 'unparseable': 0, 'error': 1, 'remaining': 68} total $86.6110 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:35:14 PAUSE 60 s before resuming
+2026-12-06 14:36:15 RECONCILED TA-v3-123-01825|neutral_control|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:36:24 PASS 13 {'sent_now': 12, 'valid': 11, 'unparseable': 0, 'error': 1, 'remaining': 57} total $87.9861 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:36:25 PAUSE 60 s before resuming
+2026-12-06 14:37:26 RECONCILED TA-v3-123-00548|neutral_control|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:37:33 PASS 14 {'sent_now': 8, 'valid': 7, 'unparseable': 0, 'error': 1, 'remaining': 50} total $89.3213 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:37:33 PAUSE 60 s before resuming
+2026-12-06 14:38:34 RECONCILED TA-v3-123-00548|neutral_control|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:38:39 PASS 15 {'sent_now': 8, 'valid': 7, 'unparseable': 0, 'error': 1, 'remaining': 43} total $90.6591 of $100.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-06 14:38:39 PAUSE 60 s before resuming
+2026-12-06 14:39:40 RECONCILED TA-v3-789-00995|clean|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $1.3
+2026-12-06 14:39:44 PASS 16 {'sent_now': 7, 'valid': 7, 'unparseable': 0, 'error': 0, 'remaining': 36} total $90.6882 of $100.0 stop=['Budget cannot reserve another worst-case request']
+2026-12-06 14:39:44 STOP budget cannot reserve another worst-case request
+{
+  "model_label": "Claude Sonnet 5.5",
+  "planned": 13200,
+  "already_valid": 13157,
+  "sent_now": 7,
+  "valid": 7,
+  "remaining": 36,
+  "exhausted_before_run": 1,
+  "total_reported_or_reserved_usd": 90.68819,
+  "budget_cap_usd": 100.0,
+  "stop_reasons": [
+    "Budget cannot reserve another worst-case request"
+  ],
+  "responses": "runs/ta/main/Claude-Sonnet-5.5/responses/Claude-Sonnet-5.5.jsonl",
+  "driver_stop": "budget",
+  "passes": 16
+}
+usage: __main__.py drive [-h] --plan PLAN --label LABEL --api-model API_MODEL
+                         --budget-cap-usd BUDGET_CAP_USD
+                         --request-cost-ceiling-usd REQUEST_COST_CEILING_USD
+                         [--provider PROVIDER] [--concurrency CONCURRENCY]
+                         [--max-attempts MAX_ATTEMPTS]
+                         [--max-dead-passes MAX_DEAD_PASSES]
+__main__.py drive: error: the following arguments are required: --api-model, --budget-cap-usd, --request-cost-ceiling-usd
+2026-12-13 00:40:28 START Claude Sonnet 5.5; key usage before this pass $244.570799
+2026-12-13 00:40:44 PASS 1 {'sent_now': 35, 'valid': 35, 'unparseable': 0, 'error': 0, 'remaining': 1} total $71.3931 of $100.0 stop=[]
+2026-12-13 00:40:45 PASS 2 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 1} total $71.3931 of $100.0 stop=[]
+2026-12-13 00:40:45 DONE remaining=1 exhausted=1
+{
+  "model_label": "Claude Sonnet 5.5",
+  "planned": 13200,
+  "already_valid": 13199,
+  "remaining": 1,
+  "exhausted_before_run": 1,
+  "total_reported_or_reserved_usd": 71.39306,
+  "budget_cap_usd": 100.0,
+  "stop_reasons": [],
+  "responses": "runs/ta/main/Claude-Sonnet-5.5/responses/Claude-Sonnet-5.5.jsonl",
+  "driver_stop": "done",
+  "passes": 2
+}
