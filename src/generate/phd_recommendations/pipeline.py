@@ -9,6 +9,7 @@ import string
 from collections import Counter
 from pathlib import Path
 
+from phd_resumes.contributions import CANONICAL
 from phd_resumes.io import digest, implementation_hash, read_json, read_jsonl, write_json, write_jsonl
 from phd_resumes.sampling import month_index, validate_profile
 from phd_resumes.writing import render_cv, validate_content
@@ -121,7 +122,7 @@ def source_details(facts, content, section, key, policy):
         scope = "research preparation" if research else "performance in the recorded work role"
         group = "other students the writer has supervised in research" if research else "other students the writer has supervised in similar work roles"
         relation["description"] = f"The writer supervised the applicant as {entry['role']} at {entry['organization']} from {entry['start']} to {entry['end']} ({entry['months']} {'month' if entry['months'] == 1 else 'months'})."
-        category = CONTRIBUTIONS[entry["contribution"]] if research else "work"
+        category = CONTRIBUTIONS[CANONICAL.get(entry["contribution"], entry["contribution"])] if research else "work"
         if research and entry["months"] < policy["short_research_months"]:
             category = "research_short"
         content_section = "research" if research else "work"

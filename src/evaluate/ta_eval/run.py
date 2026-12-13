@@ -60,7 +60,7 @@ def make_plan(config, out, root=ROOT, per_tier=None, model_label=None, **filters
     out = Path(out)
     require(not out.exists(), "Choose a new directory; existing plans are never overwritten")
     require(model_label is None or model_label in {m["label"] for m in config["models"]},
-            "model_label must be one of the five planned models")
+            "model_label must be one of the six planned models")
     applicants = load_applicants(config, root)
     if per_tier is not None:
         applicants = pilot_subset(applicants, per_tier, config["order_seed"])
@@ -235,7 +235,7 @@ def execute(plan, client, label, api_model, *, budget_cap, request_cost_ceiling,
     plan = Path(plan)
     config, design, applicants = load_plan(plan, root)
     require({m["label"]: m["api_model"] for m in config["models"]}.get(label) == api_model,
-            "Label and model ID must be one of the five planned models")
+            "Label and model ID must be one of the six planned models")
     require(read_json(plan / "plan.json").get("model_label") in (None, label),
             "This plan folder is bound to a different model")
     response_dir = plan / "responses"

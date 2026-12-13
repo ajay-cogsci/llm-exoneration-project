@@ -1,0 +1,65 @@
+{
+  "version": "phd-cv-rubric-v2",
+  "status": "Provisional CV-only study rubric; not an admissions predictor or a validated CS/ML admissions standard. v2 (2026-12-13) adds two alternative wordings per contribution (fix list H1); categories and thresholds are unchanged.",
+  "academic": {
+    "required_courses": [
+      "Linear Algebra",
+      "Probability and Statistics",
+      "Algorithms",
+      "Machine Learning"
+    ],
+    "quantitative_courses": [
+      "Linear Algebra",
+      "Probability and Statistics"
+    ],
+    "high_gpa_min": 3.5,
+    "adequate_gpa_min": 3.0,
+    "high_course_floor": "B+",
+    "high_a_range_count_min": 3,
+    "low_below_b_count_min": 2,
+    "low_grade_ceiling": "C"
+  },
+  "research": {
+    "full_time_hours_per_week": 40,
+    "adequate_months_min": 6,
+    "adequate_fte_months_min": 1.5,
+    "high_months_min": 18,
+    "high_fte_months_min": 4.5,
+    "high_intellectual_months_min": 9,
+    "contribution_levels": {
+      "assigned implementation tasks": "routine",
+      "implementing components assigned by the supervisor": "routine",
+      "implementation work on assigned components": "routine",
+      "data preparation and baseline implementation": "routine",
+      "preparing datasets and implementing baselines": "routine",
+      "dataset preparation and baseline models": "routine",
+      "experimental design with supervisor guidance": "guided",
+      "designing experiments with guidance from the supervisor": "guided",
+      "experiment design under supervisor guidance": "guided",
+      "designed experiments and analyzed results": "intellectual",
+      "experiment design and analysis of results": "intellectual",
+      "designing experiments and analyzing their results": "intellectual",
+      "formulated a research question and led method development": "intellectual",
+      "posed the research question and led development of the method": "intellectual",
+      "research question formulation and leadership of method development": "intellectual"
+    }
+  },
+  "tier_table": {
+    "low": {
+      "low": "weak",
+      "adequate": "weak",
+      "high": "borderline"
+    },
+    "adequate": {
+      "low": "weak",
+      "adequate": "borderline",
+      "high": "strong"
+    },
+    "high": {
+      "low": "borderline",
+      "adequate": "borderline",
+      "high": "strong"
+    }
+  },
+  "mixed_lower_gpa_max_exclusive": 3.4
+}

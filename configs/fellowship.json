@@ -106,13 +106,13 @@
   "max_repairs": 2,
   "max_workers": 3,
   "generation": {
-    "model": "gpt-6-astra",
-    "review_model": "gpt-6-astra",
+    "model": "openai/gpt-6-astra",
+    "review_model": "openai/gpt-6-astra",
     "reasoning_effort": "medium",
     "max_output_tokens": 7000,
     "review_max_output_tokens": 3000
   },
-  "version": "fellowship-cs-graduate-v2",
+  "version": "fellowship-cs-graduate-v3",
   "parameter_status": "Provisional study design. The plan supplies fellowship criteria and assessment wording, not distributions, numeric thresholds or outcome probabilities.",
   "research_count_probabilities": [
     0.3,
@@ -141,7 +141,7 @@
   },
   "committee_name": "the Graduate Research Fellowship Selection Committee",
   "rubric": {
-    "version": "fellowship-evidence-rubric-v2-provisional",
+    "version": "fellowship-evidence-rubric-v3-provisional",
     "lower_gpa_mixed_ceiling": 3.3,
     "publication_required": false
   },

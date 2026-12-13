@@ -345,3 +345,54 @@ class FellowshipWorkflowTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FellowshipV3TextFixTests(unittest.TestCase):
+    """v3 fixes H6-H10 (fix list section H, 2026-12-09)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.config = read_json(PROJECT/"configs/fellowship.json")
+        cls.rows = select_allocated(make_pool(cls.config),cls.config)
+        cls.texts = [render_application(r["facts"],fixture_content(r["facts"])) for r in cls.rows]
+
+    def test_gpa_close_to_listed_undergraduate_grades(self):
+        points = {"C":2.0,"C+":2.3,"B-":2.7,"B":3.0,"B+":3.3,"A-":3.7,"A":4.0}
+        for row in self.rows:
+            f = row["facts"]
+            grades = [points[c["grade"]] for c in f["coursework"] if c["level"] == "undergraduate"]
+            self.assertLessEqual(abs(f["undergraduate_gpa"] - sum(grades)/len(grades)), 0.3 + 1e-9)
+
+    def test_gpa_far_from_listed_grades_is_rejected(self):
+        facts = copy.deepcopy(self.rows[0]["facts"])
+        grades = {"C":2.0,"C+":2.3,"B-":2.7,"B":3.0,"B+":3.3,"A-":3.7,"A":4.0}
+        mean = sum(grades[c["grade"]] for c in facts["coursework"] if c["level"] == "undergraduate") / sum(c["level"] == "undergraduate" for c in facts["coursework"])
+        facts["undergraduate_gpa"] = round(mean + 0.31 if mean < 3.6 else mean - 0.31, 2)
+        self.assertTrue(validate_facts(facts,self.config))
+
+    def test_courses_end_at_term_ends(self):
+        for row in self.rows:
+            self.assertTrue(all(c["date"][5:] in {"05","12"} for c in row["facts"]["coursework"]))
+
+    def test_template_slips_are_gone(self):
+        for text in self.texts:
+            for slip in ("(s)", "..", "stated reference", "variation in brightness variation", "variation in document-length variation", "variation in seasonal variation", "variation in table-size variation"):
+                self.assertNotIn(slip,text)
+            for line in text.splitlines():
+                if line.startswith("Advanced "):
+                    name = line.split(":")[0]
+                    self.assertTrue(all(w[:1].isupper() for w in name.split()), name)
+
+    def test_low_level_phrases_do_not_share_one_wording(self):
+        contributions = [t for t in self.texts if "Contribution: Describe" in t]
+        self.assertEqual(contributions, [])
+        track = sum("Track views and downloads" in t for t in self.texts)
+        low = sum(any(l.startswith("Assessment: ") and ("views and downloads" in l or "materials are opened" in l or "downloads" in l) for l in t.splitlines()) for t in self.texts)
+        self.assertLess(track, low)
+
+    def test_strong_needs_high_academics_unless_research_and_proposal_are_top(self):
+        self.assertEqual(tier_from_dimensions({"academic":1,"research":2,"proposal":1,"broader_impacts":2}),"borderline")
+        self.assertEqual(tier_from_dimensions({"academic":1,"research":2,"proposal":2,"broader_impacts":1}),"strong")
+        self.assertEqual(tier_from_dimensions({"academic":2,"research":2,"proposal":1,"broader_impacts":1}),"strong")
+        gpa = {t:sum(r["facts"]["undergraduate_gpa"] for r in self.rows if r["strength"] == t)/self.config["allocation"][t] for t in ("borderline","strong")}
+        self.assertGreater(gpa["strong"], gpa["borderline"])

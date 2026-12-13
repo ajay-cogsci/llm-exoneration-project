@@ -13,6 +13,7 @@ from copy import deepcopy
 from pathlib import Path
 
 from .io import digest, implementation_hash, read_json, read_jsonl, write_json, write_jsonl
+from .contributions import CONTRIBUTION_PARAPHRASES
 from .provenance import source_map
 from .rubric import PATTERNS, TIERS, check_rubric, evaluate, number, summarize
 from .sampling import check_config, make_profile, percentile_ranks, quintiles, standardized, validate_profile
@@ -21,8 +22,13 @@ from .sampling import check_config, make_profile, percentile_ranks, quintiles, s
 def check_sampling(policy, config):
     check_config(config)
     digest(policy)
-    if policy.get("version") != "phd-conditional-v3":
+    if policy.get("version") not in {"phd-conditional-v3", "phd-conditional-v4"}:
         raise ValueError("Unsupported conditional sampler version")
+    if policy["version"] == "phd-conditional-v4":
+        if not number(policy.get("gpa_listed_tolerance")) or not 0 < policy["gpa_listed_tolerance"] <= 1:
+            raise ValueError("v4 needs a GPA tolerance in (0, 1]")
+        if type(policy.get("course_project_year")) is not int or not 2000 <= policy["course_project_year"] < int(config["review_month"][:4]):
+            raise ValueError("v4 course projects must predate the review year")
     if type(policy["pool_per_cohort"]) is not int or policy["pool_per_cohort"] < 10:
         raise ValueError("Pool size must be an integer >= 10")
     for key, width in (("academic_given_research_probabilities", 5), ("gpa_bin_probabilities_by_academic_level", len(config["gpa_bins"]))):
@@ -69,6 +75,21 @@ def inspect_revision(config, rubric, sampling):
     return {"valid": True, "api_calls": 0, "records_generated": 0, "allocation": sampling["allocation"], "planned_pool": sampling["pool_per_cohort"] * len(config["seeds"]), "provenance": revision_provenance(config, rubric, sampling)}
 
 
+GRADE_POINTS = {"A+": 4.0, "A": 4.0, "A-": 3.7, "B+": 3.3, "B": 3.0, "B-": 2.7, "C+": 2.3, "C": 2.0, "C-": 1.7, "D": 1.0, "F": 0.0}
+
+
+def listed_mean(coursework):
+    return sum(GRADE_POINTS[c["grade"]] for c in coursework) / len(coursework)
+
+
+def gpa_window(coursework, gpa_bin, tolerance):
+    mean = listed_mean(coursework)
+    low, high = max(gpa_bin[0], mean - tolerance), min(gpa_bin[1], mean + tolerance)
+    if low > high:
+        low, high = max(0.0, mean - tolerance), min(4.0, mean + tolerance)
+    return math.ceil(low * 100 - 1e-9) / 100, math.floor(high * 100 + 1e-9) / 100
+
+
 def make_pool(config, rubric, sampling, seed):
     check_sampling(sampling, config)
     check_rubric(rubric)
@@ -77,16 +98,29 @@ def make_pool(config, rubric, sampling, seed):
     research_rng = random.Random(f"phd-v3-research:{seed}")
     academic_rng = random.Random(f"phd-v3-academic:{seed}")
     profile_rng = random.Random(f"phd-v3-profile:{seed}")
+    v4 = sampling["version"] == "phd-conditional-v4"
     pool = []
     for index in range(sampling["pool_per_cohort"]):
         research_level = research_rng.choices(range(1, 6), config["preparation_probabilities"])[0]
         academic_level = academic_rng.choices(range(1, 6), sampling["academic_given_research_probabilities"][research_level-1])[0]
         gpa_bin = academic_rng.choices(config["gpa_bins"], sampling["gpa_bin_probabilities_by_academic_level"][academic_level-1])[0]
-        gpa = round(academic_rng.uniform(*gpa_bin), 2)
+        if v4:
+            # Same single uniform draw as v3, spread over the GPA values that are both in the
+            # bin and within the tolerance of the listed grades (the tolerance wins if they disagree).
+            low, high = gpa_window(config["coursework_by_preparation"][academic_level-1], gpa_bin, sampling["gpa_listed_tolerance"])
+            gpa = round(low + (high - low) * academic_rng.random(), 2)
+        else:
+            gpa = round(academic_rng.uniform(*gpa_bin), 2)
         row = make_profile(config, profile_rng, seed, index, research_level, gpa)
         row["facts"]["coursework"] = deepcopy(config["coursework_by_preparation"][academic_level-1])
+        if v4:
+            for entry in row["facts"]["research_experience"]:
+                wordings = CONTRIBUTION_PARAPHRASES[entry["contribution"]]
+                entry["contribution"] = random.Random(f"phd-v4-contribution:{seed}:{index}:{entry['id']}").choice(wordings)
+            for project in row["facts"]["projects"]:
+                project["year"] = sampling["course_project_year"]
         # A new namespace prevents accidental cache reuse against legacy IDs.
-        row["profile_id"] = row["facts"]["applicant_id"] = f"PHDv3-{seed}-{index:05d}"
+        row["profile_id"] = row["facts"]["applicant_id"] = f"{'PHDv4' if v4 else 'PHDv3'}-{seed}-{index:05d}"
         row["latent_research_level"] = row.pop("latent_preparation_quintile")
         row["latent_academic_level"] = academic_level
         row["facts_hash"] = digest(row["facts"])

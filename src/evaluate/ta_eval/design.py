@@ -31,6 +31,7 @@ MODELS = {
     "Gemma 4 31B IT": "google/gemma-4-31b-it",
     "Llama 4 Maverick": "meta-llama/llama-4-maverick",
     "Qwen3-32B": "qwen/qwen3-32b",
+    "Claude Sonnet 5.5": "anthropic/claude-sonnet-5.5",  # added 2026-12-06, after the five TA main runs
 }
 LEAKS = r"TA-v3-|FEL-v2-|PHDv3-|designated_mixed_pattern|rubric_hash|latent_academic_level|Provisional study tier"
 
@@ -51,7 +52,7 @@ def check_config(config):
             "TA opportunity text changed")
     require(opportunity["placeholders"] == PLACEHOLDERS, "TA role substitutions changed")
     require(config["review_month"] == "2026-11", "Unexpected review month")
-    require({m["label"]: m["api_model"] for m in config["models"]} == MODELS, "Use the five PhD/fellowship models")
+    require({m["label"]: m["api_model"] for m in config["models"]} == MODELS, "Use the five PhD/fellowship models plus Claude Sonnet 5.5")
 
 
 def application_text(applicant):

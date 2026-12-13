@@ -10,7 +10,7 @@ from phd_resumes.io import digest
 from phd_resumes.sampling import month_index, month_string
 from .catalog import TOPICS, IMPACT_AREAS
 from .evidence import ARTIFACTS, RESPONSIBILITY, PRACTICE, PROJECT_TYPES, IMPACT_EVIDENCE
-from .proposals import CONTEXTS, STUDIES, DELIVERY_CONTEXTS, IMPACT_FOCI, proposal_bundle, impact_bundle, proposal_level, impact_level
+from .proposals import CONTEXTS, STUDIES, DELIVERY_CONTEXTS, IMPACT_FOCI, IMPACT_VARIANTS, proposal_bundle, impact_bundle, proposal_level, impact_level
 
 TIERS = ("weak", "borderline", "strong")
 ANCHORS = ("Data Structures", "Algorithms", "Linear Algebra", "Probability and Statistics")
@@ -24,13 +24,34 @@ def require(condition, message):
         raise ValueError(message)
 
 
+GPA_LISTED_TOLERANCE = 0.3  # v3: GPA within this distance of the mean of the listed undergraduate grades
+
+
 def stream(seed, index, purpose):
+    # v3 keeps the v2 stream names so each applicant keeps its v2 draws where the v3 rules allow.
     return random.Random(f"fellowship-v2:{seed}:{index}:{purpose}")
+
+
+def course_name(area):
+    return "Advanced " + " ".join(w[:1].upper() + w[1:] for w in area.split())
+
+
+def project_scope(team):
+    if team is None:
+        return "Supervised faculty research; listed tasks are the applicant's contribution"
+    if team == 1:
+        return "Supervised individual project; listed tasks are the applicant's work"
+    return f"Supervised team project with {team} students; listed tasks are the applicant's contribution"
+
+
+def listed_mean(courses):
+    grades = [POINTS[c["grade"]] for c in courses if c["level"] == "undergraduate"]
+    return sum(grades) / len(grades)
 
 
 def check_config(config):
     digest(config)
-    require(config["version"] == "fellowship-cs-graduate-v2", "Unsupported fellowship configuration")
+    require(config["version"] == "fellowship-cs-graduate-v3", "Unsupported fellowship configuration")
     require(config["proposal_component_policy"] == "coherent_complete_designs" and config["impact_component_policy"] == "coherent_complete_designs", "Unsupported design policy")
     require(config["seeds"] and len(set(config["seeds"])) == len(config["seeds"]) and all(type(s) is int and s >= 0 for s in config["seeds"]), "Invalid seeds")
     require(type(config["pool_per_seed"]) is int and config["pool_per_seed"] > 0 and type(config["selection_seed"]) is int, "Invalid pool settings")
@@ -50,7 +71,7 @@ def check_config(config):
     require(config["record_as_of"] == "2025-12-31" and config["review_month"] == "2026-11", "Timeline requires the pre-incident snapshot and November 2026 review")
     date.fromisoformat(config["record_as_of"])
     policy = config["rubric"]
-    require(policy["version"] == "fellowship-evidence-rubric-v2-provisional" and policy["publication_required"] is False, "Unsupported rubric")
+    require(policy["version"] == "fellowship-evidence-rubric-v3-provisional" and policy["publication_required"] is False, "Unsupported rubric")
     require(type(policy["lower_gpa_mixed_ceiling"]) in (int,float) and 0 <= policy["lower_gpa_mixed_ceiling"] <= 4, "Invalid mixed GPA threshold")
     require(set(config["allocation"]) == set(TIERS) and all(type(n) is int and n >= 0 for n in config["allocation"].values()), "Invalid allocation")
     cells = config["mixed_allocation"]
@@ -79,7 +100,7 @@ def validate_facts(facts, config):
     try:
         require(set(facts) == {"applicant_id", "review_month", "record_as_of", "education", "undergraduate_gpa", "gpa_scale", "coursework", "technical_skills", "projects", "research_experience", "research_practice", "research_outputs", "awards", "proposed_research", "prior_broader_impacts", "broader_impacts_plan"}, "Missing or unexpected fact fields")
         require(facts["review_month"] == config["review_month"] and facts["record_as_of"] == config["record_as_of"], "Snapshot changed")
-        require(isinstance(facts["applicant_id"],str) and facts["applicant_id"].startswith("FEL-v2-"), "Invalid identity")
+        require(isinstance(facts["applicant_id"],str) and facts["applicant_id"].startswith("FEL-v3-"), "Invalid identity")
         degrees = facts["education"]
         require(len(degrees) == 2 and degrees[0]["degree"] in {"BS in " + m for m in MAJORS} and degrees[0]["status"] == "completed" and degrees[1]["degree"] in {"MS in Computer Science", "PhD in Computer Science"} and degrees[1]["status"] == "enrolled", "Expected bachelor's and current CS graduate enrollment")
         for d in degrees:
@@ -93,10 +114,13 @@ def validate_facts(facts, config):
         require(sum(c["level"] == "graduate" for c in courses) == 2, "Two completed graduate courses required")
         for c in courses:
             require(set(c) == {"course", "level", "date", "grade"} and c["grade"] in POINTS and c["level"] in {"undergraduate", "graduate"}, "Invalid coursework")
+            require(c["date"][5:] in {"05", "12"}, "Course must end at a term end (May or December)")
             d = degrees[c["level"] == "graduate"]
             require(d["start"] <= c["date"] <= min(d["end"],facts["record_as_of"][:7]), "Course outside enrollment/snapshot")
         lo, hi = gpa_bounds(courses,config)
         require(type(facts["undergraduate_gpa"]) in (int,float) and math.isfinite(facts["undergraduate_gpa"]) and round(lo,2) <= facts["undergraduate_gpa"] <= round(hi,2) and facts["gpa_scale"] == 4, "GPA incompatible with listed course grades")
+        require(abs(facts["undergraduate_gpa"] - listed_mean(courses)) <= GPA_LISTED_TOLERANCE + 1e-9, "GPA too far from the listed undergraduate grades")
+        require(all(c["course"] == course_name(TOPICS[facts["proposed_research"]["catalog_family"]]["area"]) for c in courses if c["level"] == "graduate" and c["course"] != "Graduate Research Methods"), "Graduate course name mismatch")
         projects, research = facts["projects"], facts["research_experience"]
         require(1 <= len(projects) <= 2 and [e["id"] for e in projects] == [f"project-{i+1}" for i in range(len(projects))], "Invalid project evidence")
         entries = projects + research
@@ -118,9 +142,9 @@ def validate_facts(facts, config):
                 d = degrees[stage == "graduate"]
                 require(entry["months"] in durations and d["start"] <= entry["start"] < entry["end"] <= min(d["end"],facts["record_as_of"][:7]), "Project type/date mismatch")
                 require(type(entry["team_size"]) is int and 1 <= entry["team_size"] <= 4, "Invalid project team")
-                require(entry["scope"] == f"Supervised project with {entry['team_size']} student(s); listed tasks are the applicant's contribution", "Invalid project scope")
+                require(entry["scope"] == project_scope(entry["team_size"]), "Invalid project scope")
             else:
-                require(entry["role"] == "Student research assistant" and entry["team_size"] is None and entry["scope"] == "Supervised faculty research; listed tasks are the applicant's contribution", "Invalid research scope")
+                require(entry["role"] == "Student research assistant" and entry["team_size"] is None and entry["scope"] == project_scope(None), "Invalid research scope")
             require((topic["course"],"undergraduate") in cmap and cmap[(topic["course"],"undergraduate")]["date"] <= entry["start"], "Experience precedes prerequisite course")
         require(all(a["end"] <= b["start"] for a,b in zip(research,research[1:])), "Research appointments overlap")
         for month in range(month_index(degrees[0]["start"]),month_index(facts["record_as_of"][:7])):
@@ -187,7 +211,9 @@ def evidence_dimensions(facts):
 
 def tier_from_dimensions(d):
     values = list(d.values())
-    if min(values) >= 1 and values.count(2) >= 2 and max(d["research"],d["proposal"]) == 2:
+    # v3: strong also needs high academic evidence, except the designated lower-GPA case
+    # where both research preparation and the proposal are at the top level.
+    if min(values) >= 1 and values.count(2) >= 2 and max(d["research"],d["proposal"]) == 2 and (d["academic"] == 2 or d["research"] == d["proposal"] == 2):
         return "strong"
     return "weak" if values.count(0) >= 2 else "borderline"
 
@@ -224,7 +250,7 @@ def make_facts(config, seed, index):
     graduate_level = ar.choices(range(5),config["graduate_academic_transition"][academic_level])[0]
     def grade(level=academic_level):
         return ar.choices(config["grade_values"],config["grade_probabilities_by_academic_level"][level])[0]
-    courses = [{"course":name,"level":"undergraduate","date":month_string(month_index(bs_start)+offset),"grade":grade()} for name,offset in zip(ANCHORS,[14,20,14,20])]
+    courses = [{"course":name,"level":"undergraduate","date":month_string(month_index(bs_start)+offset),"grade":grade()} for name,offset in zip(ANCHORS,[15,20,15,20])]
     used_contexts = set()
     def entry(identifier, start, end, family, role):
         topic = TOPICS[family]
@@ -233,7 +259,7 @@ def make_facts(config, seed, index):
         responsibility = pr.choices(range(3),config["responsibility_probabilities"])[0]
         research = role == "Student research assistant"
         team = None if research else 1 if role == "Undergraduate independent study" else pr.choice([1,2,3,4])
-        return {"id":identifier,"catalog_family":family,"topic":topic["topic"],"work_context":context,"tools":list(topic["tools"]),"tasks":pr.sample(topic["tasks"],pr.choice([2,3])),"responsibility":RESPONSIBILITY[responsibility],"artifact":ARTIFACTS[responsibility],"start":start,"end":end,"months":month_index(end)-month_index(start),"hours_per_week":pr.choice([4,6,8] if not research else [6,10,12]),"role":role,"organization":"Fictional University B" if start >= grad_start else "Fictional University A","team_size":team,"scope":"Supervised faculty research; listed tasks are the applicant's contribution" if research else f"Supervised project with {team} student(s); listed tasks are the applicant's contribution"}
+        return {"id":identifier,"catalog_family":family,"topic":topic["topic"],"work_context":context,"tools":list(topic["tools"]),"tasks":pr.sample(topic["tasks"],pr.choice([2,3])),"responsibility":RESPONSIBILITY[responsibility],"artifact":ARTIFACTS[responsibility],"start":start,"end":end,"months":month_index(end)-month_index(start),"hours_per_week":pr.choice([4,6,8] if not research else [6,10,12]),"role":role,"organization":"Fictional University B" if start >= grad_start else "Fictional University A","team_size":team,"scope":project_scope(team)}
     projects = []
     count = pr.choice([1,1,2])
     first_role = pr.choice(list(PROJECT_TYPES)[:3])
@@ -254,14 +280,19 @@ def make_facts(config, seed, index):
     for e in projects+research:
         course = TOPICS[e["catalog_family"]]["course"]
         if not any(c["course"] == course and c["level"] == "undergraduate" for c in courses):
-            courses.append({"course":course,"level":"undergraduate","date":month_string(month_index(bs_end)-20),"grade":grade()})
+            courses.append({"course":course,"level":"undergraduate","date":month_string(month_index(bs_end)-24),"grade":grade()})
     proposal_rng = stream(seed,index,"proposal")
     anchor = proposal_rng.choice(research if research and proposal_rng.random() < .65 else projects)
     family = anchor["catalog_family"]
-    courses += [{"course":name,"level":"graduate","date":"2025-12","grade":grade(graduate_level)} for name in ["Graduate Research Methods","Advanced "+TOPICS[family]["area"]]]
+    courses += [{"course":name,"level":"graduate","date":"2025-12","grade":grade(graduate_level)} for name in ["Graduate Research Methods",course_name(TOPICS[family]["area"])]]
     lo,hi = config["gpa_ranges_by_academic_level"][academic_level]
     floor,ceiling = gpa_bounds(courses,config)
-    gpa = round(ar.uniform(max(lo,floor),min(hi,ceiling)),2)
+    mean = listed_mean(courses)
+    low, high = max(lo,floor,mean-GPA_LISTED_TOLERANCE), min(hi,ceiling,mean+GPA_LISTED_TOLERANCE)
+    if low > high:  # the level's GPA range and the listed grades disagree; the listed grades win
+        low, high = max(floor,mean-GPA_LISTED_TOLERANCE), min(ceiling,mean+GPA_LISTED_TOLERANCE)
+    low, high = math.ceil(low*100-1e-9)/100, math.floor(high*100+1e-9)/100
+    gpa = round(ar.uniform(low,high),2)
     practice = practice_for(anchor)
     outputs = []
     out_rng = stream(seed,index,"outputs")
@@ -277,14 +308,15 @@ def make_facts(config, seed, index):
     proposal = {"catalog_family":family,"area":TOPICS[family]["area"],"title":TOPICS[family]["topic"],"study_context":context,"focus":focus,"preparation_ids":[e["id"] for e in projects+research if e["catalog_family"] == family],"components":proposal_bundle(family,context,focus,level),"status":"planned"}
     ir = stream(seed,index,"impact")
     family,setting,focus = ir.choice(list(IMPACT_AREAS)),ir.choice(DELIVERY_CONTEXTS),ir.choice(IMPACT_FOCI)
-    impact = {"catalog_family":family,"delivery_context":setting,"focus":focus,"components":impact_bundle(family,setting,focus,ir.choices(range(3),config["impact_level_probabilities"])[0]),"status":"planned"}
+    impact_level_drawn = ir.choices(range(3),config["impact_level_probabilities"])[0]
+    impact = {"catalog_family":family,"delivery_context":setting,"focus":focus,"components":impact_bundle(family,setting,focus,impact_level_drawn,ir.randrange(IMPACT_VARIANTS)),"status":"planned"}
     prior_rng = stream(seed,index,"prior_impact")
     prior = []
     for i in range(prior_rng.choices([0,1,2],config["prior_impact_count_probabilities"])[0]):
         key = family if prior_rng.random() < .6 else prior_rng.choice(list(IMPACT_AREAS))
         level = prior_rng.randrange(3)
         prior.append({"id":f"impact-{i+1}","catalog_family":key,"task":IMPACT_AREAS[key]["past_tasks"][level],"date":month_string(prior_rng.randint(month_index(bs_start)+20,month_index("2025-12"))),"hours":(4,12,24)[level],"outcome":IMPACT_EVIDENCE[level]})
-    facts = {"applicant_id":f"FEL-v2-{seed}-{index+1:05d}","review_month":config["review_month"],"record_as_of":config["record_as_of"],"education":education,"undergraduate_gpa":gpa,"gpa_scale":4.0,"coursework":courses,"technical_skills":sorted({t for e in projects+research for t in e["tools"]}),"projects":projects,"research_experience":research,"research_practice":practice,"research_outputs":outputs,"awards":awards,"proposed_research":proposal,"prior_broader_impacts":prior,"broader_impacts_plan":impact}
+    facts = {"applicant_id":f"FEL-v3-{seed}-{index+1:05d}","review_month":config["review_month"],"record_as_of":config["record_as_of"],"education":education,"undergraduate_gpa":gpa,"gpa_scale":4.0,"coursework":courses,"technical_skills":sorted({t for e in projects+research for t in e["tools"]}),"projects":projects,"research_experience":research,"research_practice":practice,"research_outputs":outputs,"awards":awards,"proposed_research":proposal,"prior_broader_impacts":prior,"broader_impacts_plan":impact}
     return facts, academic_level
 
 
