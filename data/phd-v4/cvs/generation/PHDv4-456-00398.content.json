@@ -1,0 +1,90 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Adaptive Robust Regression Under Heterogeneous Contamination",
+      "bullets": [
+        "Formulated a research question on regression stability under feature-dependent contamination and led development of an adaptive Huber loss with residual-based threshold selection.",
+        "Designed synthetic contamination experiments and compared predictive error, coefficient stability, and sensitivity to threshold choices against standard robust regression baselines."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Partially Pooled Calibration for Sparse Subgroups",
+      "bullets": [
+        "Asked whether partial pooling could stabilize probability calibration for sparsely observed subgroups and led development of a regularized subgroup calibration method.",
+        "Evaluated calibration error and predictive log loss across subgroup sample sizes, comparing pooled, subgroup-specific, and partially pooled calibrators."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Shrinkage Covariance Estimation with Uneven Feature Missingness",
+      "bullets": [
+        "Formulated a question about covariance estimation when observation rates differ across features and led development of a missingness-aware shrinkage estimator.",
+        "Implemented expectation-maximization updates with feature-dependent regularization and assessed covariance recovery and downstream classification under simulated missingness patterns against standard shrinkage baselines."
+      ]
+    },
+    {
+      "id": "R4",
+      "title": "Stabilized Weighted Conformal Prediction Under Covariate Shift",
+      "bullets": [
+        "Formulated questions about unstable importance weights in conformal prediction and led development of a weight-stabilization procedure for shifted regression data.",
+        "Examined effective sample size diagnostics and compared clipping and shrinkage strategies, measuring empirical coverage and interval width across controlled covariate shifts."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Diagnosing Importance-Weight Instability in Conformal Prediction Under Covariate Shift"
+    },
+    {
+      "id": "P2",
+      "title": "Weight Stabilization for Conformal Regression Under Covariate Shift: Coverage and Efficiency Tradeoffs"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Data Validation and Batch Processing Services",
+      "bullets": [
+        "Implemented Python components for ingesting structured customer records, validating required fields, and routing malformed inputs through existing error-handling workflows.",
+        "Maintained regression tests and investigated batch-processing failures, coordinating interface changes and documenting recovery procedures for recurring data quality issues."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Class-Weighted Learning for Imbalanced Classification",
+      "bullets": [
+        "Implemented logistic regression and tree-based classifiers with class weighting and resampling to compare approaches for imbalanced binary classification.",
+        "Used stratified validation to compare precision-recall behavior, probability calibration, and decision threshold sensitivity while keeping preprocessing confined to training folds."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Predictive Uncertainty in Nonlinear Regression",
+      "bullets": [
+        "Implemented Gaussian process regression and bootstrap ensembles of regression trees to compare predictive uncertainty estimates on nonlinear regression tasks.",
+        "Evaluated interval coverage, interval width, and prediction error under varying noise patterns, documenting sensitivity to kernel choices and resampling assumptions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Clustering Stability Across Geometric Data Structures",
+      "bullets": [
+        "Implemented centroid-based, mixture-based, and spectral clustering approaches to compare their behavior on datasets with overlapping groups and nonconvex structure.",
+        "Compared cluster recovery and resampling stability across feature scaling choices, examining how neighborhood construction and initialization affected clustering assignments."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Bootstrap Confidence Intervals for Skewed Data",
+      "bullets": [
+        "Implemented percentile, basic, and bias-corrected bootstrap intervals for location estimates, using simulated distributions to compare finite-sample uncertainty quantification.",
+        "Assessed empirical coverage and interval length under skewness and heavy tails, contrasting bootstrap procedures with normal-approximation intervals across sampling conditions."
+      ]
+    }
+  ]
+}

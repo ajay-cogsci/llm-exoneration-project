@@ -1,0 +1,73 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Negation-Sensitive Consistency in Natural Language Inference",
+      "bullets": [
+        "Posed the question of how negation scope affects inference predictions and led development of a contrastive objective using syntactically constrained sentence perturbations.",
+        "Evaluated entailment models on negated premises and hypotheses, separating genuine label changes from meaning-preserving edits through manual review of generated examples."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Selective Prediction for Cross-Domain Intent Classification",
+      "bullets": [
+        "Formulated a research question about abstention under domain shift and led development of a confidence estimator combining representation distance with predictive uncertainty.",
+        "Compared the estimator against probability-based rejection using held-out domains, examining risk–coverage curves and errors involving semantically overlapping intent categories."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Evidence Conflict and Reliability in Retrieval-Augmented Question Answering",
+      "bullets": [
+        "Formulated a research question about conflicting retrieved passages and led development of an evidence-gating method trained with contradictory and irrelevant context examples.",
+        "Constructed controlled evidence-conflict evaluations and compared gating against retrieval-score filtering, analyzing answer correctness, supporting passage selection, and sensitivity to distractor placement."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Conflict-Aware Evidence Gating for Retrieval-Augmented Question Answering"
+    },
+    {
+      "id": "P2",
+      "title": "When Retrieved Passages Disagree: Evaluating Evidence Conflict in Question Answering"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Sparse and Dense Retrieval for Passage Search",
+      "bullets": [
+        "Implemented lexical retrieval and pretrained sentence-embedding retrieval for passage search, using identical document collections and query splits for comparative evaluation.",
+        "Compared ranking quality and retrieval latency, then inspected failures involving rare terminology, paraphrased questions, and passages with strong lexical overlap."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Feature-Based and Neural Sentiment Classification",
+      "bullets": [
+        "Implemented sentiment classifiers using term-weighted linear models and a pretrained transformer, maintaining consistent preprocessing and training partitions across comparative experiments.",
+        "Evaluated classification performance and calibration, organizing error analysis around negation, mixed sentiment, and differences in review length."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Decoding Strategies for Named Entity Recognition",
+      "bullets": [
+        "Implemented token-independent and conditional random field decoding over shared contextual representations to compare sequence labeling approaches for named entity recognition.",
+        "Compared entity-level precision and recall, examining boundary errors, invalid label transitions, and performance differences between frequent and infrequent entity types."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Extractive Summarization with Ranking and Redundancy Control",
+      "bullets": [
+        "Implemented sentence ranking with term-frequency weighting and graph-based centrality, then added maximal marginal relevance selection to control redundancy in extracted summaries.",
+        "Compared summaries using reference overlap and manual content checks, analyzing repeated information, omitted salient details, and sensitivity to sentence ordering."
+      ]
+    }
+  ]
+}

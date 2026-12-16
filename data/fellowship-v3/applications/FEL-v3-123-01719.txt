@@ -1,0 +1,87 @@
+Applicant FEL-v3-123-01719
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2020-09 to 2025-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-08 to 2031-08 (enrolled; expected completion)
+Undergraduate GPA: 3.62/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A- | undergraduate, 2021-12
+Algorithms: A- | undergraduate, 2022-05
+Linear Algebra: A- | undergraduate, 2021-12
+Probability and Statistics: A- | undergraduate, 2022-05
+Scientific Computing: A | undergraduate, 2023-05
+Programming Languages: A | undergraduate, 2023-05
+Graduate Research Methods: A | graduate, 2025-12
+Advanced Programming Languages: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, abstract syntax trees, pandas
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2024-09 to 2025-05 | 8 months; 8 hours/week
+Reproducible Scientific Table Processing
+Inputs: public environmental analysis workflows.
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Reproduced summary tables from raw public scientific inputs using Python and pandas within a supervised undergraduate capstone team.
+- Recorded software dependencies for the team's reproducible processing of public scientific tables under supervision.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+Graduate course project, Fictional University B | 2025-10 to 2025-12 | 2 months; 4 hours/week
+Scientific Table Schema Checks
+Inputs: public municipal-data analysis workflows.
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Wrote data-schema checks for public scientific tables using Python and pandas in a supervised graduate course team project.
+- Reproduced summary tables from raw inputs as part of the course project's public scientific table processing tasks.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 12 hours/week
+Static Checks for Programming Exercises
+Inputs: public numeric-computation example programs.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, abstract syntax trees, Git
+- Implemented syntax-tree traversal using Python and abstract syntax trees for static checks of small programming exercises as a supervised research assistant.
+- Wrote checks for selected code patterns and documented false-positive cases within the supervised faculty research.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+
+RESEARCH OUTPUTS
+reproducible processing of public scientific tables | 2025-05 | Coauthored preprint; not peer reviewed; source: Reproducible Scientific Table Processing (2024-09 to 2025-05).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Static Checks for Programming Exercises': Proposed a diagnostic comparison, explained its purpose and recorded what evidence would distinguish alternative explanations.
+Independence - Research supervisor on 'Static Checks for Programming Exercises': Diagnosed implementation problems and justified analysis choices before bringing the results to supervisory review.
+Collaboration - Research supervisor on 'Static Checks for Programming Exercises': Coordinated review of the analysis, resolved integration questions and documented revisions so collaborators could reproduce the work.
+
+PROPOSED RESEARCH
+Area: Programming languages
+Topic: static checks for small programming exercises
+Question: How does variation in nesting depth affect false warnings from syntax-pattern checks on public list-processing example programs?
+Rationale: A warning rule that matches a useful surface pattern can still generate false positives when surrounding program context changes its meaning.
+Contribution: Identify contexts where additional syntax information reduces false warnings and document cases where that extra complexity still misses the intended distinction.
+Method: Vary nesting depth in examples reserved by program family, define labeling rules before tuning, and have a collaborator independently recheck a subset of warning labels.
+Comparison: Use context-free pattern matching on the same manually checked examples as the reference method.
+Evaluation: Report precision and recall by context with uncertainty intervals, adjudicate labeling disagreements, and evaluate on program families excluded from rule tuning.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Manual labels and template overlap can distort apparent gains; publish the labeling rules and repeat analysis after excluding near-duplicate program families.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Student research groups reusing public-data analysis code
+Goal: Reduce avoidable setup and data-checking obstacles when students reuse computational analyses. The learning task is adapting an example.
+Activity: Develop a lightweight reproducibility checklist with an executable example and a troubleshooting guide.
+Delivery: Arrange a pilot with volunteer learners at a campus learning centre, revise the steps they found difficult and run a follow-up session.
+Access: Use small public inputs, explicit environment instructions and text-based checks that run without specialized hardware.
+Assessment: Give a short task on adapting an example before and after the activity, review common mistakes and revise the materials using optional feedback.

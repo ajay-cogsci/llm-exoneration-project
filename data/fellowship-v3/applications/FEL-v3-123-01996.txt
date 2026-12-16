@@ -1,0 +1,70 @@
+Applicant FEL-v3-123-01996
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2017-09 to 2022-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-01 to 2030-01 (enrolled; expected completion)
+Undergraduate GPA: 3.14/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A- | undergraduate, 2018-12
+Algorithms: B+ | undergraduate, 2019-05
+Linear Algebra: B | undergraduate, 2018-12
+Probability and Statistics: B- | undergraduate, 2019-05
+Scientific Computing: B | undergraduate, 2020-05
+Graduate Research Methods: A | graduate, 2025-12
+Advanced Scientific Computing: C+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, pandas
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2022-01 to 2022-05 | 4 months; 8 hours/week
+Course Project in Reproducible Scientific Table Processing
+Inputs: public bibliographic analysis workflows.
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Assembled a scripted data-cleaning workflow using Python and pandas for public scientific tables in a supervised undergraduate team course project.
+- Recorded software dependencies and reproduced summary tables from raw inputs as contributions to the course project's reproducible processing workflow.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH EXPERIENCE
+No research appointment reported. Course-based preparation is listed separately.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Course Project in Reproducible Scientific Table Processing': Worked on the assigned question; the supervisor proposed the next diagnostic step.
+Independence - Project supervisor on 'Course Project in Reproducible Scientific Table Processing': Used step-by-step supervisory guidance to diagnose implementation errors and organize the analysis.
+Collaboration - Project supervisor on 'Course Project in Reproducible Scientific Table Processing': Shared working files for review; collaborators requested additional explanation before they could use the contribution.
+
+PROPOSED RESEARCH
+Area: Scientific computing
+Topic: reproducible processing of public scientific tables
+Question: How does variation in missing-value conventions affect fault detection by lightweight checks in public bibliographic analysis workflows?
+Rationale: A workflow can run successfully while producing a misleading table; examining silent processing faults can distinguish successful execution from reliable reuse.
+Contribution: Characterize which silent processing failures inexpensive checks detect and which require contextual knowledge beyond schema validation.
+Method: Define fault categories before writing checks, vary missing-value conventions, and reserve workflows and fault instances for evaluating schema-only and combined checks.
+Comparison: Compare unchecked workflows, schema-only checks and the combined check set on identical fault cases.
+Evaluation: Report detection and false-alarm rates on held-out workflows with category-specific intervals; test whether conclusions change when fault prevalence differs.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Injected faults need not match real processing failures; disclose the fault taxonomy and distinguish detection coverage from claims about complete analytical correctness.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2023-03 | 12 hours | facilitated a tutorial activity for a study group. Delivered the planned activity, retained the materials and recorded participant questions for revision.
+2025-02 | 4 hours | checked setup instructions for a student tutorial. Prepared a single activity resource and shared it with the organizing group.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Instructors and students learning reproducible computational analysis
+Goal: Make a small reproducible analysis example easier to use in introductory teaching. The learning task is interpreting an example.
+Activity: Create an openly licensed tutorial with runnable examples, dependency instructions and an instructor guide.
+Delivery: Pilot the activity with volunteer learners through a community education programme, rework the difficult steps and schedule a follow-up session.
+Access: Include text alternatives for figures, small downloadable inputs and instructions for running examples on ordinary laptops.
+Assessment: Compare responses to a short task on interpreting an example before and after the activity, examine frequent mistakes and use optional feedback to revise the materials.

@@ -1,0 +1,46 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Probability Calibration Under Covariate Shift",
+      "bullets": [
+        "Designed experiments under supervisor guidance to compare logistic regression and boosted tree calibration under controlled shifts in tabular feature distributions.",
+        "Evaluated sigmoid and isotonic calibration using held-out splits, reliability diagrams, and bootstrap uncertainty estimates, documenting sensitivity to calibration sample composition."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Probability Calibration for Tabular Classifiers Under Controlled Covariate Shift"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Batch Data Validation and Processing",
+      "bullets": [
+        "Implemented Python validation routines for incoming tabular records, checking required fields, type consistency, and duplicate entries before downstream processing.",
+        "Maintained batch processing components, added regression tests for malformed inputs, and investigated failures using application logs and reproducible test cases."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Regression With Correlated Predictors",
+      "bullets": [
+        "Implemented ridge, lasso, and elastic net regression comparisons using standardized features and cross-validation for selecting regularization settings.",
+        "Compared prediction error and coefficient stability across resampled datasets, examining how correlated predictors affected variable selection and shrinkage."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Missing-Data Imputation for Tabular Classification",
+      "bullets": [
+        "Implemented preprocessing pipelines comparing median and nearest-neighbor imputation before logistic regression, fitting all transformations within training folds.",
+        "Evaluated classification performance under random and feature-dependent missingness, examining sensitivity to missingness indicators and the choice of imputation method."
+      ]
+    }
+  ]
+}

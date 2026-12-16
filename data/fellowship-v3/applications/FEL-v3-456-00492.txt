@@ -1,0 +1,96 @@
+Applicant FEL-v3-456-00492
+
+EDUCATION
+BS in Software Engineering, Fictional University A | 2019-09 to 2024-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 2.78/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B+ | undergraduate, 2020-12
+Algorithms: B | undergraduate, 2021-05
+Linear Algebra: B- | undergraduate, 2020-12
+Probability and Statistics: C+ | undergraduate, 2021-05
+Introduction to Machine Learning: C+ | undergraduate, 2022-05
+Programming Languages: B | undergraduate, 2022-05
+Graduate Research Methods: B+ | graduate, 2025-12
+Advanced Computer Vision: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, NetworkX, NumPy, PyTorch, Python, abstract syntax trees
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-06 to 2023-11 | 5 months; 6 hours/week
+Small-Image Classification Capstone
+Inputs: public handwritten-symbol image collections.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, PyTorch, NumPy
+- Trained a compact image classifier on public handwritten-symbol images using Python and PyTorch as part of a supervised undergraduate team capstone.
+- Applied simple input transformations and summarized classification errors for the capstone comparison of small-image classification under input changes.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+Undergraduate course project, Fictional University A | 2024-01 to 2024-05 | 4 months; 8 hours/week
+Transportation Graph Search Course Project
+Inputs: public walking-route networks.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, NetworkX
+- Constructed graphs from public walking-route tables using Python and NetworkX as part of a supervised undergraduate team course project.
+- Compared path-search times on sampled transportation graphs and tested disconnected graph cases for the course project.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2023-08 to 2024-05 | 9 months; 12 hours/week
+Small-Image Classification Research Assistance
+Inputs: public natural-scene image collections.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, PyTorch, NumPy
+- Loaded public small-image datasets from natural-scene image collections as a student research assistant contributing to supervised faculty research.
+- Applied simple input transformations and trained a compact image classifier using Python and PyTorch for classification under input changes.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 6 hours/week
+Static Checking Research Assistance
+Inputs: public string-processing example programs.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, abstract syntax trees, Git
+- Implemented abstract syntax-tree traversal in Python for static checks on small programming exercises as a student assistant in supervised faculty research.
+- Documented false-positive cases from static checks on public string-processing example programs within the supervised research.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+
+RESEARCH OUTPUTS
+small-image classification under input changes | 2024-05 | Coauthored preprint; not peer reviewed; source: Small-Image Classification Research Assistance (2023-08 to 2024-05).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Small-Image Classification Research Assistance': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Research supervisor on 'Small-Image Classification Research Assistance': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Research supervisor on 'Small-Image Classification Research Assistance': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Computer vision
+Topic: small-image classification under input changes
+Question: How does variation in training-set size affect the benefit and cost of training augmentation on public handwritten-symbol image collections?
+Rationale: An augmentation can improve transformed-image accuracy while harming unchanged images, making aggregate accuracy an incomplete guide to robustness.
+Contribution: Map where an augmentation improves transformed-image performance without unacceptable loss on unchanged inputs, including settings where the tradeoff reverses.
+Method: Compare augmentations across training-set size under matched training budgets, retaining held-out unchanged images alongside transformed test inputs.
+Comparison: Compare with an unaugmented classifier and a fixed combined-augmentation baseline using the same train and test split.
+Evaluation: Report unchanged and transformed accuracy together with training time, separating results by transformation intensity.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Testing both input types reveals tradeoffs, while transformation settings chosen during development may still favor the selected augmentation.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2024-09 | 4 hours | adapted introductory programming exercises. Prepared a single activity resource and shared it with the organizing group.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Instructors and students learning reproducible computational analysis
+Goal: Make a small reproducible analysis example easier to use in introductory teaching. The learning task is interpreting an example.
+Activity: Create an openly licensed tutorial with runnable examples, dependency instructions and an instructor guide.
+Delivery: Seek a host at a campus learning centre, offer a guided pilot activity and collect participant questions for a revised version.
+Access: Offer the materials without a participation fee and provide worked examples suitable for learners using ordinary laptops or printed instructions.
+Assessment: Record activity completion and questions about interpreting an example; use participant comments to revise the examples and instructions after the pilot.

@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Image Preprocessing for Corruption Robustness Evaluation",
+      "bullets": [
+        "Implemented assigned image resizing, normalization, and blur transformations according to an existing evaluation protocol for image classification.",
+        "Checked transformed images for formatting errors and organized classifier predictions by corruption type for review by the research team."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Supply Tracking and Delivery Coordination",
+      "bullets": [
+        "Checked incoming deliveries against packing slips, recorded missing items, and routed discrepancies to the appropriate staff.",
+        "Maintained supply logs, organized storage areas, and prepared routine replenishment requests based on stock checks."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Nearest-Neighbor Baseline for Handwritten Digit Recognition",
+      "bullets": [
+        "Implemented a nearest-neighbor classifier using normalized grayscale pixel vectors and separate training, validation, and test partitions.",
+        "Compared validation performance across neighborhood sizes and inspected confusion matrices to identify commonly confused digit categories."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Environmental Time Series Independent Study",
+      "bullets": [
+        "Aligned public temperature sensor time series and identified missing observations during a supervised undergraduate independent study.",
+        "Plotted forecast residuals as part of assigned work on forecasting from public environmental time series."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Reproducible Scientific Tables Course Project",
+      "bullets": [
+        "Recorded software dependencies for public transport analysis workflows as a contributor to a supervised graduate course team project.",
+        "Reproduced summary tables from raw inputs while working on reproducible processing of public scientific tables."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "River-Level Forecasting Research Assistance",
+      "bullets": [
+        "Aligned public river-level sensor time series and identified missing observations as a student research assistant under faculty supervision.",
+        "Plotted forecast residuals for public river-level measurement series as part of assigned environmental forecasting research tasks."
+      ]
+    }
+  ]
+}

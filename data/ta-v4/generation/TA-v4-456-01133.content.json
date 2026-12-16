@@ -1,0 +1,29 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Enrolment Records",
+      "bullets": [
+        "Designed related tables and key constraints for course enrolment records using SQL and SQLite.",
+        "Checked missing values and duplicate records in course enrolment data for the database project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Event Ordering Structures",
+      "bullets": [
+        "Implemented linked structures and traversal operations in Python for an event ordering course project.",
+        "Compared alternative data structures for the recorded operations and documented operation costs and boundary cases."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Local Book Search Interface",
+      "bullets": [
+        "Implemented event handling and input validation for a local book search interface using JavaScript, HTML, and CSS.",
+        "Documented the book search interface and its local data flow for the web programming project."
+      ]
+    }
+  ]
+}

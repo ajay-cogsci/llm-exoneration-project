@@ -1,0 +1,34 @@
+Applicant PHDv4-456-00830
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.81/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-05 to 2026-11 | 10 hours/week
+Surface Defect Classification with Visual Feature Baselines
+Contribution: data preparation and baseline implementation.
+- Prepared labeled surface images by checking annotation consistency, standardizing image dimensions, and separating training and evaluation sets by source specimen.
+- Implemented assigned logistic regression baselines using intensity histograms and gradient features, and reviewed confusion matrices to document recurring classification errors.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2023-11 to 2025-09 | 40 hours/week
+Inventory and Order Processing Support
+- Checked incoming deliveries against purchase records, documented discrepancies, and coordinated with warehouse staff to resolve missing or incorrectly supplied items.
+- Maintained order paperwork, tracked pending fulfillment requests, and communicated shipment status to customers using information provided by dispatch staff.
+
+TECHNICAL PROJECTS
+Nearest Neighbor Baseline for Grayscale Image Classification | technical course project, 2025
+- Implemented a nearest neighbor image classifier using flattened grayscale inputs, consistent pixel scaling, and separate training, validation, and test partitions.
+- Compared distance metrics and neighborhood settings on validation data, then inspected misclassified images for sensitivity to background variation and object alignment.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

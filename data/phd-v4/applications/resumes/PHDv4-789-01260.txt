@@ -1,0 +1,36 @@
+Applicant PHDv4-789-01260
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.80/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-11 to 2026-11 | 10 hours/week
+Negation Sensitivity in Sentiment Classification
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance comparing sentiment classifiers on original reviews and manually checked variants containing negation or polarity shifts.
+- Evaluated prediction consistency across lexical and neural baselines, examining errors by negation placement and documenting limitations of controlled text edits.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2025-08 to 2025-11 | 10 hours/week
+Inventory and Order Processing Support
+- Checked incoming deliveries against packing slips, recorded discrepancies, and organized received items in designated storage areas.
+- Prepared order paperwork, maintained stock records, and coordinated routine collection arrangements with colleagues during scheduled shifts.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of News Topic Classifiers | technical course project, 2025
+- Implemented term frequency and TF-IDF representations for news classification, comparing multinomial naive Bayes with logistic regression on shared data splits.
+- Evaluated macro F score and classwise recall, inspecting confusion patterns and vocabulary coverage to explain differences between feature configurations.
+Recurrent and Convolutional Models for Sequence Labeling | technical course project, 2025
+- Implemented recurrent and temporal convolutional baselines for part-of-speech tagging, using shared tokenization, embedding dimensions, and training splits for comparison.
+- Compared token accuracy across frequent and unseen words, inspecting sentence-level predictions to characterize contextual errors and padding-related implementation issues.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

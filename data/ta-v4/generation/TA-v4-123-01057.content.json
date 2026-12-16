@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Enrolment Database",
+      "bullets": [
+        "Designed related tables and key constraints for course enrolment records using SQL and SQLite.",
+        "Documented the schema and example queries, and checked missing values and duplicate records in the enrolment data."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Represented course prerequisite connections using adjacency lists in an individual Java project that used Git.",
+        "Tested connected, disconnected and cyclic examples of the course prerequisite graph as part of the project."
+      ]
+    }
+  ]
+}

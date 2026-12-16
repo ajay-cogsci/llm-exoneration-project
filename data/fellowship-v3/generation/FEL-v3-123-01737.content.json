@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Environmental Time Series Forecasting",
+      "bullets": [
+        "Aligned public environmental sensor time series and identified missing observations as part of a supervised undergraduate team course project.",
+        "Plotted forecast residuals for the team's environmental time series forecasting work using Python."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Public Data Query Performance",
+      "bullets": [
+        "Loaded public tables into a relational database using SQLite for a supervised undergraduate team course project on query performance.",
+        "Wrote SQL aggregation and join queries and compared indexed with unindexed queries on the public tabular data."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Database Query Research Assistance",
+      "bullets": [
+        "Wrote SQL aggregation and join queries for public tabular data as a student research assistant under faculty supervision.",
+        "Compared indexed and unindexed queries in SQLite as an assigned contribution to supervised research on public tabular data."
+      ]
+    }
+  ]
+}

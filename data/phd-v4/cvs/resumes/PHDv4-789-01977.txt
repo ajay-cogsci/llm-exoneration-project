@@ -1,0 +1,33 @@
+Applicant PHDv4-789-01977
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.12/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-04 to 2026-11 | 10 hours/week
+Visual Baselines for Pavement Surface Classification
+Contribution: data preparation and baseline implementation.
+- Prepared pavement image collections by checking surface labels, removing duplicate photographs, and organizing training and evaluation splits by collection location.
+- Implemented assigned baselines using grayscale intensity histograms and linear support vector machines; inspected confusion matrices and misclassified images under varying illumination.
+
+PUBLICATIONS
+Pavement Surface Classification with Intensity Histogram Baselines: Data Preparation and Illumination Sensitivity. Regional applied computing conference, 2026-10; published; author position 1.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2026-01 to 2026-04 | 10 hours/week
+Inventory Records and Order Processing
+- Checked incoming delivery paperwork against purchase orders, recorded discrepancies, and routed incomplete records to the appropriate staff for follow-up.
+- Maintained inventory logs, organized order documents, and coordinated routine stock checks with colleagues during scheduled operations shifts.
+
+TECHNICAL PROJECTS
+Leaf Silhouette Classification with Shape Descriptors | technical course project, 2025
+- Implemented a nearest neighbor baseline for leaf image classification using silhouette area, perimeter, and bounding box proportions as input features.
+- Applied consistent foreground thresholding and feature normalization, then examined classification errors associated with overlapping leaves and incomplete silhouettes.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

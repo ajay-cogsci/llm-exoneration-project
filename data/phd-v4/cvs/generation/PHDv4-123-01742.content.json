@@ -1,0 +1,41 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Predictive Uncertainty Under Covariate Shift",
+      "bullets": [
+        "Designed experiments with supervisor guidance to assess split conformal prediction under covariate shift, using controlled changes in feature distributions.",
+        "Compared interval coverage and width across calibration strategies, documenting how calibration sample composition affected uncertainty estimates on synthetic regression tasks."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Fulfillment Support",
+      "bullets": [
+        "Checked incoming deliveries against packing lists, recorded discrepancies, and routed damaged or missing items to the appropriate staff for follow-up.",
+        "Prepared outgoing orders, maintained stockroom organization, and updated inventory logs to support routine replenishment and daily handovers."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented ridge and lasso regression pipelines with standardized features, selecting regularization strengths through cross-validation on synthetic and tabular datasets.",
+        "Compared held-out prediction error and coefficient stability across correlated feature settings, examining how regularization affected variable selection."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Probability Calibration for Imbalanced Classification",
+      "bullets": [
+        "Implemented logistic regression and random forest classifiers with sigmoid and isotonic calibration, separating model fitting, calibration, and evaluation data.",
+        "Compared reliability diagrams, Brier scores, and precision-recall curves across class imbalance settings, distinguishing probability calibration from classification ranking."
+      ]
+    }
+  ]
+}

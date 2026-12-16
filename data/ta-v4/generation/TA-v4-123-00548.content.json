@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Assisted with introductory programming lab sessions covering debugging and functions as a teaching assistant.",
+        "Answered student questions about debugging and functions during office hours for introductory programming."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Library Catalogue Program",
+      "bullets": [
+        "Implemented a menu-driven library catalogue program in Python using functions and collections to manage records.",
+        "Tested representative inputs, recorded expected outputs, and documented how library catalogue records are added, searched, and updated."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Implemented graph traversal and a route or ordering routine in Python for a course prerequisite graph.",
+        "Represented prerequisite connections using adjacency lists and explained algorithm choices and computational complexity, using Git for the project."
+      ]
+    }
+  ]
+}

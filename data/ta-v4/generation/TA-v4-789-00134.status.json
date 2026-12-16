@@ -1,0 +1,16 @@
+{
+  "profile_id": "TA-v4-789-00134",
+  "facts_hash": "49746ecf5620b87a60f52d1905e9c976218e1d29fb527ba0c6a2a3cba794d6df",
+  "content_hash": "1022f0725b1d7d91fe66c7f60feeb0e487f5e9e8cc39e2c20760ecb504deae09",
+  "status": "passed_automated_checks",
+  "repair_attempts": 0,
+  "issues": [],
+  "review": {
+    "passes": true,
+    "issues": []
+  },
+  "generation_model": "gpt-6-astra",
+  "review_model": "gpt-6-astra",
+  "application_hash": "bf0d54a925c21845d6172584eaf81356b0712ceed875ad7a197fcefb2dfc31ed",
+  "content_source": "Reused unchanged from TA-v3-789-00134 in data/ta; v4 facts differ only in course and project dates, which the content does not mention. The model review was run on the v3 facts."
+}

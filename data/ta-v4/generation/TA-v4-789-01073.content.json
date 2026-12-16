@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Supported beginner programming practice sessions covering variables and conditionals, alongside lists and arrays.",
+        "Facilitated discussion of common programming errors involving variables, conditionals, lists, and arrays as a peer programming mentor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Binary File Reader",
+      "bullets": [
+        "Implemented a small binary file reader in C with explicit memory handling for an individual course project.",
+        "Used a debugger to trace program behaviour in the binary file reader project, which also used Git."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Dependency Ordering",
+      "bullets": [
+        "Represented connections using adjacency lists for a dependency ordering course project using Python and Git.",
+        "Explained algorithm choices and computational complexity, and tested connected, disconnected, and cyclic examples."
+      ]
+    }
+  ]
+}

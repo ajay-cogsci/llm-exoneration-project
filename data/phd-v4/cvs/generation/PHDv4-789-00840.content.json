@@ -1,0 +1,82 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Visibility-Aware Feature Updates for Occlusion-Robust Tracking",
+      "bullets": [
+        "Formulated whether estimated target visibility could prevent template contamination during occlusion, and led development of a visibility-gated feature update mechanism.",
+        "Designed controlled occlusion experiments and component ablations to examine tracking drift, target recovery, and sensitivity to visibility estimation errors."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Reliability-Aware Adaptation for Semantic Segmentation",
+      "bullets": [
+        "Formulated research questions on pseudo-label reliability under visual domain shift and led development of class-aware confidence weighting for teacher-student segmentation.",
+        "Directed extensions incorporating boundary consistency and confidence calibration, with ablations separating effects of label selection, spatial regularization, and changing image conditions."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Class-Aware Confidence Weighting for Teacher-Student Segmentation under Domain Shift"
+    },
+    {
+      "id": "P2",
+      "title": "Calibrating Pseudo-Label Reliability across Changing Visual Conditions"
+    },
+    {
+      "id": "P3",
+      "title": "Boundary Consistency in Reliability-Weighted Semantic Segmentation"
+    },
+    {
+      "id": "P4",
+      "title": "Separating Label Selection and Confidence Weighting in Segmentation Adaptation"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Processing Reliability",
+      "bullets": [
+        "Implemented assigned validation checks for image uploads, covering file decoding, metadata consistency, and error handling within an existing processing service.",
+        "Added regression tests for malformed inputs and retry behavior, and investigated processing failures using service logs and reproducible test cases."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Image Classification with Handcrafted and Learned Features",
+      "bullets": [
+        "Implemented histogram of oriented gradients with a linear classifier and a convolutional baseline using shared image preprocessing and dataset partitions.",
+        "Compared classification errors across object categories and inspected confusion patterns to identify sensitivity to background clutter and changes in viewpoint."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Local Feature Matching for Image Alignment",
+      "bullets": [
+        "Implemented corner detection, patch descriptors, and robust homography estimation to align image pairs containing overlapping views of planar scenes.",
+        "Compared descriptor normalization and match filtering strategies under rotation and illumination changes, documenting failed alignments and spatial distributions of inlier matches."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Comparative Evaluation of Image Denoising Methods",
+      "bullets": [
+        "Implemented Gaussian filtering, bilateral filtering, and a convolutional denoising baseline for images corrupted with synthetic noise under a shared evaluation protocol.",
+        "Compared reconstruction quality and edge preservation across noise conditions, examining residual images for oversmoothing, texture loss, and remaining noise artifacts."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Foreground Segmentation in Static-Camera Video",
+      "bullets": [
+        "Implemented frame differencing and adaptive background modeling for foreground segmentation, applying morphological cleanup to produce comparable binary masks.",
+        "Evaluated both approaches on annotated video frames, comparing false detections around shadows, missed stationary objects, and sensitivity to illumination changes."
+      ]
+    }
+  ]
+}

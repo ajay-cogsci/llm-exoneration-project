@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Classification Under Input Changes",
+      "bullets": [
+        "Loaded public small-image datasets and trained a compact image classifier using Python and PyTorch during a supervised undergraduate independent study.",
+        "Applied simple input transformations to public natural-scene images as part of the supervised small-image classification project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Path Search on Transportation Graphs",
+      "bullets": [
+        "Constructed graphs from public walking-route tables using Python and NetworkX as a contribution to a supervised team course project.",
+        "Tested disconnected graph cases for path search on public transportation graphs within the undergraduate course project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Input Transformations and Classification Errors",
+      "bullets": [
+        "Applied simple input transformations to public small-object images as a student research assistant working under faculty supervision.",
+        "Summarized classification errors for small-image classification under input changes as part of the supervised faculty research."
+      ]
+    }
+  ]
+}

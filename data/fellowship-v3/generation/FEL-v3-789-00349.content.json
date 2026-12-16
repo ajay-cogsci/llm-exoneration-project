@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Rainfall Time Series Forecasting",
+      "bullets": [
+        "Identified missing observations and aligned public rainfall sensor time series using Python and pandas during a supervised undergraduate independent study.",
+        "Implemented a seasonal baseline for forecasting from public rainfall measurements within the supervised individual project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "File-Format Utility Testing",
+      "bullets": [
+        "Wrote unit tests for public file-format utility functions using Python and pytest as a contribution to a supervised graduate course team project.",
+        "Reproduced reported software defects in small open-source file-format libraries as part of the assigned course project work."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Data-Cleaning Library Test Coverage",
+      "bullets": [
+        "Reproduced reported software defects in small public data-cleaning libraries while serving as a research assistant under faculty supervision.",
+        "Wrote unit tests for utility functions using Python and pytest, and measured branch coverage within the supervised research."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Air-Quality Time Series Forecasting",
+      "bullets": [
+        "Aligned public air-quality sensor time series using Python and pandas as a research assistant contributing to supervised faculty research.",
+        "Implemented a seasonal baseline and plotted forecast residuals for public air-quality sensor series within the supervised forecasting work."
+      ]
+    }
+  ]
+}

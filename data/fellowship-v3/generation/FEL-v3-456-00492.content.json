@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Classification Capstone",
+      "bullets": [
+        "Trained a compact image classifier on public handwritten-symbol images using Python and PyTorch as part of a supervised undergraduate team capstone.",
+        "Applied simple input transformations and summarized classification errors for the capstone comparison of small-image classification under input changes."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Transportation Graph Search Course Project",
+      "bullets": [
+        "Constructed graphs from public walking-route tables using Python and NetworkX as part of a supervised undergraduate team course project.",
+        "Compared path-search times on sampled transportation graphs and tested disconnected graph cases for the course project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Small-Image Classification Research Assistance",
+      "bullets": [
+        "Loaded public small-image datasets from natural-scene image collections as a student research assistant contributing to supervised faculty research.",
+        "Applied simple input transformations and trained a compact image classifier using Python and PyTorch for classification under input changes."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Static Checking Research Assistance",
+      "bullets": [
+        "Implemented abstract syntax-tree traversal in Python for static checks on small programming exercises as a student assistant in supervised faculty research.",
+        "Documented false-positive cases from static checks on public string-processing example programs within the supervised research."
+      ]
+    }
+  ]
+}

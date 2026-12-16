@@ -1,0 +1,70 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evidence Ordering Effects in Retrieval-Augmented Question Answering",
+      "bullets": [
+        "Designed controlled experiments varying retrieved passage order and distractor relevance to examine answer sensitivity under fixed retrieval and generation settings.",
+        "Analyzed answer correctness and citation support across question categories, separating retrieval failures from unsupported generation through structured error review."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Cross-Domain Robustness of Negation-Sensitive Sentiment Classification",
+      "bullets": [
+        "Designed comparisons of lexical and transformer classifiers across review domains, controlling training splits and testing performance on negation-focused examples.",
+        "Analyzed prediction changes under meaning-preserving paraphrases, grouping errors by negation scope, contrastive clauses, and domain-specific sentiment vocabulary."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Confidence Calibration for Imbalanced Intent Classification",
+      "bullets": [
+        "Designed experiments comparing temperature scaling and uncalibrated intent classifiers under class imbalance, using held-out validation data for calibration.",
+        "Analyzed reliability diagrams, classwise calibration errors, and selective prediction behavior to characterize confidence failures affecting infrequent and confusable intents."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Classwise Confidence Calibration and Selective Prediction in Imbalanced Intent Classification"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Text Processing Service Maintenance",
+      "bullets": [
+        "Implemented input validation and text normalization routines for document processing endpoints, handling malformed requests and inconsistent character encodings.",
+        "Added regression tests for parsing failures and updated error handling to preserve diagnostic information during document ingestion."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Lexical and Dense Retrieval for Passage Search",
+      "bullets": [
+        "Implemented lexical retrieval and pretrained sentence embedding baselines over a shared passage collection, using consistent query preprocessing and relevance labels.",
+        "Compared ranking quality across short and descriptive queries, examining failures involving vocabulary mismatch, ambiguous entities, and semantically related distractors."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling Approaches to Named Entity Recognition",
+      "bullets": [
+        "Implemented conditional random field and transformer token classification baselines, aligning tokenization and entity labels for comparable training and evaluation.",
+        "Compared entity-level precision and recall, inspecting boundary errors and performance differences between frequent entity types and sparsely represented categories."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Extractive Summarization with Graph Ranking and Centroid Scoring",
+      "bullets": [
+        "Implemented graph-based sentence ranking and centroid similarity baselines for extractive summarization, applying shared sentence segmentation and summary length constraints.",
+        "Compared reference overlap and sentence redundancy, reviewing summaries for missing central claims and sensitivity to document length."
+      ]
+    }
+  ]
+}

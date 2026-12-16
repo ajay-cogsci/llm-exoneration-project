@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Environmental Data Query Performance Capstone",
+      "bullets": [
+        "Loaded public environmental measurement tables into a SQLite relational database as part of a supervised undergraduate team capstone.",
+        "Compared indexed and unindexed queries on the public tables for the capstone's query performance analysis."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Transit Data Query Performance Course Project",
+      "bullets": [
+        "Documented query plans for public transit timetable tables as part of a supervised undergraduate team course project.",
+        "Wrote SQL aggregation and join queries in SQLite for the course project's analysis of public tabular data."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Municipal Data Query Research Assistance",
+      "bullets": [
+        "Documented query plans for public municipal service tables while assisting with supervised faculty research on query performance.",
+        "Wrote SQL aggregation and join queries in SQLite for public municipal service tables as a student research assistant."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Bibliographic Data Query Research Assistance",
+      "bullets": [
+        "Loaded public bibliographic tables into a SQLite relational database as a student assistant in supervised faculty research.",
+        "Compared indexed and unindexed queries and documented query plans for the research on public bibliographic table query performance."
+      ]
+    }
+  ]
+}

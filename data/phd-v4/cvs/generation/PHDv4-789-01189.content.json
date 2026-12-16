@@ -1,0 +1,41 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Surface Defect Classification with Texture Features",
+      "bullets": [
+        "Prepared surface inspection images by checking defect labels, standardizing image dimensions, and organizing training and evaluation splits by source specimen.",
+        "Implemented a prescribed baseline using local binary pattern features and support vector classification, then reviewed confusion matrices for recurring defect category errors."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Traffic Sign Recognition under Lighting Variation",
+      "bullets": [
+        "Cleaned cropped traffic sign images, checked class annotations, and grouped samples by capture sequence to avoid overlap between training and evaluation sets.",
+        "Implemented histogram of oriented gradients features with a linear classifier, comparing raw grayscale inputs against contrast normalization under the supplied evaluation protocol."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Routine Office Operations and Supply Coordination",
+      "bullets": [
+        "Checked incoming supply deliveries against order forms, recorded missing items, and routed delivery discrepancies to the appropriate staff member for follow-up.",
+        "Organized paper records, maintained office supply inventories, and prepared routine replenishment requests according to established purchasing procedures and supervisor instructions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Handwritten Digit Classification with Nearest Neighbors",
+      "bullets": [
+        "Implemented a nearest neighbor classifier for handwritten digit images using normalized pixel vectors and a predefined training, validation, and test split.",
+        "Compared distance metrics and neighbor settings on validation data, then inspected misclassified test images to document confusion between visually similar digits."
+      ]
+    }
+  ]
+}

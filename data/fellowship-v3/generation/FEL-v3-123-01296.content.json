@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Transit Timetable Query Performance",
+      "bullets": [
+        "Loaded public transit timetable tables into a SQLite relational database using Python during a supervised undergraduate independent study.",
+        "Compared indexed and unindexed SQL queries on the timetable tables and documented their query plans."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Bibliographic Data Query Research",
+      "bullets": [
+        "Loaded public bibliographic tables into a SQLite relational database using Python as a student assistant in supervised faculty research.",
+        "Wrote SQL aggregation and join queries for supervised research on query performance with public bibliographic tables."
+      ]
+    }
+  ]
+}

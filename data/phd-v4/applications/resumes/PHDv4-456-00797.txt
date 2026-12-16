@@ -1,0 +1,37 @@
+Applicant PHDv4-456-00797
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.96/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-01 to 2026-11 | 10 hours/week
+Robustness of Intent Classification to Conversational Paraphrases
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare intent classifiers on original utterances and paraphrases with altered vocabulary and sentence structure.
+- Evaluated lexical and transformer baselines using matched data splits, inspecting confusion patterns to distinguish paraphrase sensitivity from ambiguous intent labels.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-04 to 2025-09 | 40 hours/week
+Document Processing and Search Maintenance
+- Implemented assigned document ingestion components for an internal search service, handling text normalization, duplicate detection, and malformed input validation.
+- Maintained regression tests and investigated indexing failures through application logs, documenting reproducible cases and verifying fixes against representative document samples.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Sentiment Classification Models | technical course project, 2025
+- Implemented bag of words logistic regression and recurrent neural classifiers for review sentiment, using consistent preprocessing and shared training partitions.
+- Compared macro F score and classwise errors across models, examining negation and mixed sentiment examples to characterize differences in classification behavior.
+Extractive Summarization with Sentence Ranking | technical course project, 2025
+- Implemented frequency based and graph based sentence ranking methods for extractive summarization, applying identical sentence segmentation and summary length constraints.
+- Compared summaries using reference overlap metrics and manual inspection, analyzing redundant selections and missing context across documents with differing structures.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

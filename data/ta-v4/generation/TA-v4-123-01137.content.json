@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Set Operation Explorer",
+      "bullets": [
+        "Translated discrete mathematical definitions into C++ functions for a set operation explorer in an individual course project.",
+        "Tested the implementation against hand-worked cases and explained the connection between formal definitions and their implementation."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Binary File Reader",
+      "bullets": [
+        "Contributed program structure and test case documentation to a team binary file reader course project using C and Git.",
+        "Checked array bounds and error paths, and traced the binary file reader's program behaviour using a debugger."
+      ]
+    }
+  ]
+}

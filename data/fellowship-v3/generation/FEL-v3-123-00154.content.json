@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Path Search on Public Transportation Graphs",
+      "bullets": [
+        "Constructed graphs from public regional rail route tables using Python and NetworkX as part of a supervised undergraduate capstone team.",
+        "Implemented shortest-path queries and tested disconnected graph cases for path search on public transportation networks."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Public Temperature Time Series Forecasting",
+      "bullets": [
+        "Implemented a seasonal baseline for public temperature sensor forecasting in supervised faculty research using Python, pandas, and scikit-learn.",
+        "Plotted forecast residuals for public temperature sensor series as part of assigned research assistance tasks under faculty supervision."
+      ]
+    }
+  ]
+}

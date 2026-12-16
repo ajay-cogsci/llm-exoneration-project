@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Supported beginner programming practice sessions covering variables and conditionals, along with lists and arrays.",
+        "Facilitated discussion of common programming errors and explained worked examples under a course instructor's supervision."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Introductory Programming Teaching Assistant",
+      "bullets": [
+        "Assisted introductory programming lab sessions covering loops, variables, and conditionals as a teaching assistant.",
+        "Helped organise assignment materials and submission records for the introductory programming lab sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Library Catalogue Program",
+      "bullets": [
+        "Implemented a menu-driven library catalogue program using functions and collections in Java for an individual course project.",
+        "Tested representative inputs and recorded expected outputs for the library catalogue program."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Enrolment Database",
+      "bullets": [
+        "Designed related tables and key constraints for course enrolment records using SQL and SQLite.",
+        "Checked missing values and duplicate records, and documented the schema and example queries."
+      ]
+    }
+  ]
+}

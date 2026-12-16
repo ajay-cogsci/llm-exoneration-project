@@ -1,0 +1,40 @@
+Applicant PHDv4-123-00490
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.35/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-12 to 2026-11 | 10 hours/week
+Classifier Calibration Under Covariate Shift
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare probability calibration methods across controlled covariate shifts in synthetic and tabular classification datasets.
+- Implemented evaluation pipelines measuring calibration error and predictive loss, examining sensitivity to validation sample composition and documenting uncertainty across repeated splits.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2023-10 to 2025-09 | 40 hours/week
+Batch Data Validation and Processing
+- Implemented Python components for validating incoming records, handling malformed inputs, and transforming accepted data into consistent formats for downstream processing.
+- Maintained automated tests for transformation logic and investigated failed processing jobs using logs, reproducing defects and verifying fixes before deployment.
+
+TECHNICAL PROJECTS
+Regularization for Regression with Correlated Predictors | technical course project, 2025
+- Implemented ridge and lasso regression experiments using synthetic datasets with correlated predictors, comparing predictive error against an ordinary least squares baseline.
+- Used nested cross validation to select regularization parameters and examined coefficient stability across resampled training sets with standardized preprocessing.
+Comparative Evaluation of Density Estimation Methods | technical course project, 2025
+- Implemented kernel density and Gaussian mixture estimation pipelines, comparing held out log likelihood on synthetic distributions with varying modality and dimensionality.
+- Evaluated bandwidth and mixture component selection using validation splits, inspecting fitted densities to identify oversmoothing and sensitivity to initialization.
+Bootstrap and Conformal Prediction Intervals | technical course project, 2025
+- Implemented residual bootstrap and split conformal prediction intervals for regression, comparing empirical coverage and interval width under matched training conditions.
+- Examined interval behavior with input dependent noise, using repeated data splits and residual plots to characterize differences in conditional coverage.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

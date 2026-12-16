@@ -1,0 +1,30 @@
+Applicant PHDv4-123-00761
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 2.94/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Image Preparation and Baseline Classification for Surface Defect Detection
+Contribution: data preparation and baseline implementation.
+- Prepared labeled surface inspection images by checking annotation consistency, removing duplicate samples, and organizing predefined training and validation splits.
+- Implemented a baseline surface defect classifier using grayscale intensity histograms and a linear support vector machine, documenting classwise prediction errors.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Color Histogram Baseline for Scene Classification | technical course project, 2025
+- Implemented a nearest neighbor scene classifier using normalized color histograms, with consistent image resizing and feature extraction across dataset splits.
+- Compared predictions across histogram binning settings on a validation split and inspected confusion matrices to identify errors between visually similar scene categories.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

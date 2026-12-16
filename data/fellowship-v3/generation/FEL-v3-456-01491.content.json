@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Walking-Route Graph Capstone",
+      "bullets": [
+        "Constructed graphs from public walking-route tables using Python and NetworkX as part of a supervised undergraduate capstone team project.",
+        "Tested disconnected graph cases for path search on public walking-route networks within the capstone project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Regional Rail Path Search",
+      "bullets": [
+        "Implemented shortest-path queries for public regional rail networks using Python and NetworkX as a student research assistant under faculty supervision.",
+        "Tested disconnected graph cases and compared search times on sampled graphs within the supervised regional rail path-search investigation."
+      ]
+    }
+  ]
+}

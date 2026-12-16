@@ -1,0 +1,36 @@
+Applicant PHDv4-789-00098
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.94/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Intent Classification for Customer Support Messages
+Contribution: data preparation and baseline implementation.
+- Prepared customer support utterances by standardizing intent labels, removing duplicate messages, and constructing stratified training and evaluation splits.
+- Implemented word and character TF-IDF classification baselines using logistic regression, examining confusion patterns among overlapping support intents.
+Research assistant, University Research Group | 2026-06 to 2026-08 | 10 hours/week
+Stance Classification in Claim–Response Pairs
+Contribution: preparing datasets and implementing baselines.
+- Prepared claim–response datasets by checking stance annotations, normalizing text fields, and keeping responses to each claim within a single split.
+- Implemented majority-class and lexical classification baselines under an established evaluation protocol, reviewing errors involving negation and indirect expressions of disagreement.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Bag-of-Words Baselines for Review Sentiment Classification | technical course project, 2025
+- Implemented multinomial naive Bayes and logistic regression baselines for review sentiment classification using bag-of-words features and a held-out test split.
+- Compared unigram and bigram representations using validation macro F score, inspecting misclassified reviews for negation, mixed sentiment, and domain-specific vocabulary.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

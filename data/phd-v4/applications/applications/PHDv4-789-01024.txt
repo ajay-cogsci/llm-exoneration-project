@@ -1,0 +1,62 @@
+Applicant PHDv4-789-01024
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.90/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-08 to 2026-11 | 10 hours/week
+Image Classification Robustness Under Lighting Variation
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare image augmentation strategies for convolutional classifiers exposed to brightness shifts and uneven illumination.
+- Implemented controlled perturbations and evaluated classification performance across lighting conditions, examining classwise errors and sensitivity to augmentation settings.
+
+PUBLICATIONS
+Evaluating Image Augmentation Strategies for Classification Under Brightness Shifts and Uneven Illumination. Regional applied computing conference, 2026-09; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2025-02 to 2025-08 | 10 hours/week
+Image Upload Validation and Preprocessing
+- Implemented assigned image validation and resizing components for an upload pipeline, handling unsupported formats and preserving aspect ratios.
+- Added regression tests for malformed files and inconsistent image dimensions, and investigated preprocessing failures using application logs.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Foreground Segmentation Methods | technical course project, 2025
+- Implemented intensity thresholding and color clustering baselines for foreground segmentation, using shared preprocessing and manually annotated reference masks.
+- Compared mask overlap and boundary errors across scenes with varying contrast, documenting failure cases involving shadows and similar foreground colors.
+Image Retrieval with Color Histograms and Convolutional Features | technical course project, 2025
+- Implemented image retrieval pipelines using color histograms and pretrained convolutional features, applying consistent feature normalization and similarity ranking.
+- Compared retrieval precision across query categories and inspected mismatched results to distinguish sensitivity to background appearance from object content.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-01024
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer supervised the applicant as Research assistant at University Research Group from 2025-08 to 2026-11 (15 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation. As a specific example of the applicant's work, the writer cites this recorded activity: Implemented controlled perturbations and evaluated classification performance across lighting conditions, examining classwise errors and sensitivity to augmentation settings.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is B. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Linear Algebra. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Linear Algebra as at the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Foreground Segmentation Methods (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. As a specific example of the applicant's work, the writer cites this recorded activity: Compared mask overlap and boundary errors across scenes with varying contrast, documenting failure cases involving shadows and similar foreground colors.

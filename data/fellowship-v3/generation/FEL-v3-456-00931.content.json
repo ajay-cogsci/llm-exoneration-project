@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Project on Static Code Checks",
+      "bullets": [
+        "Parsed small public list-processing example programs in Python as part of a supervised undergraduate team course project.",
+        "Implemented abstract syntax-tree traversal and wrote checks for selected code patterns in small programming exercises."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Research Assistance on Static Code Checks",
+      "bullets": [
+        "Implemented abstract syntax-tree traversal in Python for static checks on public file-processing example programs as a supervised student research assistant.",
+        "Documented false-positive cases from static checks for small programming exercises within the supervised research work."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Baseline Classification Under Missing Tabular Features",
+      "bullets": [
+        "Prepared tabular classification datasets by checking labels, documenting missing values, and separating training and validation records before preprocessing.",
+        "Implemented logistic regression and random forest baselines with imputation pipelines, comparing discrimination and calibration under predefined missingness conditions."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Regularized Regression for Correlated Predictors",
+      "bullets": [
+        "Prepared regression datasets by checking duplicate records, standardizing continuous predictors, and applying supplied training and validation splits.",
+        "Implemented ridge and lasso regression baselines using scikit-learn, recording validation errors and coefficient patterns across prescribed regularization settings."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Routine Operations and Supply Coordination",
+      "bullets": [
+        "Maintained inventory records, checked incoming deliveries against order forms, and routed discrepancies to the appropriate staff for follow-up.",
+        "Organized routine paperwork, coordinated supply requests, and updated task handover notes to support continuity between scheduled shifts."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Naive Bayes Baseline for Document Classification",
+      "bullets": [
+        "Implemented a multinomial naive Bayes classifier with bag-of-words features, fitting the vocabulary exclusively on training documents.",
+        "Evaluated held-out predictions using precision, recall, and confusion matrices, inspecting misclassified documents for overlapping vocabulary and ambiguous labels."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Nearest-Neighbor Regression for Tabular Prediction",
+      "bullets": [
+        "Implemented a nearest-neighbor regression baseline with standardized predictors, keeping preprocessing parameters fixed from the training partition.",
+        "Compared neighborhood sizes through cross-validation and examined residual plots to identify prediction patterns across the target range."
+      ]
+    }
+  ]
+}

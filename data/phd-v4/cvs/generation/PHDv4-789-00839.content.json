@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Robustness of Text Classification Under Lexical Distribution Shifts",
+      "bullets": [
+        "Designed experiments under supervisor guidance to compare text classifiers across domain shifts, controlling training data composition and preprocessing choices.",
+        "Evaluated lexical substitution perturbations and confidence calibration, analyzing prediction errors to distinguish vocabulary sensitivity from changes in label distributions."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Documentation Support",
+      "bullets": [
+        "Checked incoming shipment paperwork against purchase orders, recorded discrepancies, and routed unresolved delivery issues to the appropriate operations staff.",
+        "Maintained inventory logs, organized order documentation, and coordinated routine stock checks with colleagues to support daily fulfillment activities."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Sentiment Classification Models",
+      "bullets": [
+        "Implemented term frequency–inverse document frequency features with logistic regression and a convolutional text classifier for sentiment prediction on review text.",
+        "Compared models using consistent training splits and macro F score, inspecting misclassified reviews containing negation, mixed sentiment, and uncommon vocabulary."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling for Named Entity Recognition",
+      "bullets": [
+        "Implemented a conditional random field baseline and a bidirectional recurrent tagger for identifying entity spans in annotated news sentences.",
+        "Compared entity level precision and recall across models, examining boundary errors and performance differences between frequent and infrequent entity mentions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Lexical and Dense Retrieval for Question Matching",
+      "bullets": [
+        "Implemented probabilistic lexical retrieval and pretrained sentence embedding retrieval to rank candidate answers for natural language questions using a shared document collection.",
+        "Evaluated ranking quality with reciprocal rank and recall, comparing failures involving paraphrased questions, rare terminology, and overlapping words in irrelevant answers."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Data Query Performance Capstone",
+      "bullets": [
+        "Loaded public tables into a SQLite relational database as my contribution to a supervised undergraduate capstone team project.",
+        "Documented query plans for SQL queries as part of the team's investigation of performance on public tabular data."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Static Checks Course Project",
+      "bullets": [
+        "Implemented syntax-tree traversal in Python for static checks on small programming exercises within a supervised undergraduate course project team.",
+        "Wrote checks for selected code patterns in small programming exercises as an assigned project contribution."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Public Data Query Research Assistance",
+      "bullets": [
+        "Loaded public tables into a SQLite relational database as a student research assistant contributing to supervised faculty research.",
+        "Wrote SQL aggregation and join queries for supervised research on query performance using public tabular data."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+Applicant PHDv4-123-00099
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.52/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-08 to 2026-11 | 10 hours/week
+Preprocessing and Evaluation Components for Negation-Sensitive Sentiment Classification
+Contribution: implementing components assigned by the supervisor.
+- Implemented supervisor-specified text preprocessing components to mark negation contexts and generate sparse lexical features for sentiment classification experiments.
+- Added evaluation routines for comparing predictions across negated and affirmative review subsets, following supplied split definitions and documenting misclassified examples.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2026-02 to 2026-08 | 10 hours/week
+Inventory Records and Order Coordination
+- Maintained inventory logs, checked incoming deliveries against packing lists, and reported discrepancies to the responsible staff for follow-up.
+- Prepared routine order paperwork, organized filing records, and coordinated pickup arrangements using established procedures and daily task schedules.
+
+TECHNICAL PROJECTS
+TF–IDF Baseline for Support Request Classification | technical course project, 2025
+- Implemented a logistic regression baseline with word-level TF–IDF features to classify support requests into predefined categories using scikit-learn.
+- Evaluated held-out predictions with macro-averaged F score and a confusion matrix, inspecting errors involving short requests and overlapping category vocabulary.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

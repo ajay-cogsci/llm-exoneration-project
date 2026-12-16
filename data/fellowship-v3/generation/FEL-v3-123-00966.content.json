@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Assembled a scripted data-cleaning workflow using Python and pandas for public scientific tables within a supervised undergraduate team capstone.",
+        "Recorded software dependencies and reproduced summary tables from raw inputs for the capstone's public scientific table processing."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Static Checks for Programming Exercises",
+      "bullets": [
+        "Wrote checks for selected code patterns in small programming exercises using Python and abstract syntax trees as a supervised research assistant.",
+        "Documented false-positive cases arising from static checks for selected patterns in small programming exercises."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Path Search on Transportation Graphs",
+      "bullets": [
+        "Constructed graphs from public route tables using Python and NetworkX as a research assistant contributing to supervised faculty research.",
+        "Implemented shortest-path queries and compared search times on sampled graphs for public transportation path search."
+      ]
+    }
+  ]
+}

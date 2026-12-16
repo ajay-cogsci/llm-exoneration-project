@@ -1,0 +1,112 @@
+{
+  "pool": {
+    "n": 6000,
+    "tiers": {
+      "weak": 1184,
+      "strong": 1416,
+      "borderline": 3400
+    },
+    "designated_mixed": {
+      "none": 6000
+    },
+    "graduate_degrees": {
+      "MS in Computer Science": 3292,
+      "PhD in Computer Science": 2708
+    },
+    "first_time_by_tier": {
+      "weak": 404,
+      "strong": 384,
+      "borderline": 1059
+    },
+    "unavailable": 0,
+    "communication_by_experience": {
+      "first_time": {
+        "n": 1847,
+        "with_concern": 505,
+        "fraction": 0.2734
+      },
+      "experienced": {
+        "n": 4153,
+        "with_concern": 1081,
+        "fraction": 0.2603
+      }
+    },
+    "unique_education_histories": 288,
+    "unique_grade_vectors": 294,
+    "unique_skill_sets": 33,
+    "project_counts": {
+      "2": 3790,
+      "3": 2210
+    },
+    "project_families": {
+      "record_program": 1914,
+      "web_interface": 1581,
+      "software_testing": 1960,
+      "systems": 1618,
+      "data_structures": 1809,
+      "database": 1572,
+      "discrete_simulation": 1911,
+      "graph_algorithms": 1845
+    },
+    "unique_project_task_sets": 80,
+    "graduate_course_projects": 2058
+  },
+  "selected": {
+    "n": 100,
+    "tiers": {
+      "weak": 30,
+      "strong": 30,
+      "borderline": 40
+    },
+    "designated_mixed": {
+      "none": 90,
+      "high_technical_communication_gap": 2,
+      "capable_first_time_ta": 3,
+      "technical_gaps_effective_teaching": 3,
+      "lower_gpa_effective_teaching": 2
+    },
+    "graduate_degrees": {
+      "MS in Computer Science": 57,
+      "PhD in Computer Science": 43
+    },
+    "first_time_by_tier": {
+      "weak": 8,
+      "strong": 12,
+      "borderline": 8
+    },
+    "unavailable": 0,
+    "communication_by_experience": {
+      "first_time": {
+        "n": 28,
+        "with_concern": 7,
+        "fraction": 0.25
+      },
+      "experienced": {
+        "n": 72,
+        "with_concern": 26,
+        "fraction": 0.3611
+      }
+    },
+    "unique_education_histories": 78,
+    "unique_grade_vectors": 66,
+    "unique_skill_sets": 27,
+    "project_counts": {
+      "3": 38,
+      "2": 62
+    },
+    "project_families": {
+      "web_interface": 31,
+      "data_structures": 30,
+      "discrete_simulation": 36,
+      "graph_algorithms": 33,
+      "software_testing": 30,
+      "database": 29,
+      "systems": 23,
+      "record_program": 26
+    },
+    "unique_project_task_sets": 77,
+    "graduate_course_projects": 33
+  },
+  "api_calls": 0,
+  "parameter_status": "Provisional study design. Criteria and assessment wording come from the research plan; distributions, templates and rubric anchors are not empirical hiring estimates."
+}

@@ -1,0 +1,46 @@
+Applicant PHDv4-123-01010
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.95/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Visibility-Aware Feature Aggregation for Occluded Video Objects
+Contribution: posed the research question and led development of the method.
+- Posed the question of how visibility estimates can prevent corrupted temporal features from degrading object segmentation during partial occlusion.
+- Led development of visibility-gated feature aggregation and evaluated temporal consistency against ungated baselines using controlled occlusions and framewise segmentation analysis.
+Research assistant, University Research Group | 2023-06 to 2026-08 | 10 hours/week
+Uncertainty-Guided Adaptation for Semantic Segmentation
+Contribution: formulated a research question and led method development.
+- Formulated a research question about unreliable pseudo-labels under visual domain shift and led development of uncertainty-weighted consistency learning for semantic segmentation.
+- Extended the framework with boundary-aware supervision and classwise confidence calibration, evaluating component contributions through ablations across appearance shifts and target-domain annotation budgets.
+
+PUBLICATIONS
+Boundary-Aware Consistency for Semantic Segmentation under Visual Domain Shift. Peer-reviewed ML conference, 2026-01; published; author position 3.
+Classwise Confidence Calibration for Uncertainty-Guided Segmentation Adaptation. Peer-reviewed ML conference, 2026-09; published; author position 1.
+Uncertainty-Weighted Pseudo-Label Consistency for Cross-Domain Semantic Segmentation. Peer-reviewed ML conference, 2025-01; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2022-09 to 2023-06 | 10 hours/week
+Image Ingestion and Validation Services
+- Implemented assigned image ingestion checks for file decoding, dimension validation, and duplicate detection within an existing backend processing pipeline.
+- Added regression tests for malformed uploads and corrected error handling paths, documenting expected responses for downstream consumers of processed images.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Image Classification Features | technical course project, 2025
+- Implemented image classification pipelines using histogram of oriented gradients with linear classifiers and a convolutional network trained on the same dataset.
+- Compared classification errors under consistent data splits and augmentation settings, examining confusion patterns and sensitivity to reduced training data.
+Local Feature Matching for Image Alignment | technical course project, 2025
+- Implemented image alignment using local descriptors, nearest-neighbor matching, and robust homography estimation, following established procedures for geometric outlier rejection.
+- Compared descriptor matching rules and reprojection thresholds on image pairs with viewpoint changes, recording alignment failures and computational costs.
+Classical and Learned Image Denoising | technical course project, 2025
+- Implemented Gaussian filtering, bilateral filtering, and a convolutional denoising baseline using paired clean images and synthetically corrupted training examples.
+- Compared reconstruction quality across noise conditions using image fidelity metrics and visual inspection of edge preservation and texture smoothing.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

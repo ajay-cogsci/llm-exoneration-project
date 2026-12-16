@@ -1,0 +1,77 @@
+Applicant FEL-v3-123-01912
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2020-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-01 to 2031-01 (enrolled; expected completion)
+Undergraduate GPA: 3.18/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B- | undergraduate, 2021-12
+Algorithms: B | undergraduate, 2022-05
+Linear Algebra: B+ | undergraduate, 2021-12
+Probability and Statistics: B- | undergraduate, 2022-05
+Scientific Computing: B | undergraduate, 2022-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Scientific Computing: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, pandas
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-09 to 2024-05 | 8 months; 4 hours/week
+Scientific Table Processing Capstone
+Inputs: public bibliographic analysis workflows.
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Reproduced summary tables from raw scientific inputs using Python and pandas as a contributor to a supervised undergraduate capstone team project.
+- Wrote data-schema checks and recorded software dependencies for reproducible processing of public scientific tables.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-01 to 2025-12 | 11 months; 12 hours/week
+Scientific Table Processing Research Assistance
+Inputs: public municipal-data analysis workflows.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Reproduced summary tables from raw inputs using Python and pandas as a student research assistant in supervised faculty research.
+- Recorded software dependencies for reproducible processing of public scientific tables as part of assigned research assistance tasks.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH OUTPUTS
+reproducible processing of public scientific tables | 2024-05 | Presented at a fictional university student research symposium; source: Scientific Table Processing Capstone (2023-09 to 2024-05).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Scientific Table Processing Research Assistance': Worked on the assigned question; the supervisor proposed the next diagnostic step.
+Independence - Research supervisor on 'Scientific Table Processing Research Assistance': Used step-by-step supervisory guidance to diagnose implementation errors and organize the analysis.
+Collaboration - Research supervisor on 'Scientific Table Processing Research Assistance': Shared working files for review; collaborators requested additional explanation before they could use the contribution.
+
+PROPOSED RESEARCH
+Area: Scientific computing
+Topic: reproducible processing of public scientific tables
+Question: How does variation in unit inconsistencies affect fault detection by lightweight checks in public transport analysis workflows?
+Rationale: A workflow can run successfully while producing a misleading table; examining silent processing faults can distinguish successful execution from reliable reuse.
+Contribution: Characterize which silent processing failures inexpensive checks detect and which require contextual knowledge beyond schema validation.
+Method: Define fault categories before writing checks, vary unit inconsistencies, and reserve workflows and fault instances for evaluating schema-only and combined checks.
+Comparison: Compare unchecked workflows, schema-only checks and the combined check set on identical fault cases.
+Evaluation: Report detection and false-alarm rates on held-out workflows with category-specific intervals; test whether conclusions change when fault prevalence differs.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Injected faults need not match real processing failures; disclose the fault taxonomy and distinguish detection coverage from claims about complete analytical correctness.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2022-08 | 24 hours | delivered a series of beginner programming practice sessions. Delivered a sequence of activities, reviewed participant task responses and revised the materials using that feedback.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Student research groups reusing public-data analysis code
+Goal: Reduce avoidable setup and data-checking obstacles when students reuse computational analyses. The learning task is reproducing an example.
+Activity: Develop a lightweight reproducibility checklist with an executable example and a troubleshooting guide.
+Delivery: Seek a host at an open online learning group, offer a guided pilot activity and collect participant questions for a revised version.
+Access: Offer the materials without a participation fee and provide worked examples suitable for learners using ordinary laptops or printed instructions.
+Assessment: Record activity completion and questions about reproducing an example; use participant comments to revise the examples and instructions after the pilot.

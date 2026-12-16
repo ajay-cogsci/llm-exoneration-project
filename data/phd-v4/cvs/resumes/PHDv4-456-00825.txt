@@ -1,0 +1,36 @@
+Applicant PHDv4-456-00825
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.00/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-11 to 2026-11 | 10 hours/week
+Probability Calibration Under Class Imbalance
+Contribution: experimental design with supervisor guidance.
+- Designed experiments with supervisor guidance to compare sigmoid and isotonic calibration across controlled class imbalance settings using stratified training and validation splits.
+- Evaluated logistic regression and random forest predictions using reliability diagrams, Brier scores, and bootstrap uncertainty estimates, documenting sensitivity to calibration sample composition.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-11 to 2025-11 | 10 hours/week
+Batch Data Validation and Processing
+- Implemented Python validation routines for incoming tabular records, checking field types, missing values, and duplicate identifiers before downstream processing.
+- Maintained batch processing components, added regression tests for malformed inputs, and investigated failures using execution logs and reproducible test cases.
+
+TECHNICAL PROJECTS
+Regularized Regression with Correlated Predictors | technical course project, 2025
+- Implemented ridge regression with NumPy and compared predictions against scikit-learn ridge and lasso models on synthetic datasets with correlated predictors.
+- Used nested cross-validation to select regularization parameters and compared held-out prediction errors, coefficient stability, and sensitivity to feature scaling.
+Kernel Density Estimation for Anomaly Detection | technical course project, 2025
+- Implemented Gaussian kernel density estimation and compared density-based anomaly scores with nearest-neighbor distance baselines on simulated mixtures and tabular data.
+- Examined how bandwidth selection and feature standardization affected precision-recall curves, using separate validation data to choose scoring thresholds.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

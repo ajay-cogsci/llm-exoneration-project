@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Robustness of Text Classifiers to Meaning-Preserving Edits",
+      "bullets": [
+        "Designed experiments under supervisor guidance to evaluate sentiment classifiers on paraphrases, punctuation changes, and lexical substitutions using matched original and edited examples.",
+        "Compared training augmentation settings with controlled data splits, inspected prediction disagreements, and categorized edits that altered sentiment rather than preserving meaning."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Order Processing and Inventory Coordination",
+      "bullets": [
+        "Processed incoming orders, checked shipment paperwork against purchase records, and coordinated with warehouse staff to resolve missing items and delivery discrepancies.",
+        "Maintained inventory logs, scheduled routine deliveries, and prepared handover notes documenting pending requests, stock exceptions, and follow-up actions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Sparse and Neural Sentiment Classifiers",
+      "bullets": [
+        "Implemented sentiment classification pipelines using term frequency–inverse document frequency features with logistic regression and a recurrent encoder with learned word embeddings.",
+        "Compared models on shared data splits using macro F score, then examined errors involving negation, mixed sentiment, and infrequent vocabulary."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling Methods for Named Entity Recognition",
+      "bullets": [
+        "Implemented token classification baselines using a bidirectional recurrent network, comparing independent label predictions against conditional random field decoding.",
+        "Compared entity recognition performance on shared data splits using entity-level F score, and examined boundary errors and inconsistent label sequences."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Lexical and Dense Retrieval for Question Matching",
+      "bullets": [
+        "Implemented lexical retrieval and pretrained sentence embedding baselines for matching user questions to relevant answers in a fixed document collection.",
+        "Compared ranking quality using reciprocal rank and recall, and inspected mismatches involving vocabulary overlap, ambiguous questions, and missing contextual information."
+      ]
+    }
+  ]
+}

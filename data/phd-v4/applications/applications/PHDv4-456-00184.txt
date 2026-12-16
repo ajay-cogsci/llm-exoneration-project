@@ -1,0 +1,66 @@
+Applicant PHDv4-456-00184
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.73/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Evaluating Image Classifier Robustness to Camera Degradation
+Contribution: designed experiments and analyzed results.
+- Designed controlled experiments varying blur, sensor noise, and compression to assess classifier sensitivity under matched image corruption settings.
+- Analyzed classwise errors and prediction confidence across degradation levels, separating effects of image quality from differences in category frequency.
+Research assistant, University Research Group | 2025-02 to 2026-08 | 10 hours/week
+Experimental Analysis of Boundary Errors in Road Scene Segmentation
+Contribution: designing experiments and analyzing their results.
+- Designed comparisons of segmentation models using consistent data splits, augmentation settings, and boundary evaluation protocols for road scene images.
+- Analyzed overlap metrics and boundary errors by object size and occlusion, inspecting predictions to characterize recurring failures around thin structures.
+
+PUBLICATIONS
+Boundary Error Patterns in Road Scene Segmentation Across Object Sizes and Occlusion Conditions. Regional applied computing conference, 2025-11; published; author position 3.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-08 to 2025-02 | 10 hours/week
+Image Upload Validation and Processing Maintenance
+- Implemented assigned validation checks for uploaded images, handling unsupported formats, inconsistent dimensions, and malformed metadata within existing processing services.
+- Added regression tests for decoding failures and corrected error reporting paths, documenting reproduction steps and expected behavior for maintenance reviews.
+
+TECHNICAL PROJECTS
+Comparing Feature Representations for Image Classification | technical course project, 2025
+- Implemented histogram of oriented gradients features with a linear classifier and a convolutional baseline for a shared image classification dataset.
+- Compared classification errors under consistent training splits and image resizing, examining confusion matrices to identify categories affected by background variation.
+Comparative Evaluation of Optical Flow Estimation | technical course project, 2025
+- Implemented Lucas–Kanade and Horn–Schunck optical flow methods, testing motion estimates on image pairs with reference displacement fields.
+- Compared endpoint errors across motion boundaries and low texture regions, inspecting the effects of window size and smoothness settings.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-456-00184
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer supervised the applicant as Research assistant at University Research Group from 2025-02 to 2026-08 (18 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as at the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Analyzed overlap metrics and boundary errors by object size and occlusion, inspecting predictions to characterize recurring failures around thin structures.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is A-. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Linear Algebra. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Linear Algebra as at the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Comparing Feature Representations for Image Classification (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. As a specific example of the applicant's work, the writer cites this recorded activity: Implemented histogram of oriented gradients features with a linear classifier and a convolutional baseline for a shared image classification dataset.

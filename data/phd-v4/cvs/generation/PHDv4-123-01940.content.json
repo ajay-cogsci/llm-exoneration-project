@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Dataset Preparation and Baselines for Support Request Classification",
+      "bullets": [
+        "Prepared labeled support requests by normalizing text, checking category consistency, and removing duplicate messages before constructing training and evaluation splits.",
+        "Implemented TF-IDF logistic regression and majority-class baselines under established evaluation procedures, summarizing macro-averaged precision, recall, and recurring category confusions."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Order Processing and Inventory Coordination",
+      "bullets": [
+        "Processed incoming orders, checked required paperwork for completeness, and coordinated fulfillment schedules with warehouse staff and customer service representatives.",
+        "Maintained inventory records, reconciled delivery receipts against purchase orders, and escalated missing items or shipment discrepancies to the appropriate staff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Bag-of-Words Baselines for Review Sentiment Classification",
+      "bullets": [
+        "Implemented a multinomial naive Bayes baseline for review sentiment classification using token counts and a fixed training and test split.",
+        "Compared count-based and TF-IDF representations using held-out classification metrics, and inspected misclassified reviews containing negation, mixed sentiment, or unfamiliar vocabulary."
+      ]
+    }
+  ]
+}

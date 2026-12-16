@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Environmental Time Series Forecasting",
+      "bullets": [
+        "Aligned public temperature sensor time series for environmental forecasting as part of a supervised undergraduate independent study.",
+        "Implemented a seasonal baseline for forecasting from the public temperature sensor series within the supervised individual project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Environmental Data Query Performance",
+      "bullets": [
+        "Compared indexed and unindexed queries on public environmental measurement tables as a student assistant in supervised faculty research.",
+        "Wrote aggregation and join queries using SQL and SQLite, and documented query plans for the environmental measurement tables."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "River Level Time Series Forecasting",
+      "bullets": [
+        "Aligned public river-level sensor time series for environmental forecasting as a student assistant in supervised faculty research.",
+        "Implemented a seasonal baseline and plotted forecast residuals for the public river-level measurement series."
+      ]
+    }
+  ]
+}

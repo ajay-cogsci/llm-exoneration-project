@@ -1,0 +1,36 @@
+Applicant PHDv4-123-01742
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.64/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-09 to 2026-11 | 10 hours/week
+Predictive Uncertainty Under Covariate Shift
+Contribution: experimental design with supervisor guidance.
+- Designed experiments with supervisor guidance to assess split conformal prediction under covariate shift, using controlled changes in feature distributions.
+- Compared interval coverage and width across calibration strategies, documenting how calibration sample composition affected uncertainty estimates on synthetic regression tasks.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2025-06 to 2025-09 | 10 hours/week
+Inventory and Order Fulfillment Support
+- Checked incoming deliveries against packing lists, recorded discrepancies, and routed damaged or missing items to the appropriate staff for follow-up.
+- Prepared outgoing orders, maintained stockroom organization, and updated inventory logs to support routine replenishment and daily handovers.
+
+TECHNICAL PROJECTS
+Regularized Regression with Correlated Predictors | technical course project, 2025
+- Implemented ridge and lasso regression pipelines with standardized features, selecting regularization strengths through cross-validation on synthetic and tabular datasets.
+- Compared held-out prediction error and coefficient stability across correlated feature settings, examining how regularization affected variable selection.
+Probability Calibration for Imbalanced Classification | technical course project, 2025
+- Implemented logistic regression and random forest classifiers with sigmoid and isotonic calibration, separating model fitting, calibration, and evaluation data.
+- Compared reliability diagrams, Brier scores, and precision-recall curves across class imbalance settings, distinguishing probability calibration from classification ranking.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

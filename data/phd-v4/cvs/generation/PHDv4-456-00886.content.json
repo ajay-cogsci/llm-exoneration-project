@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Preprocessing and Evaluation Components for Support Request Classification",
+      "bullets": [
+        "Implemented assigned text normalization and label mapping components for a support request classification pipeline using predefined preprocessing rules.",
+        "Ran specified classifier evaluations and inspected misclassified requests, documenting ambiguous labels and preprocessing issues for review by the research team."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Order Processing and Inventory Coordination",
+      "bullets": [
+        "Checked incoming order forms for missing information, maintained filing records, and routed completed paperwork to the appropriate departments.",
+        "Reconciled inventory logs with delivery receipts, followed up on shipment discrepancies, and coordinated routine supply requests with warehouse staff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "TF-IDF Baseline for Review Sentiment Classification",
+      "bullets": [
+        "Implemented a sentiment classification baseline using TF-IDF features and logistic regression in scikit-learn, following the course specification.",
+        "Evaluated predictions on a held-out split using precision, recall, and a confusion matrix, then inspected errors involving negation and mixed sentiment."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Sentiment Classification Under Negation and Domain Shift",
+      "bullets": [
+        "Designed experiments with supervisor guidance to examine how negation and domain shifts affect sentiment classifiers, using matched evaluation subsets and controlled preprocessing.",
+        "Compared linear and transformer classifiers, inspected prediction errors, and documented how label ambiguity and sentence length informed interpretation of robustness evaluations."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory Records and Routine Operations Support",
+      "bullets": [
+        "Checked incoming supplies against delivery records, updated inventory logs, and referred discrepancies to the responsible staff member for resolution.",
+        "Maintained shift handover notes, organized routine paperwork, and coordinated supply requests with staff to support daily operations."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Lexical and Semantic Retrieval for Document Search",
+      "bullets": [
+        "Implemented term frequency weighting and sentence embedding baselines for document retrieval, using consistent text preprocessing and a shared evaluation query set.",
+        "Compared ranking quality across exact keyword matches and paraphrased queries, examining retrieval errors associated with vocabulary mismatch and ambiguous terminology."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparative Models for Named Entity Recognition",
+      "bullets": [
+        "Implemented a conditional random field baseline and a bidirectional recurrent tagging model for named entity recognition using shared data partitions.",
+        "Evaluated entity span precision and recall, comparing boundary errors and confusion between entity categories under consistent tokenization and annotation conventions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Confidence Calibration for Intent Classification",
+      "bullets": [
+        "Implemented linear and neural intent classifiers, then applied temperature scaling to assess confidence calibration using a separate validation partition.",
+        "Compared reliability diagrams and classification performance, examining whether confidence thresholds separated ambiguous requests from examples with clearly expressed intents."
+      ]
+    }
+  ]
+}

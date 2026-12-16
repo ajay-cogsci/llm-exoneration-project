@@ -1,0 +1,65 @@
+Applicant PHDv4-123-01144
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.93/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-02 to 2026-11 | 10 hours/week
+Robustness of Text Classifiers to Lexical Distribution Shifts
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare text classifier robustness across topic shifts, using controlled training splits and lexical perturbations.
+- Evaluated pretrained encoder and bag-of-words baselines, examining calibration, subgroup errors, and sensitivity to vocabulary overlap between training and evaluation sets.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-04 to 2025-09 | 40 hours/week
+Document Processing and Search Services
+- Implemented document ingestion routines for an internal search service, including text normalization, duplicate detection, and validation of incoming metadata.
+- Maintained query endpoints and regression tests, investigated indexing failures, and updated error handling for malformed documents and interrupted processing jobs.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Sentiment Classification Models | technical course project, 2025
+- Implemented term-frequency and inverse-document-frequency features with logistic regression, alongside a recurrent neural classifier, for sentiment prediction on review text.
+- Compared models using stratified evaluation splits and macro-averaged scores, examining errors involving negation, mixed sentiment, and differences in review length.
+Sequence Labeling for Named Entity Recognition | technical course project, 2025
+- Implemented token classification with a pretrained encoder and compared it against a conditional random field baseline using lexical and contextual features.
+- Evaluated entity-level precision and recall, inspecting boundary errors, rare entity categories, and effects of subword tokenization on label alignment.
+Sparse and Dense Retrieval for Question Answering | technical course project, 2025
+- Implemented sparse term matching and dense passage retrieval pipelines to rank candidate passages for natural language questions within a fixed document collection.
+- Compared retrieval rankings using relevance annotations, analyzing missed passages involving paraphrases, ambiguous terms, and questions requiring exact matches to named entities.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-123-01144
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2026-02 to 2026-11 (9 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Probability and Statistics, for which the recorded grade is A. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Probability and Statistics.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Sentiment Classification Models (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. As a specific example of the applicant's work, the writer cites this recorded activity: Implemented term-frequency and inverse-document-frequency features with logistic regression, alongside a recurrent neural classifier, for sentiment prediction on review text.

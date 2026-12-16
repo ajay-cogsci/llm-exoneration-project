@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Classification Under Input Changes",
+      "bullets": [
+        "Loaded public small-image datasets and applied simple input transformations for a supervised undergraduate capstone on classification under input changes.",
+        "Summarized classification errors for the capstone project, working with Python, PyTorch, and NumPy."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Test Coverage for Small Libraries",
+      "bullets": [
+        "In a supervised graduate course team project, reproduced reported software defects in small open-source libraries using Python.",
+        "Wrote unit tests for utility functions with pytest and documented test failures and fixes, using Git for the course project."
+      ]
+    }
+  ],
+  "research": []
+}

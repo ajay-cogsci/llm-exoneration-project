@@ -1,0 +1,79 @@
+Applicant FEL-v3-123-01961
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2019-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-01 to 2030-01 (enrolled; expected completion)
+Undergraduate GPA: 3.71/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B+ | undergraduate, 2020-12
+Algorithms: A- | undergraduate, 2021-05
+Linear Algebra: A | undergraduate, 2020-12
+Probability and Statistics: A- | undergraduate, 2021-05
+Introduction to Machine Learning: A | undergraduate, 2022-05
+Scientific Computing: A | undergraduate, 2022-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Scientific Computing: B+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2023-07 to 2023-11 | 4 months; 6 hours/week
+Short Public Text Classification
+Inputs: public product-review text.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, scikit-learn, pandas
+- Cleaned public text records and implemented a bag-of-words classifier for short documents using Python, pandas and scikit-learn.
+- Compared classification errors across document lengths as part of a supervised individual undergraduate independent study.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+Undergraduate course project, Fictional University A | 2024-01 to 2024-05 | 4 months; 4 hours/week
+Reproducible Scientific Table Processing
+Inputs: public environmental analysis workflows.
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Tools: Python, pandas, Git
+- Reproduced summary tables from raw public scientific inputs using Python and pandas in a supervised team course project.
+- Wrote data-schema checks for reproducible processing of public scientific tables as a contribution to the course team's work.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+No research appointment reported. Course-based preparation is listed separately.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Reproducible Scientific Table Processing': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Project supervisor on 'Reproducible Scientific Table Processing': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Project supervisor on 'Reproducible Scientific Table Processing': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Scientific computing
+Topic: reproducible processing of public scientific tables
+Question: How does variation in schema changes affect fault detection by lightweight checks in public municipal-data analysis workflows?
+Rationale: A workflow can run successfully while producing a misleading table; examining silent processing faults can distinguish successful execution from reliable reuse.
+Contribution: Characterize which silent processing failures inexpensive checks detect and which require contextual knowledge beyond schema validation.
+Method: Define fault categories before writing checks, vary schema changes, and reserve workflows and fault instances for evaluating schema-only and combined checks.
+Comparison: Compare unchecked workflows, schema-only checks and the combined check set on identical fault cases.
+Evaluation: Report detection and false-alarm rates on held-out workflows with category-specific intervals; test whether conclusions change when fault prevalence differs.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Injected faults need not match real processing failures; disclose the fault taxonomy and distinguish detection coverage from claims about complete analytical correctness.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Community learners seeking to interpret public data visualizations
+Goal: Help participants recognize uncertainty and misleading comparisons in public data displays. The learning task is adapting an example.
+Activity: Prepare a guided session using public datasets and contrasting examples of data visualizations.
+Delivery: Seek a host at an open online learning group, pilot the activity with volunteer learners, revise the difficult steps and offer a follow-up session.
+Access: Provide print-ready examples and plain-language descriptions so attendance does not require a laptop or programming knowledge.
+Assessment: Use a short task on adapting an example before and after the activity, inspect common mistakes and use optional feedback to revise the materials.

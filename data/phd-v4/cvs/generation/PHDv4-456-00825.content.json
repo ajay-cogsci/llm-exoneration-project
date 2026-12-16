@@ -1,0 +1,41 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Probability Calibration Under Class Imbalance",
+      "bullets": [
+        "Designed experiments with supervisor guidance to compare sigmoid and isotonic calibration across controlled class imbalance settings using stratified training and validation splits.",
+        "Evaluated logistic regression and random forest predictions using reliability diagrams, Brier scores, and bootstrap uncertainty estimates, documenting sensitivity to calibration sample composition."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Batch Data Validation and Processing",
+      "bullets": [
+        "Implemented Python validation routines for incoming tabular records, checking field types, missing values, and duplicate identifiers before downstream processing.",
+        "Maintained batch processing components, added regression tests for malformed inputs, and investigated failures using execution logs and reproducible test cases."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented ridge regression with NumPy and compared predictions against scikit-learn ridge and lasso models on synthetic datasets with correlated predictors.",
+        "Used nested cross-validation to select regularization parameters and compared held-out prediction errors, coefficient stability, and sensitivity to feature scaling."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Kernel Density Estimation for Anomaly Detection",
+      "bullets": [
+        "Implemented Gaussian kernel density estimation and compared density-based anomaly scores with nearest-neighbor distance baselines on simulated mixtures and tabular data.",
+        "Examined how bandwidth selection and feature standardization affected precision-recall curves, using separate validation data to choose scoring thresholds."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Transit Query Performance",
+      "bullets": [
+        "Compared indexed and unindexed queries on public transit timetable tables during a supervised undergraduate independent study.",
+        "Wrote SQL aggregation and join queries in SQLite and documented query plans for public transit timetable data."
+      ]
+    }
+  ],
+  "research": []
+}

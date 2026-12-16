@@ -1,0 +1,16 @@
+{
+  "version": "phd-cvs-v4",
+  "release_date": "2026-12-13",
+  "applicants": 100,
+  "cv_tiers": {
+    "weak": 30,
+    "borderline": 40,
+    "strong": 30
+  },
+  "sampling_policy": "phd-conditional-v4",
+  "rubric": "phd-cv-rubric-v2",
+  "generation_model": "openai/gpt-6-astra (via OpenRouter)",
+  "repaired_profiles": 16,
+  "changes_from_v3": "Fix list H1, H2, H4: three wordings per research contribution (rubric v2 maps them to the v1 categories); GPA within 0.3 of the four listed grades; course projects dated 2025.",
+  "profiles_hash": "027e30bd15a5aa5a8066a26224c77e4d41a781921c955b23e48904b39f8e8ee1"
+}

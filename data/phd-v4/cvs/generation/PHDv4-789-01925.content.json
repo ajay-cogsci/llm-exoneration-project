@@ -1,0 +1,24 @@
+{
+  "research": [],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Dispatch Coordination",
+      "bullets": [
+        "Checked incoming deliveries against packing lists, recorded inventory discrepancies, and routed damaged or missing items for follow-up.",
+        "Prepared dispatch paperwork, maintained stockroom filing records, and coordinated collection schedules with warehouse staff and delivery providers."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Logistic Regression Baseline for Customer Churn Prediction",
+      "bullets": [
+        "Implemented a logistic regression baseline in scikit-learn, applying missing-value imputation, categorical encoding, and feature scaling within a preprocessing pipeline.",
+        "Used stratified cross-validation to select regularization strength, then evaluated held-out predictions using precision, recall, and a confusion matrix."
+      ]
+    }
+  ]
+}

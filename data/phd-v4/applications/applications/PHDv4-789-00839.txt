@@ -1,0 +1,64 @@
+Applicant PHDv4-789-00839
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 4.00/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-09 to 2026-11 | 10 hours/week
+Robustness of Text Classification Under Lexical Distribution Shifts
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare text classifiers across domain shifts, controlling training data composition and preprocessing choices.
+- Evaluated lexical substitution perturbations and confidence calibration, analyzing prediction errors to distinguish vocabulary sensitivity from changes in label distributions.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2025-06 to 2025-09 | 10 hours/week
+Inventory and Order Documentation Support
+- Checked incoming shipment paperwork against purchase orders, recorded discrepancies, and routed unresolved delivery issues to the appropriate operations staff.
+- Maintained inventory logs, organized order documentation, and coordinated routine stock checks with colleagues to support daily fulfillment activities.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Sentiment Classification Models | technical course project, 2025
+- Implemented term frequency–inverse document frequency features with logistic regression and a convolutional text classifier for sentiment prediction on review text.
+- Compared models using consistent training splits and macro F score, inspecting misclassified reviews containing negation, mixed sentiment, and uncommon vocabulary.
+Sequence Labeling for Named Entity Recognition | technical course project, 2025
+- Implemented a conditional random field baseline and a bidirectional recurrent tagger for identifying entity spans in annotated news sentences.
+- Compared entity level precision and recall across models, examining boundary errors and performance differences between frequent and infrequent entity mentions.
+Lexical and Dense Retrieval for Question Matching | technical course project, 2025
+- Implemented probabilistic lexical retrieval and pretrained sentence embedding retrieval to rank candidate answers for natural language questions using a shared document collection.
+- Evaluated ranking quality with reciprocal rank and recall, comparing failures involving paraphrased questions, rare terminology, and overlapping words in irrelevant answers.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-00839
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2025-09 to 2026-11 (14 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as at the typical level.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is A. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Linear Algebra.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: limited
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Sentiment Classification Models (2025). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's technical project work.

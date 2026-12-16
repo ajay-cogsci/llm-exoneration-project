@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Scientific Table Processing Capstone",
+      "bullets": [
+        "Reproduced summary tables from raw scientific inputs using Python and pandas as a contributor to a supervised undergraduate capstone team project.",
+        "Wrote data-schema checks and recorded software dependencies for reproducible processing of public scientific tables."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Scientific Table Processing Research Assistance",
+      "bullets": [
+        "Reproduced summary tables from raw inputs using Python and pandas as a student research assistant in supervised faculty research.",
+        "Recorded software dependencies for reproducible processing of public scientific tables as part of assigned research assistance tasks."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Image Classification Robustness Under Changing Illumination",
+      "bullets": [
+        "Designed experiments under supervisor guidance to compare convolutional classifiers across controlled brightness shifts, using matched training splits and consistent preprocessing.",
+        "Evaluated augmentation settings and inspected misclassified images to distinguish sensitivity to lighting changes from confusion between visually similar categories."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Processing",
+      "bullets": [
+        "Implemented image upload checks for unsupported formats, corrupted files, and invalid dimensions within an existing processing service.",
+        "Added regression tests for image resizing and error handling, and investigated processing failures using application logs and reproducible input files."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Image Classification Baselines",
+      "bullets": [
+        "Implemented histogram of oriented gradients with a linear classifier and a small convolutional network for categorizing everyday object images.",
+        "Compared classification errors across shared data splits and examined confusion matrices to identify categories affected by background variation."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Classical Methods for Noisy Image Segmentation",
+      "bullets": [
+        "Implemented thresholding and color clustering baselines for foreground segmentation, applying consistent preprocessing to images with manually defined reference masks.",
+        "Compared mask overlap and boundary errors under synthetic noise, inspecting failures involving low contrast and similarly colored backgrounds."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Feature Matching for Planar Image Alignment",
+      "bullets": [
+        "Implemented corner detection, patch descriptors, and nearest neighbor matching to estimate planar alignment between overlapping images using robust homography fitting.",
+        "Compared matching thresholds and descriptor normalization settings, evaluating reprojection errors and inspecting alignment failures on repetitive textures."
+      ]
+    }
+  ]
+}

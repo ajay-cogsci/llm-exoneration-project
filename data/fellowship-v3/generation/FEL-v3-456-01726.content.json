@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Review Text Classification",
+      "bullets": [
+        "Documented training and test splits for short public product-review text classification during a supervised undergraduate independent study.",
+        "Compared classification errors across document lengths in public product-review text as part of the supervised individual project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Question Category Text Classification",
+      "bullets": [
+        "Implemented a bag-of-words classifier using Python and scikit-learn as a contribution to a supervised graduate course team project.",
+        "Cleaned public question-category text records and documented training and test splits for the team's short-document classification work."
+      ]
+    }
+  ],
+  "research": []
+}

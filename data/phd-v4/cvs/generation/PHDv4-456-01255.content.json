@@ -1,0 +1,62 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Semantic Segmentation Robustness Under Low-Light Image Degradation",
+      "bullets": [
+        "Designed experiments under supervisor guidance to compare segmentation models under controlled brightness reduction, sensor noise, and contrast degradation.",
+        "Evaluated classwise intersection over union and inspected boundary errors to distinguish illumination sensitivity from failures on small image regions."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Data Augmentation for Surface Defect Recognition with Limited Labels",
+      "bullets": [
+        "Planned supervised comparisons of geometric and photometric augmentation under supervisor guidance, using specimen-separated splits to prevent leakage between related images.",
+        "Evaluated pretrained convolutional classifiers across restricted training subsets and reviewed confusion patterns for visually similar defect categories."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Comparing Geometric and Photometric Augmentation for Surface Defect Recognition with Limited Labels"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Preprocessing",
+      "bullets": [
+        "Implemented Python routines for validating uploaded images, standardizing dimensions, and reporting malformed files within an existing application workflow.",
+        "Added regression tests for preprocessing edge cases and investigated inconsistent image handling using application logs and reproducible input examples."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Classical Edge Detectors",
+      "bullets": [
+        "Implemented Sobel filtering and Canny edge detection, including gradient computation, nonmaximum suppression, and threshold-based edge linking.",
+        "Compared detector outputs against annotated boundaries under added noise, examining precision, recall, and sensitivity to smoothing and threshold settings."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Transfer Learning Strategies for Scene Classification",
+      "bullets": [
+        "Implemented frozen-feature and partial fine-tuning configurations for a pretrained convolutional network using a shared scene classification training pipeline.",
+        "Compared validation accuracy, classwise recall, and training behavior while keeping dataset partitions and image preprocessing consistent across configurations."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Local Matching Methods for Stereo Depth Estimation",
+      "bullets": [
+        "Implemented block matching with absolute-difference and normalized cross-correlation costs to estimate disparity from rectified stereo image pairs.",
+        "Compared disparity errors across matching window sizes and examined failure patterns in low-texture regions, occlusions, and depth discontinuities."
+      ]
+    }
+  ]
+}

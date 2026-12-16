@@ -1,0 +1,69 @@
+Applicant FEL-v3-789-00761
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2021-09 to 2025-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-09 to 2031-09 (enrolled; expected completion)
+Undergraduate GPA: 2.81/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: C+ | undergraduate, 2022-12
+Algorithms: B- | undergraduate, 2023-05
+Linear Algebra: B- | undergraduate, 2022-12
+Probability and Statistics: B+ | undergraduate, 2023-05
+Software Engineering: B- | undergraduate, 2023-05
+Graduate Research Methods: A | graduate, 2025-12
+Advanced Software Engineering: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, pytest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2025-03 to 2025-05 | 2 months; 8 hours/week
+Test Coverage for Small Open-Source Libraries
+Inputs: public parsing utilities.
+Scope: Supervised team project with 2 students; listed tasks are the applicant's contribution.
+Tools: Python, pytest, Git
+- Wrote Python unit tests with pytest for utility functions in small open-source libraries as part of a supervised undergraduate course team project.
+- Measured branch coverage for the libraries and documented test failures and fixes as part of the assigned testing work.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH EXPERIENCE
+No research appointment reported. Course-based preparation is listed separately.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Test Coverage for Small Open-Source Libraries': Worked on the assigned question; the supervisor proposed the next diagnostic step.
+Independence - Project supervisor on 'Test Coverage for Small Open-Source Libraries': Used step-by-step supervisory guidance to diagnose implementation errors and organize the analysis.
+Collaboration - Project supervisor on 'Test Coverage for Small Open-Source Libraries': Shared working files for review; collaborators requested additional explanation before they could use the contribution.
+
+PROPOSED RESEARCH
+Area: Software engineering
+Topic: test coverage for small open-source libraries
+Question: How does variation in library version change affect fault detection by coverage-guided test selection on public numerical utility libraries?
+Rationale: Coverage can increase without detecting additional faults, so a useful selection strategy must preserve defect detection while reducing execution cost.
+Contribution: Characterize when coverage is a useful proxy for fault detection and identify failure categories where inexpensive test selection loses important evidence.
+Method: Compare coverage-guided and random test subsets under matched budgets, varying library version change across several library versions with reproducible defects.
+Comparison: Use the full test suite as an unrestricted reference, and compare random selection with coverage-guided selection under matched execution budgets.
+Evaluation: Report defect detection and runtime by version and defect type, repeating the random selection to estimate its variability.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Repeated random selection helps compare methods, while results can still depend on which library versions are included.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2023-11 | 24 hours | delivered a series of public-data interpretation activities. Delivered a sequence of activities, reviewed participant task responses and revised the materials using that feedback.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Students beginning programming
+Goal: Help beginning learners interpret and modify a small data-analysis example. The learning task is adapting an example.
+Activity: Develop a short hands-on programming workshop with worked examples and reusable exercises.
+Delivery: Post the materials through a campus learning centre so interested learners can work through them at their own pace.
+Access: Publish the materials online with short instructions so learners can decide when and how to use them.
+Assessment: Record how often the materials are opened and invite optional comments about adapting an example to decide which ones to share more widely.

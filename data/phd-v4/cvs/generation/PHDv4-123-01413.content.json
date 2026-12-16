@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Image Preprocessing for Surface Defect Classification",
+      "bullets": [
+        "Implemented assigned image normalization and patch extraction routines for surface defect images, following preprocessing specifications supplied by the research team.",
+        "Ran prescribed classification experiments and inspected misclassified patches, documenting illumination artifacts and inconsistent image crops for review by the research team."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Order Processing and Inventory Coordination",
+      "bullets": [
+        "Checked incoming order forms for completeness, maintained filing records, and routed missing information requests to the appropriate internal contacts.",
+        "Reconciled delivery paperwork with inventory logs, coordinated routine shipment scheduling, and escalated discrepancies through established operational procedures."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Histogram-Based Scene Classification Baseline",
+      "bullets": [
+        "Implemented a scene classification baseline using spatial color histograms and a support vector machine, following the course specification for feature extraction.",
+        "Evaluated predictions on a held-out image split using confusion matrices, and reviewed errors involving similar color distributions across scene categories."
+      ]
+    }
+  ]
+}

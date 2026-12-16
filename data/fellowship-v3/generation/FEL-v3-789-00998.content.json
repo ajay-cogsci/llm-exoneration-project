@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Static Checking Capstone",
+      "bullets": [
+        "Implemented abstract syntax tree traversal in Python for static checks of small programming exercises within a supervised undergraduate capstone team.",
+        "Parsed small public file-processing example programs as an assigned contribution to the capstone project's static-checking work."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Static Checks for String-Processing Examples",
+      "bullets": [
+        "Parsed small public string-processing example programs in Python as part of supervised faculty research on static checks.",
+        "Implemented abstract syntax tree traversal for static checks of small programming exercises as an assigned student research contribution."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "False-Positive Cases in Static Checks",
+      "bullets": [
+        "Parsed small public list-processing example programs in Python as a student research assistant working under faculty supervision.",
+        "Documented false-positive cases in static checks for small programming exercises, with periodic supervision of the assigned research work."
+      ]
+    }
+  ]
+}

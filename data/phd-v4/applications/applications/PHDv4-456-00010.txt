@@ -1,0 +1,69 @@
+Applicant PHDv4-456-00010
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.87/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Negation Sensitivity in Natural Language Inference
+Contribution: experiment design and analysis of results.
+- Designed controlled comparisons of inference models using sentence pairs that varied negation placement while preserving vocabulary and syntactic structure.
+- Analyzed prediction changes across contradiction and entailment cases, separating errors associated with lexical overlap from failures involving negation scope.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Retrieval Robustness for Paraphrased Questions
+Contribution: experiment design and analysis of results.
+- Designed retrieval experiments comparing lexical and dense representations under question paraphrases, with controls for answer availability and document length.
+- Analyzed retrieval errors by paraphrase type and inspected retrieved passages to distinguish vocabulary mismatch from ambiguity in information needs.
+Research assistant, University Research Group | 2025-04 to 2026-05 | 10 hours/week
+Intent Classification and Confidence Under Domain Shift
+Contribution: designed experiments and analyzed results.
+- Designed experiments evaluating intent classifiers across source and target text collections, comparing confidence calibration under vocabulary shifts and class imbalance.
+- Analyzed reliability diagrams, classwise errors, and abstention behavior to characterize how domain shift affected confidence estimates and intent confusion.
+
+PUBLICATIONS
+Confidence Calibration and Selective Prediction for Intent Classification Under Domain Shift. Peer-reviewed ML conference, 2026-11; published; author position 3.
+Analyzing Vocabulary Shift and Classwise Errors in Cross-Domain Intent Classification. Regional applied computing conference, 2026-07; published; author position 1.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Sentiment Classification Baselines | technical course project, 2025
+- Implemented sentiment classifiers using term frequency features, logistic regression, and a recurrent neural baseline with consistent preprocessing and evaluation splits.
+- Compared classification errors across review lengths and negation patterns, inspecting examples to identify differences between lexical and sequential representations.
+Extractive Summarization with Frequency and Graph-Based Ranking | technical course project, 2025
+- Implemented frequency-based and graph-based sentence ranking for extractive summarization, applying shared tokenization and summary length constraints across both approaches.
+- Compared summaries using reference overlap and manual inspection, documenting redundancy, missing context, and sensitivity to sentence position in source documents.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-456-00010
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2025-04 to 2026-05 (13 months). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Machine Learning, for which the recorded grade is A-. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Machine Learning. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Machine Learning as above the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Sentiment Classification Baselines (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as at the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Compared classification errors across review lengths and negation patterns, inspecting examples to identify differences between lexical and sequential representations.

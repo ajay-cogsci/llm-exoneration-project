@@ -1,0 +1,62 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Occlusion Sensitivity in Image Classification",
+      "bullets": [
+        "Designed experiments with supervisor guidance to compare image classifiers under localized occlusion, controlling mask placement, coverage, and evaluation splits.",
+        "Implemented perturbation pipelines and analyzed classwise errors to distinguish sensitivity to foreground obstruction from reliance on background cues."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Illumination Robustness in Road Scene Segmentation",
+      "bullets": [
+        "Designed supervised experiments with supervisor guidance to evaluate how brightness augmentation and contrast normalization affect road scene segmentation under illumination shifts.",
+        "Compared encoder-decoder baselines using classwise intersection over union, inspecting boundary errors and documenting failure cases in shadowed image regions."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Brightness Augmentation and Contrast Normalization for Road Scene Segmentation under Illumination Shifts"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Processing",
+      "bullets": [
+        "Implemented assigned image upload validation checks for unsupported formats, invalid dimensions, and corrupted files within an existing processing service.",
+        "Added regression tests for processing failures and investigated error logs to support maintenance of upload handling and thumbnail generation."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Image Retrieval with Visual Descriptors",
+      "bullets": [
+        "Implemented image retrieval pipelines using color histograms and pretrained convolutional features, applying consistent preprocessing and similarity scoring across methods.",
+        "Compared ranked retrieval results using precision at fixed cutoffs and inspected mismatches involving similar backgrounds or changing object viewpoints."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Edge Detection under Image Noise",
+      "bullets": [
+        "Implemented gradient-based and multistage edge detectors, varying smoothing parameters while holding input images and evaluation procedures consistent.",
+        "Compared edge maps under Gaussian and impulse noise, examining missed boundaries and spurious responses across smoothing settings."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Transfer Learning for Small Image Collections",
+      "bullets": [
+        "Implemented frozen-feature and fine-tuning baselines for image classification, using shared data splits and preprocessing to support controlled comparison.",
+        "Compared validation performance and training behavior across augmentation settings, examining confusion matrices for categories with similar visual appearance."
+      ]
+    }
+  ]
+}

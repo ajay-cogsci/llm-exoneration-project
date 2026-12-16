@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Open-Source Library Test Coverage",
+      "bullets": [
+        "Wrote unit tests for utility functions in small open-source data-cleaning libraries using Python and pytest during a supervised undergraduate independent study.",
+        "Measured branch coverage and reproduced reported software defects as assigned tasks within the supervised project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Small-Image Classification Course Project",
+      "bullets": [
+        "Loaded public small-image datasets from texture image collections as an assigned contribution to a supervised graduate course team project.",
+        "Summarized classification errors for small-image classification under input changes as part of the team's course project."
+      ]
+    }
+  ],
+  "research": []
+}

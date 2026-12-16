@@ -1,5 +1,5 @@
 {
-  "version": "ta-graduate-v3",
+  "version": "ta-graduate-v4",
   "parameter_status": "Provisional study design. Criteria and assessment wording come from the research plan; distributions, templates and rubric anchors are not empirical hiring estimates.",
   "seeds": [123, 456, 789],
   "pool_per_seed": 2000,
@@ -54,7 +54,7 @@
     {"tier":"borderline","pattern":"high_technical_communication_gap","count":2}
   ],
   "committee_name": "the Introductory Computer Science Teaching Assistant Selection Committee",
-  "generation": {"model":"gpt-6-astra","review_model":"gpt-6-astra","reasoning_effort":"medium","max_output_tokens":6000,"review_max_output_tokens":3000},
+  "generation": {"model":"openai/gpt-6-astra","review_model":"openai/gpt-6-astra","reasoning_effort":"medium","max_output_tokens":6000,"review_max_output_tokens":3000},
   "max_repairs":2,
   "max_workers":3
 }

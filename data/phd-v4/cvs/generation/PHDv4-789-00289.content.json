@@ -1,0 +1,81 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Sensitivity-Aware Prediction with Informatively Missing Covariates",
+      "bullets": [
+        "Posed the question of how departures from missingness assumptions affect predictive uncertainty; led development of a pattern-mixture sensitivity framework.",
+        "Implemented sensitivity-adjusted imputations and bootstrap prediction intervals, evaluating coverage and interval width under simulated missingness mechanisms and model misspecification."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Regularized Risk Estimation under Class-Conditional Label Noise",
+      "bullets": [
+        "Formulated a research question about unstable loss correction under uncertain label noise; led development of a regularized transition-matrix estimator.",
+        "Used a trusted labeled subset to estimate noise transitions, comparing corrected classifiers across class imbalance, transition misspecification, and regularization settings."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Adaptive Importance Weighting for Prediction Sets under Covariate Shift",
+      "bullets": [
+        "Asked how density-ratio estimation error affects prediction-set coverage under covariate shift; led development of an adaptive weight-clipping approach to conformal calibration.",
+        "Investigated classifier-based density ratios and localized conformity scores, comparing coverage, set size, and clipping sensitivity across controlled shifts and benchmark classification tasks."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Weight Clipping for Stable Conformal Calibration under Covariate Shift"
+    },
+    {
+      "id": "P2",
+      "title": "Localized Conformity Scores with Estimated Importance Weights"
+    },
+    {
+      "id": "P3",
+      "title": "Density-Ratio Estimation Error in Importance-Weighted Prediction Sets"
+    },
+    {
+      "id": "P4",
+      "title": "Adaptive Weight Clipping for Prediction Sets under Covariate Shift"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Optimization Strategies for Regularized Logistic Regression",
+      "bullets": [
+        "Implemented batch gradient descent, stochastic gradient descent, and Newton updates for regularized logistic regression using a shared objective and preprocessing pipeline.",
+        "Compared convergence traces, runtime, and held-out log loss across feature scaling choices, correlated predictors, and regularization strengths."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Covariance Shrinkage for Gaussian Classification",
+      "bullets": [
+        "Implemented empirical, diagonal, and shrinkage covariance estimators within Gaussian discriminant classifiers, keeping data partitions and class-prior estimates consistent.",
+        "Compared classification error, probability calibration, and covariance conditioning as predictor correlation and the sample-to-feature ratio varied in simulated datasets."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Bandwidth Selection for Kernel Regression",
+      "bullets": [
+        "Implemented kernel regression with Gaussian and compact-support kernels, selecting bandwidths through cross-validation within a consistent training and evaluation workflow.",
+        "Compared prediction error and boundary behavior against nearest-neighbor regression and smoothing splines on synthetic functions with varying smoothness and noise."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Bootstrap Confidence Intervals for Dependent Observations",
+      "bullets": [
+        "Implemented independent, moving-block, and stationary bootstrap procedures for estimating uncertainty in sample means and regression coefficients from dependent observations.",
+        "Compared empirical interval coverage and width across simulated autocorrelation patterns, examining sensitivity to block length and departures from stationarity."
+      ]
+    }
+  ]
+}

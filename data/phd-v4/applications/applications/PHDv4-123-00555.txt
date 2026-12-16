@@ -1,0 +1,83 @@
+Applicant PHDv4-123-00555
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.91/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Evidence-Sensitive Abstention for Retrieval-Augmented Question Answering
+Contribution: research question formulation and leadership of method development.
+- Formulated whether retrieved evidence sufficiency can guide abstention, and led development of a verifier combining passage relevance with textual entailment.
+- Designed controlled evaluations with missing, contradictory, and irrelevant passages to examine answer support and coverage under alternative abstention thresholds.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Negation-Aware Learning for Natural Language Inference
+Contribution: research question formulation and leadership of method development.
+- Investigated whether contrastive training distinguishes semantic negation from lexical shortcuts, and led development of an inference objective using paired sentence perturbations.
+- Compared negation scope errors across controlled examples and held-out text, using ablations to separate augmentation effects from contrastive supervision.
+Research intern, Research Lab 3 | 2026-02 to 2026-05 | 15 hours/week
+Entity State Tracking for Consistent Dialogue Summarization
+Contribution: formulated a research question and led method development.
+- Formulated a study of entity state changes in dialogue summaries and led development of an auxiliary state-tracking objective for summarization.
+- Evaluated factual consistency using entity attribute checks and manual error categorization, comparing state supervision against an otherwise matched summarization baseline.
+Research assistant, University Research Group | 2023-08 to 2026-02 | 10 hours/week
+Uncertainty-Aware Domain Adaptation for Named Entity Recognition
+Contribution: posed the research question and led development of the method.
+- Posed how pseudo-label uncertainty affects entity recognition under domain shift and led development of span-level filtering with consistency regularization.
+- Directed comparisons of confidence calibration, source data selection, and adaptation objectives, analyzing boundary errors and rare entity behavior across text domains.
+
+PUBLICATIONS
+Uncertainty-Aware Span Filtering and Consistency Regularization for Cross-Domain Named Entity Recognition. Peer-reviewed ML conference, 2026-05; published; author position 1.
+Confidence Thresholding for Named Entity Recognition Across Text Domains. Regional applied computing conference, 2025-03; published; author position 1.
+Span Confidence Calibration Under Domain Shift in Named Entity Recognition. Peer-reviewed ML conference, 2024-09; published; author position 4.
+Source Data Selection and Boundary Errors in Cross-Domain Entity Recognition. Peer-reviewed ML conference, 2025-01; published; author position 3.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2023-05 to 2023-08 | 10 hours/week
+Document Search Service Maintenance
+- Implemented assigned changes to document indexing and query validation, following existing service interfaces and handling malformed text inputs.
+- Added regression tests for search filters and pagination, investigated indexing failures, and documented reproducible cases for review.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Sparse and Dense Document Retrieval | technical course project, 2025
+- Implemented term-weighted retrieval and pretrained sentence embedding retrieval using a shared document collection, query preprocessing pipeline, and relevance annotations.
+- Compared ranking quality and query latency, examining failure cases involving rare terminology, paraphrases, and documents with overlapping vocabulary.
+Sequence Labeling Architectures for Entity Extraction | technical course project, 2025
+- Implemented recurrent and transformer-based sequence taggers with matched tokenization and label handling, comparing independent token predictions against structured decoding.
+- Evaluated entity-level precision and recall, categorizing boundary mistakes and inspecting performance differences between frequent and infrequent entity types.
+Robustness of Text Classifiers to Surface Perturbations | technical course project, 2025
+- Implemented linear and neural text classification baselines, applying controlled spelling noise, punctuation changes, and word deletion during comparative evaluation.
+- Compared predictive performance and confidence across clean and perturbed inputs, using matched data splits to examine sensitivity to preprocessing choices.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-123-00555
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer supervised the applicant as Research assistant at University Research Group from 2023-08 to 2026-02 (30 months). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as above the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Posed how pseudo-label uncertainty affects entity recognition under domain shift and led development of span-level filtering with consistency regularization.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Algorithms, for which the recorded grade is A. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Algorithms.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Sparse and Dense Document Retrieval (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. As a specific example of the applicant's work, the writer cites this recorded activity: Compared ranking quality and query latency, examining failure cases involving rare terminology, paraphrases, and documents with overlapping vocabulary.

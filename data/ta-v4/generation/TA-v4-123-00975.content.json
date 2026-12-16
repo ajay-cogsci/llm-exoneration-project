@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Tutoring",
+      "bullets": [
+        "Discussed debugging approaches during programming tutoring sessions covering variables, conditionals, and functions.",
+        "Asked learners to explain the steps in their solutions during programming tutoring sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Set Operation Explorer",
+      "bullets": [
+        "Constructed examples and counterexamples for the represented rules in a Python set operation explorer.",
+        "Explained the connection between formal definitions and implementation in the set operation explorer."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Quiz Practice Interface",
+      "bullets": [
+        "Built a local browser interface with form inputs for quiz practice using HTML and CSS.",
+        "Implemented event handling and input validation using JavaScript for the local quiz practice interface."
+      ]
+    }
+  ]
+}

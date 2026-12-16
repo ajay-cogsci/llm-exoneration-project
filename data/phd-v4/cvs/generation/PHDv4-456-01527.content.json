@@ -1,0 +1,41 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evaluating Negation Sensitivity in Natural Language Inference",
+      "bullets": [
+        "Designed experiments under supervisor guidance comparing sentence pair classifiers on inference examples with controlled negation edits and matched unedited counterparts.",
+        "Evaluated prediction consistency across edit categories, inspected annotation ambiguities, and documented controls for lexical overlap and sentence length."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Fulfillment Support",
+      "bullets": [
+        "Checked incoming deliveries against packing lists, recorded stock discrepancies, and routed damaged items for review through established procedures.",
+        "Prepared order paperwork, organized storage areas, and coordinated pickup schedules with staff while maintaining daily handover records."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparing Sparse and Neural Models for Review Classification",
+      "bullets": [
+        "Implemented term frequency–inverse document frequency features with logistic regression and a convolutional text classifier for sentiment prediction.",
+        "Compared models using shared data splits and macro averaged F score, then examined errors involving negation, mixed sentiment, and rare vocabulary."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Lexical and Dense Retrieval for Question Matching",
+      "bullets": [
+        "Implemented probabilistic lexical retrieval and pretrained sentence embedding baselines to rank archived questions by relevance to incoming queries.",
+        "Compared ranking quality using reciprocal rank and recall, inspecting retrieval failures associated with paraphrases, ambiguous wording, and domain terminology."
+      ]
+    }
+  ]
+}

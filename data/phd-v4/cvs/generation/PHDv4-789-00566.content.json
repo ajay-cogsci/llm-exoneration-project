@@ -1,0 +1,54 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Lighting Robustness in Visual Surface Defect Classification",
+      "bullets": [
+        "Designed supervisor-guided experiments comparing photometric augmentation strategies for convolutional defect classifiers under controlled changes in illumination and contrast.",
+        "Evaluated classification errors across defect categories and lighting conditions, using ablation studies to distinguish augmentation effects from preprocessing choices."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Photometric Augmentation for Surface Defect Classification Under Illumination Shift"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Processing Support",
+      "bullets": [
+        "Checked incoming deliveries against packing records, documented discrepancies, and routed unresolved quantity or condition issues for follow-up.",
+        "Maintained stock records, organized order paperwork, and coordinated routine handoffs between receiving staff and order fulfillment personnel."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Foreground Segmentation Methods",
+      "bullets": [
+        "Implemented thresholding, graph-based segmentation, and a compact encoder-decoder network for foreground extraction from images with varying background complexity.",
+        "Compared segmentation overlap and boundary errors using shared data splits, examining failure cases involving shadows and low foreground contrast."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Image Retrieval with Color Histograms and Learned Features",
+      "bullets": [
+        "Implemented image retrieval pipelines using color histograms and pretrained convolutional features, with consistent normalization and nearest-neighbor ranking procedures.",
+        "Compared retrieval precision across object categories and inspected mismatched results to assess sensitivity to background clutter and viewpoint changes."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Optical Flow Estimation Under Motion and Appearance Changes",
+      "bullets": [
+        "Implemented local gradient and coarse-to-fine optical flow baselines, using synthetic image transformations to construct motion fields with known displacements.",
+        "Compared endpoint errors across displacement magnitudes and brightness changes, documenting failure patterns near occlusion boundaries and weakly textured regions."
+      ]
+    }
+  ]
+}

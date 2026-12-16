@@ -1,0 +1,70 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evidence Sensitivity in Retrieval-Augmented Question Answering",
+      "bullets": [
+        "Designed controlled experiments varying retrieved passage relevance and distractor placement to assess answer grounding under conflicting evidence.",
+        "Analyzed answer correctness and citation support across evidence conditions, separating retrieval failures from unsupported generation through manual error categorization."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Confidence Calibration Under Text Classification Domain Shift",
+      "bullets": [
+        "Designed comparisons of temperature scaling and uncalibrated classifiers using domain-separated evaluation sets and matched training conditions.",
+        "Analyzed reliability diagrams and selective prediction curves, examining how document length and label imbalance affected confidence estimates."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Negation and Lexical Shortcuts in Natural Language Inference",
+      "bullets": [
+        "Designed paired evaluation sets with negation edits and lexical overlap controls to test whether inference classifiers tracked sentence meaning.",
+        "Analyzed prediction changes across entailment categories, using hypothesis-only baselines and manual review to distinguish annotation artifacts from negation sensitivity."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Negation Sensitivity and Lexical Shortcuts: A Controlled Evaluation of Natural Language Inference"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Document Search and Indexing Services",
+      "bullets": [
+        "Implemented document ingestion and search endpoint updates, including metadata validation, duplicate handling, and error reporting for failed indexing requests.",
+        "Maintained regression tests for query filtering and pagination, investigated service failures, and reviewed changes to indexing and retrieval components."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Sparse and Dense Retrieval for Document Search",
+      "bullets": [
+        "Implemented term-weighted retrieval and pretrained sentence embedding retrieval over a shared document collection with consistent text preprocessing.",
+        "Compared ranking quality using relevance judgments and inspected query-level errors involving rare terminology, paraphrases, and ambiguous search intent."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling Approaches to Named Entity Recognition",
+      "bullets": [
+        "Implemented a conditional random field baseline and fine-tuned a transformer tagger using aligned token labels and shared data splits.",
+        "Compared entity-level precision and recall, reviewing boundary errors and unseen entity mentions to characterize differences between tagging approaches."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Extractive Summarization with Graph Ranking and Sentence Embeddings",
+      "bullets": [
+        "Implemented graph-based sentence ranking and embedding-based sentence selection with redundancy filtering for extractive summarization of news articles.",
+        "Compared summaries against reference texts using lexical overlap metrics and manual checks for redundancy, topic coverage, and sentence coherence."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+Applicant FEL-v3-789-01080
+
+EDUCATION
+BS in Mathematics, Fictional University A | 2020-09 to 2025-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-08 to 2030-08 (enrolled; expected completion)
+Undergraduate GPA: 2.92/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B | undergraduate, 2021-12
+Algorithms: C+ | undergraduate, 2022-05
+Linear Algebra: C+ | undergraduate, 2021-12
+Probability and Statistics: B+ | undergraduate, 2022-05
+Programming Languages: B | undergraduate, 2023-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Programming Languages: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, abstract syntax trees
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2025-02 to 2025-05 | 3 months; 8 hours/week
+Course Project on Static Code Checks
+Inputs: public file-processing example programs.
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Tools: Python, abstract syntax trees, Git
+- Implemented syntax-tree traversal in Python for static checks on small programming exercises within a supervised undergraduate team course project.
+- Wrote checks for selected code patterns in public file-processing example programs, using abstract syntax trees.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 10 hours/week
+Research Assistance on Static Code Checks
+Inputs: public numeric-computation example programs.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, abstract syntax trees, Git
+- Parsed small public numeric-computation example programs and wrote checks for selected code patterns in Python as a supervised student research assistant.
+- Documented false-positive cases from static checks for small programming exercises as part of the supervised faculty research.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Course Project on Static Code Checks': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Project supervisor on 'Course Project on Static Code Checks': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Project supervisor on 'Course Project on Static Code Checks': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Programming languages
+Topic: static checks for small programming exercises
+Question: How does variation in nesting depth affect false warnings from syntax-pattern checks on public list-processing example programs?
+Rationale: A warning rule that matches a useful surface pattern can still generate false positives when surrounding program context changes its meaning.
+Contribution: Show how contextual checks change warning counts and illustrate warnings judged useful or unhelpful in the selected program collection.
+Method: Implement context-aware checks for one set of examples, vary nesting depth, and compare their warning counts with simple pattern matching.
+Comparison: Compare against a simple baseline method on the same selected inputs, with the available implementation settings held fixed during the comparison.
+Evaluation: Count warnings and inspect examples judged useful or unhelpful in the selected program collection.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Warning counts alone do not establish accuracy, and hand-picked examples can favor the implemented rule.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Community learners seeking to interpret public data visualizations
+Goal: Help participants recognize uncertainty and misleading comparisons in public data displays. The learning task is adapting an example.
+Activity: Prepare a guided session using public datasets and contrasting examples of data visualizations.
+Delivery: Make the materials available through a campus learning centre for learners to use on their own schedule.
+Access: Make the materials available online with brief guidance so learners can work through them at a convenient time.
+Assessment: Count material downloads and gather optional comments about adapting an example to choose which materials to circulate further.

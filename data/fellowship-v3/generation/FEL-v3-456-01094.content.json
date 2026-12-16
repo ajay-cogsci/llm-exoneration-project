@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Project on Database Query Performance",
+      "bullets": [
+        "Loaded public transit timetable tables into SQLite and wrote SQL aggregation and join queries for a supervised team course project.",
+        "Compared indexed and unindexed queries on public tabular data as an assigned contribution to the course team's query performance analysis."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Research Assistance on Static Code Checks",
+      "bullets": [
+        "Implemented abstract syntax tree traversal in Python for static checks on public string-processing example programs as a supervised research assistant.",
+        "Wrote checks for selected code patterns in small programming exercises as part of the supervised faculty research."
+      ]
+    }
+  ]
+}

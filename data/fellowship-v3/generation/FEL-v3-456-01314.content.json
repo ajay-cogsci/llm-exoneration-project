@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Wrote data-schema checks in Python with pandas for reproducible processing of public scientific tables in a supervised undergraduate course project.",
+        "Recorded software dependencies and reproduced summary tables from raw inputs as part of the assigned course project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Query Performance on Public Tables",
+      "bullets": [
+        "Wrote aggregation and join queries in SQL using SQLite for public tabular data as a supervised student research assistant.",
+        "Documented query plans as an assigned contribution to supervised faculty research on query performance with public tabular data."
+      ]
+    }
+  ]
+}

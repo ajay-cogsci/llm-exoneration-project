@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Explained worked examples on variables, conditionals, and functions under a course instructor's supervision.",
+        "Helped peers trace short programs step by step and supported beginner programming practice sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "File Validation Utility Testing",
+      "bullets": [
+        "Wrote automated tests in Python for a small file validation module in an individual course project using Git.",
+        "Documented expected behaviour and regression checks, and designed boundary and invalid-input test cases."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Study Planner Interface",
+      "bullets": [
+        "Tested keyboard interaction and alternate input cases for a team study planner interface using JavaScript, HTML, and CSS.",
+        "Documented the study planner interface and its local data flow as a contribution to the team course project."
+      ]
+    }
+  ]
+}

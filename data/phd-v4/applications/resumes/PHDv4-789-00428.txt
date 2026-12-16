@@ -1,0 +1,48 @@
+Applicant PHDv4-789-00428
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.93/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Uncertainty-Aware Dialogue State Tracking under Schema Shift
+Contribution: research question formulation and leadership of method development.
+- Formulated the question of how changing slot descriptions affects dialogue state tracking, distinguishing schema mismatch from ambiguity in user utterances.
+- Led development of description-conditioned slot representations with uncertainty-based clarification, designing held-out schema evaluations and ablations of description wording and dialogue context.
+Research assistant, University Research Group | 2023-06 to 2026-08 | 10 hours/week
+Evidence Attribution and Selective Answering for Retrieval-Augmented Question Answering
+Contribution: posed the research question and led development of the method.
+- Posed the question of when retrieved passages justify generated answers, leading development of evidence attribution objectives and calibrated abstention mechanisms.
+- Designed evaluations spanning distracting passages, conflicting evidence, and domain shifts; directed ablations linking passage attribution, answer support, and selective prediction behavior.
+
+PUBLICATIONS
+Passage Attribution Objectives for Evidence-Supported Question Answering. Peer-reviewed ML conference, 2024-05; published; author position 2.
+Distracting and Conflicting Evidence in Retrieval-Augmented Question Answering. Peer-reviewed ML conference, 2024-07; published; author position 2.
+Calibrating Abstention with Evidence Attribution in Retrieval-Augmented Question Answering. Peer-reviewed ML conference, 2025-03; published; author position 1.
+Selective Question Answering under Retrieval Domain Shift. Peer-reviewed ML conference, 2025-07; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-02 to 2025-09 | 40 hours/week
+Customer Support Text Processing and Search
+- Implemented ticket text normalization, duplicate detection, and search indexing within an existing support platform, following established interface specifications and review procedures.
+- Maintained ingestion validation and regression tests, investigated malformed records and search failures, and coordinated fixes with application maintainers.
+
+TECHNICAL PROJECTS
+Comparing Sparse and Dense Retrieval for Document Search | technical course project, 2025
+- Implemented probabilistic sparse retrieval and pretrained sentence embedding retrieval over a shared document collection, standardizing tokenization, query preparation, and relevance evaluation.
+- Compared retrieval rankings and query latency, examining errors involving rare terminology, paraphrases, and queries requiring evidence distributed across passages.
+Sequence Labeling Approaches to Named Entity Recognition | technical course project, 2025
+- Implemented conditional random field and bidirectional recurrent tagging baselines, using consistent entity labels, data partitions, and token alignment procedures.
+- Compared span-level precision and recall, inspected boundary and entity-type errors, and evaluated sensitivity to capitalization and previously unseen entity mentions.
+Negation Sensitivity in Sentiment Classification | technical course project, 2025
+- Implemented linear bag-of-words and convolutional sentiment classifiers, keeping preprocessing and evaluation partitions consistent across model comparisons.
+- Evaluated predictions on negated phrases and mixed-sentiment examples, comparing classification errors and the effects of including word bigrams.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

@@ -1,0 +1,74 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Ambiguity-Aware Clarification for Passage Retrieval",
+      "bullets": [
+        "Posed the question of when ambiguous queries require clarification, and led development of a retrieval uncertainty criterion using disagreement among candidate passages.",
+        "Designed clarification selection around competing query interpretations and evaluated retrieval behavior against direct search and query expansion baselines."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Evidence-Sensitive Selective Relation Extraction",
+      "bullets": [
+        "Formulated a research question about unsupported relation predictions and led development of an abstention method combining classifier confidence with evidence perturbation sensitivity.",
+        "Designed sentence masking experiments and annotation guidelines to distinguish lexical shortcuts from relational evidence, evaluating calibration and selective prediction across text domains."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Sentence Masking as a Diagnostic for Unsupported Predictions in Relation Extraction"
+    },
+    {
+      "id": "P2",
+      "title": "Evidence-Sensitive Abstention for Selective Relation Extraction"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Data Import Validation and Maintenance",
+      "bullets": [
+        "Implemented assigned validation checks for incoming tabular records, handling missing fields, inconsistent identifiers, and malformed values within an existing import pipeline.",
+        "Added regression tests for reported import failures and documented reproduction steps, expected behavior, and deployment checks for maintenance updates."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Sentiment Classification",
+      "bullets": [
+        "Implemented bag-of-words logistic regression and a recurrent text classifier for review sentiment prediction using shared preprocessing and consistent training partitions.",
+        "Compared classification errors across review length and negation patterns, examining how vocabulary coverage and model complexity affected validation behavior."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling for Named Entity Recognition",
+      "bullets": [
+        "Implemented token classification and conditional random field baselines for named entity recognition, standardizing tokenization and label alignment across experiments.",
+        "Compared entity-level precision and recall, inspected boundary errors, and evaluated decoding constraints for preventing invalid sequences of entity labels."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Lexical and Dense Passage Retrieval",
+      "bullets": [
+        "Implemented lexical ranking and pretrained sentence embedding retrieval over a document collection, using identical queries and passage segmentation for comparison.",
+        "Evaluated ranked retrieval with relevance judgments and analyzed failures involving paraphrases, rare terms, and passages containing overlapping but irrelevant vocabulary."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Extractive Summarization with Sentence Ranking",
+      "bullets": [
+        "Implemented frequency-based and graph-based sentence ranking for extractive summarization, applying shared length limits and sentence segmentation to source documents.",
+        "Compared summary overlap with references and manually examined redundancy, topic coverage, and sentence ordering under alternative similarity thresholds."
+      ]
+    }
+  ]
+}

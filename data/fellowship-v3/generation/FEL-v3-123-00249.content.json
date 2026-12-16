@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Public Scientific Table Processing Course Project",
+      "bullets": [
+        "Assembled a scripted data-cleaning workflow using Python and pandas for a supervised undergraduate team course project.",
+        "Reproduced summary tables from raw public scientific inputs and recorded software dependencies for the course project's processing workflow."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Scientific Table Cleaning and Schema Checks",
+      "bullets": [
+        "Assembled a scripted data-cleaning workflow using Python and pandas for public scientific tables as a supervised research assistant.",
+        "Wrote data-schema checks and recorded software dependencies as part of the supervised scientific table processing work."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Scientific Table Processing Workflow",
+      "bullets": [
+        "Assembled a scripted data-cleaning workflow for public scientific tables using Python and pandas within supervised faculty research.",
+        "Recorded software dependencies for the public scientific table processing workflow as a supervised research assistant."
+      ]
+    }
+  ]
+}

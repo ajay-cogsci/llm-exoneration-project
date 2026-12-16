@@ -1,0 +1,39 @@
+Applicant PHDv4-789-01192
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.21/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-12 to 2026-11 | 10 hours/week
+Robustness of Intent Classification to Conversational Paraphrases
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to compare intent classifiers on original utterances and paraphrases varying lexical overlap and sentence structure.
+- Evaluated sparse and transformer representations using matched data splits, examining prediction consistency and categorizing errors involving ambiguous intents and omitted context.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-12 to 2025-12 | 10 hours/week
+Document Processing Service Maintenance
+- Implemented assigned updates to document ingestion routines, including input validation, text normalization, and error handling for malformed records.
+- Added regression tests for parsing failures and investigated processing issues through service logs, documenting reproduction steps and verifying fixes.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Sentiment Classifiers | technical course project, 2025
+- Implemented logistic regression with word frequency features and a convolutional text classifier for sentiment prediction on labeled product reviews.
+- Compared classification performance under shared training splits and inspected errors involving negation, mixed sentiment, and vocabulary absent from training data.
+Lexical and Dense Retrieval for Question Matching | technical course project, 2025
+- Implemented term weighting and pretrained sentence embedding baselines to retrieve relevant answers from a collection of frequently asked questions.
+- Compared ranking quality using reciprocal rank and inspected retrieval failures caused by lexical mismatch, underspecified queries, and closely related questions.
+Sequence Labeling for Named Entity Recognition | technical course project, 2025
+- Implemented a token classification pipeline using a bidirectional recurrent encoder and compared it with a conditional random field baseline.
+- Evaluated entity span precision and recall, separating boundary errors from label confusions and examining sensitivity to capitalization and rare tokens.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

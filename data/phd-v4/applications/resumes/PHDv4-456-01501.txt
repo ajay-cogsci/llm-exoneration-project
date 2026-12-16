@@ -1,0 +1,50 @@
+Applicant PHDv4-456-01501
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.97/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Negation-Sensitive Consistency in Natural Language Inference
+Contribution: posed the research question and led development of the method.
+- Posed the question of how negation scope affects inference predictions and led development of a contrastive objective using syntactically constrained sentence perturbations.
+- Evaluated entailment models on negated premises and hypotheses, separating genuine label changes from meaning-preserving edits through manual review of generated examples.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Selective Prediction for Cross-Domain Intent Classification
+Contribution: formulated a research question and led method development.
+- Formulated a research question about abstention under domain shift and led development of a confidence estimator combining representation distance with predictive uncertainty.
+- Compared the estimator against probability-based rejection using held-out domains, examining risk–coverage curves and errors involving semantically overlapping intent categories.
+Research assistant, University Research Group | 2024-11 to 2026-05 | 10 hours/week
+Evidence Conflict and Reliability in Retrieval-Augmented Question Answering
+Contribution: formulated a research question and led method development.
+- Formulated a research question about conflicting retrieved passages and led development of an evidence-gating method trained with contradictory and irrelevant context examples.
+- Constructed controlled evidence-conflict evaluations and compared gating against retrieval-score filtering, analyzing answer correctness, supporting passage selection, and sensitivity to distractor placement.
+
+PUBLICATIONS
+Conflict-Aware Evidence Gating for Retrieval-Augmented Question Answering. Peer-reviewed ML conference, 2026-04; published; author position 1.
+When Retrieved Passages Disagree: Evaluating Evidence Conflict in Question Answering. Peer-reviewed ML conference, 2025-09; published; author position 2.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Sparse and Dense Retrieval for Passage Search | technical course project, 2025
+- Implemented lexical retrieval and pretrained sentence-embedding retrieval for passage search, using identical document collections and query splits for comparative evaluation.
+- Compared ranking quality and retrieval latency, then inspected failures involving rare terminology, paraphrased questions, and passages with strong lexical overlap.
+Feature-Based and Neural Sentiment Classification | technical course project, 2025
+- Implemented sentiment classifiers using term-weighted linear models and a pretrained transformer, maintaining consistent preprocessing and training partitions across comparative experiments.
+- Evaluated classification performance and calibration, organizing error analysis around negation, mixed sentiment, and differences in review length.
+Decoding Strategies for Named Entity Recognition | technical course project, 2025
+- Implemented token-independent and conditional random field decoding over shared contextual representations to compare sequence labeling approaches for named entity recognition.
+- Compared entity-level precision and recall, examining boundary errors, invalid label transitions, and performance differences between frequent and infrequent entity types.
+Extractive Summarization with Ranking and Redundancy Control | technical course project, 2025
+- Implemented sentence ranking with term-frequency weighting and graph-based centrality, then added maximal marginal relevance selection to control redundancy in extracted summaries.
+- Compared summaries using reference overlap and manual content checks, analyzing repeated information, omitted salient details, and sensitivity to sentence ordering.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

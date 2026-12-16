@@ -1,0 +1,48 @@
+Applicant PHDv4-456-01945
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.81/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Occlusion Sensitivity in Visual Object Detection
+Contribution: designed experiments and analyzed results.
+- Designed controlled evaluations of object detectors under synthetic occlusion, varying mask placement and object visibility while maintaining consistent test annotations.
+- Analyzed detection errors by object size and occlusion pattern, separating localization failures from classification errors through matched prediction comparisons.
+Research assistant, University Research Group | 2025-02 to 2026-08 | 10 hours/week
+Augmentation and Calibration Under Visual Domain Shift
+Contribution: designing experiments and analyzing their results.
+- Designed experiments comparing augmentation strategies for image classification under appearance shifts, controlling training schedules and separating validation data from shifted test sets.
+- Analyzed calibration and classification errors across corruption types, using reliability diagrams and confidence distributions to examine changes in predictive uncertainty.
+
+PUBLICATIONS
+Evaluating Augmentation Effects on Image Classifier Calibration Under Appearance Shift. Peer-reviewed ML conference, 2025-10; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2023-08 to 2025-09 | 40 hours/week
+Image Ingestion and Validation Services
+- Implemented image upload validation and preprocessing components, handling unsupported formats, malformed metadata, and inconsistent image dimensions within existing service interfaces.
+- Maintained automated tests for ingestion workflows and investigated processing failures through application logs, coordinating fixes with downstream service owners.
+
+TECHNICAL PROJECTS
+Comparative Image Classification with Convolutional Networks | technical course project, 2025
+- Implemented convolutional classification baselines with alternative pooling and normalization configurations, using shared data partitions and preprocessing for controlled comparisons.
+- Compared validation behavior and classwise errors across configurations, examining confusion matrices and learning curves to characterize overfitting and convergence.
+Local Feature Matching for Image Alignment | technical course project, 2025
+- Implemented image alignment using local feature descriptors, nearest neighbor matching, and robust homography estimation on image pairs with overlapping views.
+- Compared descriptor choices and match filtering rules using reprojection errors and visual alignment checks under viewpoint changes and repetitive textures.
+Loss Function Comparisons for Semantic Segmentation | technical course project, 2025
+- Implemented an encoder decoder segmentation baseline with cross entropy and overlap based losses, preserving identical training splits and augmentation settings.
+- Compared segmentation outputs using classwise overlap measures and boundary inspections, examining errors around small regions and visually ambiguous object edges.
+Classical and Learned Image Denoising | technical course project, 2025
+- Implemented Gaussian filtering, bilateral filtering, and a convolutional denoising baseline for images corrupted by controlled additive noise during evaluation.
+- Compared reconstruction quality and edge preservation across noise conditions, inspecting residual images to distinguish smoothing artifacts from remaining image noise.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

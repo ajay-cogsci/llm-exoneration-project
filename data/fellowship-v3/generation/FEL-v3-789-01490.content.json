@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "File-Format Utility Testing Course Project",
+      "bullets": [
+        "Wrote unit tests with Python and pytest for public file-format utility functions in a supervised undergraduate course project.",
+        "Measured branch coverage and documented test failures and fixes for the small open-source libraries."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Parsing Utility Test Coverage",
+      "bullets": [
+        "Wrote unit tests with Python and pytest for public parsing utility functions as a research assistant in supervised faculty research.",
+        "Measured branch coverage for small open-source parsing libraries as part of the supervised testing investigation."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Numerical Utility Testing and Defect Reproduction",
+      "bullets": [
+        "Wrote unit tests with Python and pytest for public numerical utility functions as a research assistant in supervised faculty research.",
+        "Measured branch coverage and reproduced reported software defects in small open-source numerical utility libraries."
+      ]
+    }
+  ]
+}

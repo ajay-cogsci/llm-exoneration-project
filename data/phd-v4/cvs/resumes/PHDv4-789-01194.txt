@@ -1,0 +1,34 @@
+Applicant PHDv4-789-01194
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.82/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-09 to 2026-11 | 10 hours/week
+Image Preprocessing for Surface Defect Classification
+Contribution: assigned implementation tasks.
+- Implemented assigned image resizing and intensity normalization routines in Python for a surface defect classification pipeline following provided specifications.
+- Checked preprocessing outputs against sample images and documented label mismatches and image loading failures for review by the research team.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2026-03 to 2026-09 | 10 hours/week
+Inventory and Order Processing Support
+- Maintained inventory records, checked incoming deliveries against packing lists, and flagged discrepancies for follow-up by the responsible staff.
+- Prepared routine order paperwork, organized filing records, and coordinated pickup schedules with staff to support daily operations.
+
+TECHNICAL PROJECTS
+Handwritten Digit Classification with Linear Baselines | technical course project, 2025
+- Implemented a logistic regression baseline in scikit-learn using flattened grayscale digit images and pixel scaling within a prescribed classification workflow.
+- Evaluated predictions on a held-out split using accuracy and a confusion matrix, then inspected misclassified images for recurring shape ambiguities.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

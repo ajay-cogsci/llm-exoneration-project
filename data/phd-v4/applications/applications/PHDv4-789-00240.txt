@@ -1,0 +1,65 @@
+Applicant PHDv4-789-00240
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.67/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-11 to 2026-11 | 10 hours/week
+Robustness of Text Classifiers to Meaning-Preserving Edits
+Contribution: experiment design under supervisor guidance.
+- Designed experiments under supervisor guidance to evaluate sentiment classifiers on paraphrases, punctuation changes, and lexical substitutions using matched original and edited examples.
+- Compared training augmentation settings with controlled data splits, inspected prediction disagreements, and categorized edits that altered sentiment rather than preserving meaning.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2023-07 to 2025-09 | 40 hours/week
+Order Processing and Inventory Coordination
+- Processed incoming orders, checked shipment paperwork against purchase records, and coordinated with warehouse staff to resolve missing items and delivery discrepancies.
+- Maintained inventory logs, scheduled routine deliveries, and prepared handover notes documenting pending requests, stock exceptions, and follow-up actions.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Sparse and Neural Sentiment Classifiers | technical course project, 2025
+- Implemented sentiment classification pipelines using term frequency–inverse document frequency features with logistic regression and a recurrent encoder with learned word embeddings.
+- Compared models on shared data splits using macro F score, then examined errors involving negation, mixed sentiment, and infrequent vocabulary.
+Sequence Labeling Methods for Named Entity Recognition | technical course project, 2025
+- Implemented token classification baselines using a bidirectional recurrent network, comparing independent label predictions against conditional random field decoding.
+- Compared entity recognition performance on shared data splits using entity-level F score, and examined boundary errors and inconsistent label sequences.
+Lexical and Dense Retrieval for Question Matching | technical course project, 2025
+- Implemented lexical retrieval and pretrained sentence embedding baselines for matching user questions to relevant answers in a fixed document collection.
+- Compared ranking quality using reciprocal rank and recall, and inspected mismatches involving vocabulary overlap, ambiguous questions, and missing contextual information.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-00240
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: limited
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer supervised the applicant as Research assistant at University Research Group from 2025-11 to 2026-11 (12 months). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's research preparation. As a specific example of the applicant's work, the writer cites this recorded activity: Compared training augmentation settings with controlled data splits, inspected prediction disagreements, and categorized edits that altered sentiment rather than preserving meaning.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is A-. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Linear Algebra.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Sparse and Neural Sentiment Classifiers (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. As a specific example of the applicant's work, the writer cites this recorded activity: Compared models on shared data splits using macro F score, then examined errors involving negation, mixed sentiment, and infrequent vocabulary.

@@ -1,0 +1,73 @@
+Applicant PHDv4-789-01560
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.25/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Ambiguity-Aware Clarification for Passage Retrieval
+Contribution: posed the research question and led development of the method.
+- Posed the question of when ambiguous queries require clarification, and led development of a retrieval uncertainty criterion using disagreement among candidate passages.
+- Designed clarification selection around competing query interpretations and evaluated retrieval behavior against direct search and query expansion baselines.
+Research assistant, University Research Group | 2024-05 to 2026-08 | 10 hours/week
+Evidence-Sensitive Selective Relation Extraction
+Contribution: formulated a research question and led method development.
+- Formulated a research question about unsupported relation predictions and led development of an abstention method combining classifier confidence with evidence perturbation sensitivity.
+- Designed sentence masking experiments and annotation guidelines to distinguish lexical shortcuts from relational evidence, evaluating calibration and selective prediction across text domains.
+
+PUBLICATIONS
+Sentence Masking as a Diagnostic for Unsupported Predictions in Relation Extraction. Peer-reviewed ML conference, 2025-02; published; author position 4.
+Evidence-Sensitive Abstention for Selective Relation Extraction. Peer-reviewed ML conference, 2025-01; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2023-11 to 2024-05 | 10 hours/week
+Data Import Validation and Maintenance
+- Implemented assigned validation checks for incoming tabular records, handling missing fields, inconsistent identifiers, and malformed values within an existing import pipeline.
+- Added regression tests for reported import failures and documented reproduction steps, expected behavior, and deployment checks for maintenance updates.
+
+TECHNICAL PROJECTS
+Comparative Sentiment Classification | technical course project, 2025
+- Implemented bag-of-words logistic regression and a recurrent text classifier for review sentiment prediction using shared preprocessing and consistent training partitions.
+- Compared classification errors across review length and negation patterns, examining how vocabulary coverage and model complexity affected validation behavior.
+Sequence Labeling for Named Entity Recognition | technical course project, 2025
+- Implemented token classification and conditional random field baselines for named entity recognition, standardizing tokenization and label alignment across experiments.
+- Compared entity-level precision and recall, inspected boundary errors, and evaluated decoding constraints for preventing invalid sequences of entity labels.
+Lexical and Dense Passage Retrieval | technical course project, 2025
+- Implemented lexical ranking and pretrained sentence embedding retrieval over a document collection, using identical queries and passage segmentation for comparison.
+- Evaluated ranked retrieval with relevance judgments and analyzed failures involving paraphrases, rare terms, and passages containing overlapping but irrelevant vocabulary.
+Extractive Summarization with Sentence Ranking | technical course project, 2025
+- Implemented frequency-based and graph-based sentence ranking for extractive summarization, applying shared length limits and sentence segmentation to source documents.
+- Compared summary overlap with references and manually examined redundancy, topic coverage, and sentence ordering under alternative similarity thresholds.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-01560
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2024-05 to 2026-08 (27 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as at the typical level.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Algorithms, for which the recorded grade is B+. The writer supports PhD study, with a positive endorsement of the applicant's academic preparation in Algorithms.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: limited
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Sentiment Classification (2025). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's technical project work.

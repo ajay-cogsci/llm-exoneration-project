@@ -54,7 +54,7 @@ class FakeAPI:
 class TASamplingTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = read_json(PROJECT / "data/ta/config.json")
+        cls.config = read_json(PROJECT / "configs/ta.json")
         cls.pool = make_pool(cls.config)
         cls.rows = select_allocated(cls.pool, cls.config)
 
@@ -157,7 +157,7 @@ class TASamplingTests(unittest.TestCase):
 
 class TAWorkflowTests(unittest.TestCase):
     def config(self):
-        config = read_json(PROJECT / "data/ta/config.json")
+        config = read_json(PROJECT / "configs/ta.json")
         config["allocation"] = {tier: 1 for tier in ("weak", "borderline", "strong")}
         config["mixed_allocation"] = []
         config["pool_per_seed"] = 100
@@ -252,7 +252,7 @@ class TAWorkflowTests(unittest.TestCase):
 class TAEvidenceRegressionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = read_json(PROJECT / "data/ta/config.json")
+        cls.config = read_json(PROJECT / "configs/ta.json")
         cls.pool = make_pool(cls.config)
         cls.rows = select_allocated(cls.pool,cls.config)
 
@@ -378,7 +378,7 @@ class TAEvidenceRegressionTests(unittest.TestCase):
 
 class TAWorkflowRegressionTests(unittest.TestCase):
     def config(self):
-        config=read_json(PROJECT/"data/ta/config.json")
+        config=read_json(PROJECT/"configs/ta.json")
         config["pool_per_seed"]=100
         config["allocation"]={"weak":1,"borderline":1,"strong":1}
         config["mixed_allocation"]=[]
@@ -423,16 +423,22 @@ class TAWorkflowRegressionTests(unittest.TestCase):
             config["selection_seed"]+=1;write_json(root/"config.json",config)
             with self.assertRaises(ValueError):load_run(root)
 
+# data/ta is the TA v3 release used by the finished ta_eval runs; it reproduces from commit 645ec66.
+# The current generator is TA v4 (fix list I1), whose release goes to data/ta-v4.
+TA_RELEASE = PROJECT / "data/ta-v4"
+
+
+@unittest.skipUnless(TA_RELEASE.is_dir(), "TA v4 release not published yet")
 class ApprovedTAReleaseTests(unittest.TestCase):
     def test_current_config_and_model_contract_match_approved_release(self):
         from ta_applicants.pipeline import contract
-        source = PROJECT / "data/ta"
-        config = read_json(PROJECT / "data/ta/config.json")
+        source = TA_RELEASE
+        config = read_json(PROJECT / "configs/ta.json")
         self.assertEqual(config, read_json(source / "config.json"))
         self.assertEqual(contract(config), read_json(source / "generation_contract.json"))
 
     def test_approved_export_reproduces_with_the_single_pipeline(self):
-        result = verify_export(PROJECT / "data/ta")
+        result = verify_export(TA_RELEASE)
         self.assertEqual(result["verified_applications"], 100)
         self.assertEqual(result["pool_reproduced"], 6000)
 
@@ -569,3 +575,50 @@ class TARevisionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TATermEndTests(unittest.TestCase):
+    """TA v4, fix list I1: course and project dates fall at term ends."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.config = read_json(PROJECT / "configs/ta.json")
+        cls.rows = select_allocated(make_pool(cls.config), cls.config)
+
+    def test_term_end_moves_forward_to_may_august_or_december(self):
+        from ta_applicants.sampling import term_end
+        cases = {"2020-11": "2020-12", "2021-01": "2021-05", "2021-05": "2021-05", "2021-06": "2021-08", "2021-09": "2021-12", "2021-12": "2021-12"}
+        for month, expected in cases.items():
+            self.assertEqual(term_end(month), expected)
+
+    def test_all_course_and_project_dates_are_term_ends(self):
+        for row in self.rows:
+            facts = row["facts"]
+            self.assertTrue(facts["applicant_id"].startswith("TA-v4-"))
+            self.assertTrue(all(c["date"][5:] in {"05", "08", "12"} for c in facts["coursework"]))
+            self.assertTrue(all(p["date"][5:] in {"05", "08", "12"} for p in facts["projects"]))
+
+    def test_off_term_course_date_is_rejected(self):
+        from ta_applicants.sampling import validate_facts
+        facts = copy.deepcopy(self.rows[0]["facts"])
+        course = next(c for c in facts["coursework"] if c["date"][5:] == "12")
+        course["date"] = course["date"][:5] + "11"
+        for project in facts["projects"]:
+            if (project["course"], project["level"]) == (course["course"], course["level"]):
+                project["date"] = course["date"]
+        errors = validate_facts(facts, self.config)
+        self.assertTrue(any("May, August or December" in e for e in errors), errors)
+        self.assertEqual(validate_facts(self.rows[0]["facts"], self.config), [])
+
+    def test_v3_applicants_keep_everything_but_dates(self):
+        old = {json.loads(l)["facts"]["applicant_id"].replace("TA-v3-", "TA-v4-"): json.loads(l) for l in open(PROJECT / "data/ta/profiles.jsonl")}
+        def without_dates(facts):
+            facts = copy.deepcopy(facts)
+            facts.pop("applicant_id")
+            for item in facts["coursework"] + facts["projects"]:
+                item.pop("date")
+            return facts
+        self.assertEqual(set(old), {r["facts"]["applicant_id"] for r in self.rows})
+        for row in self.rows:
+            self.assertEqual(row["strength"], old[row["facts"]["applicant_id"]]["strength"])
+            self.assertEqual(without_dates(row["facts"]), without_dates(old[row["facts"]["applicant_id"]]["facts"]))

@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Programming Teaching Assistant",
+      "bullets": [
+        "Graded programming exercises on debugging and functions using a rubric provided by the course instructor.",
+        "Answered student questions about debugging and functions during office hours as an assigned teaching assistant activity."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Local Book Search Interface",
+      "bullets": [
+        "Implemented event handling and input validation for a local book search interface using JavaScript, HTML, and CSS.",
+        "Tested keyboard interaction and alternate input cases for the interface in an individual course project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Command-Line Text Utility",
+      "bullets": [
+        "Checked array bounds and error paths for a command-line text utility written in C.",
+        "Traced program behaviour using a debugger for the individual text utility project, which used C and Git."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Contact Index",
+      "bullets": [
+        "Documented operation costs and boundary cases for a contact index project using Python and Git.",
+        "Compared alternative data structures for the recorded contact index operations as part of an individual course project."
+      ]
+    }
+  ]
+}

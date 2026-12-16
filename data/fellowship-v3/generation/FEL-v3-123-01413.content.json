@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Environmental Time Series Course Project",
+      "bullets": [
+        "Aligned public temperature sensor time series and identified missing observations using Python and pandas in a supervised undergraduate team course project.",
+        "Plotted forecast residuals for the course project's analysis of forecasting from public environmental time series."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Small-Image Classification Under Input Changes",
+      "bullets": [
+        "Loaded public small-image datasets from texture image collections using Python as a student research assistant in supervised faculty research.",
+        "Summarized classification errors and applied simple input transformations for the investigation of small-image classification under input changes."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Rainfall Time Series Research Assistance",
+      "bullets": [
+        "Identified missing observations in public rainfall measurement series as a student research assistant in supervised faculty research.",
+        "Aligned public sensor time series using Python and pandas for forecasting from environmental measurements."
+      ]
+    }
+  ]
+}

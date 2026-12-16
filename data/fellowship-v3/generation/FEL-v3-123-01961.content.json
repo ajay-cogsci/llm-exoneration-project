@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Short Public Text Classification",
+      "bullets": [
+        "Cleaned public text records and implemented a bag-of-words classifier for short documents using Python, pandas and scikit-learn.",
+        "Compared classification errors across document lengths as part of a supervised individual undergraduate independent study."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Reproduced summary tables from raw public scientific inputs using Python and pandas in a supervised team course project.",
+        "Wrote data-schema checks for reproducible processing of public scientific tables as a contribution to the course team's work."
+      ]
+    }
+  ],
+  "research": []
+}

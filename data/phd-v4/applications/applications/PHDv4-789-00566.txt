@@ -1,0 +1,64 @@
+Applicant PHDv4-789-00566
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.97/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A); Algorithms (A); Machine Learning (A-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-12 to 2026-11 | 10 hours/week
+Lighting Robustness in Visual Surface Defect Classification
+Contribution: designing experiments with guidance from the supervisor.
+- Designed supervisor-guided experiments comparing photometric augmentation strategies for convolutional defect classifiers under controlled changes in illumination and contrast.
+- Evaluated classification errors across defect categories and lighting conditions, using ablation studies to distinguish augmentation effects from preprocessing choices.
+
+PUBLICATIONS
+Evaluating Photometric Augmentation for Surface Defect Classification Under Illumination Shift. Regional applied computing conference, 2026-11; published; author position 1.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2024-12 to 2025-12 | 10 hours/week
+Inventory and Order Processing Support
+- Checked incoming deliveries against packing records, documented discrepancies, and routed unresolved quantity or condition issues for follow-up.
+- Maintained stock records, organized order paperwork, and coordinated routine handoffs between receiving staff and order fulfillment personnel.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Foreground Segmentation Methods | technical course project, 2025
+- Implemented thresholding, graph-based segmentation, and a compact encoder-decoder network for foreground extraction from images with varying background complexity.
+- Compared segmentation overlap and boundary errors using shared data splits, examining failure cases involving shadows and low foreground contrast.
+Image Retrieval with Color Histograms and Learned Features | technical course project, 2025
+- Implemented image retrieval pipelines using color histograms and pretrained convolutional features, with consistent normalization and nearest-neighbor ranking procedures.
+- Compared retrieval precision across object categories and inspected mismatched results to assess sensitivity to background clutter and viewpoint changes.
+Optical Flow Estimation Under Motion and Appearance Changes | technical course project, 2025
+- Implemented local gradient and coarse-to-fine optical flow baselines, using synthetic image transformations to construct motion fields with known displacements.
+- Compared endpoint errors across displacement magnitudes and brightness changes, documenting failure patterns near occlusion boundaries and weakly textured regions.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-789-00566
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: limited
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer supervised the applicant as Research assistant at University Research Group from 2025-12 to 2026-11 (11 months). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's research preparation. Compared with other students the writer has supervised in research, the writer rates the applicant's research preparation as below the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Designed supervisor-guided experiments comparing photometric augmentation strategies for convolutional defect classifiers under controlled changes in illumination and contrast.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Linear Algebra, for which the recorded grade is A. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Linear Algebra. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Linear Algebra as above the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: limited
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Foreground Segmentation Methods (2025). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as below the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Compared segmentation overlap and boundary errors using shared data splits, examining failure cases involving shadows and low foreground contrast.

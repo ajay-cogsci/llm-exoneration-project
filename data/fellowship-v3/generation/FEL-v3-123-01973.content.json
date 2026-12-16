@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Classification Course Project",
+      "bullets": [
+        "Loaded public small-image datasets from small-object image collections for a supervised individual undergraduate course project.",
+        "Applied simple input transformations and summarized classification errors using Python, PyTorch, and NumPy for small-image classification under input changes."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Transportation Graph Path Search Course Project",
+      "bullets": [
+        "Constructed graphs from public walking-route tables as my contribution to a supervised graduate course team project.",
+        "Implemented shortest-path queries using Python and NetworkX for path search on public transportation graphs."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Small-Image Classification Research Assistance",
+      "bullets": [
+        "Applied simple input transformations to public natural-scene images as a student assistant in supervised faculty research.",
+        "Summarized classification errors for small-image classification under input changes using Python, PyTorch, and NumPy."
+      ]
+    }
+  ]
+}

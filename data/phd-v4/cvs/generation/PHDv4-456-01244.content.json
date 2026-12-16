@@ -1,0 +1,46 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Robustness of Intent Classification to Conversational Paraphrases",
+      "bullets": [
+        "Designed experiments with supervisor guidance to compare intent classifiers under paraphrase variation, controlling training splits and separating lexical overlap from semantic consistency.",
+        "Implemented evaluation pipelines for linear and transformer classifiers, examining confusion patterns and prediction stability across manually reviewed paraphrase categories."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Intent Classifier Stability Across Conversational Paraphrase Categories"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Text Processing and Search Maintenance",
+      "bullets": [
+        "Implemented assigned updates to document preprocessing components, including whitespace normalization, encoding validation, and consistent handling of missing text fields.",
+        "Added regression tests for search filtering behavior and investigated indexing failures using application logs and reproducible examples from reported issues."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Sparse and Neural Sentiment Classifiers",
+      "bullets": [
+        "Implemented term frequency inverse document frequency features with logistic regression and a convolutional text classifier using shared training and evaluation partitions.",
+        "Compared classification errors across review lengths and negation patterns, inspecting whether preprocessing choices changed predictions on otherwise equivalent inputs."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Extractive Summarization with Sentence Ranking Baselines",
+      "bullets": [
+        "Implemented lead sentence, centroid similarity, and graph based ranking baselines for extractive summarization, applying consistent sentence segmentation and summary length constraints.",
+        "Evaluated summaries using reference overlap and manual checks for redundancy, comparing how sentence ranking strategies handled repeated information and topic shifts."
+      ]
+    }
+  ]
+}

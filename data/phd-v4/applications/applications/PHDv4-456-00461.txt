@@ -1,0 +1,79 @@
+Applicant PHDv4-456-00461
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.83/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Robustness of Semantic Segmentation to Adverse Imaging Conditions
+Contribution: experiment design and analysis of results.
+- Designed controlled evaluations of segmentation models under blur, low illumination, and compression, separating corruption severity from scene composition.
+- Analyzed classwise overlap and boundary errors to distinguish failures affecting small objects from broader degradation across image regions.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Occlusion Sensitivity in Visual Object Detection
+Contribution: designing experiments and analyzing their results.
+- Designed experiments varying occluder placement and visibility while holding image preprocessing and detector evaluation settings consistent.
+- Analyzed localization errors and missed detections by object size and visible fraction, examining sensitivity to synthetic occlusion assumptions.
+Research assistant, University Research Group | 2024-06 to 2026-05 | 10 hours/week
+Illumination Shift in Surface Defect Classification
+Contribution: designed experiments and analyzed results.
+- Designed comparisons of image normalization and augmentation strategies for surface defect classification using acquisition-session splits to limit data leakage.
+- Analyzed confusion patterns and prediction calibration across lighting conditions, examining whether aggregate accuracy concealed failures on visually subtle defects.
+
+PUBLICATIONS
+Evaluating Calibration and Augmentation Under Illumination Shift in Surface Defect Classification. Peer-reviewed ML conference, 2026-05; published; author position 3.
+Comparing Image Normalization Strategies for Surface Defect Classification Across Lighting Conditions. Regional applied computing conference, 2025-02; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2023-09 to 2024-06 | 10 hours/week
+Image Ingestion and Validation Components
+- Implemented assigned image ingestion components in Python, including format validation, metadata extraction, and error handling for malformed inputs.
+- Added regression tests for preprocessing behavior and investigated reported failures by tracing image transformations through existing processing stages.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Image Retrieval Descriptors | technical course project, 2025
+- Implemented image retrieval baselines using color histograms and pretrained convolutional features, applying consistent resizing and descriptor normalization.
+- Compared ranked retrieval results under cropping and color changes, inspecting failure cases involving shared backgrounds and visually similar categories.
+Foreground Segmentation with Classical and Neural Baselines | technical course project, 2025
+- Implemented thresholding, clustering, and a compact convolutional segmentation baseline with shared input preprocessing and consistent training splits.
+- Compared region overlap and boundary quality, inspecting errors around thin structures, shadows, and foreground objects resembling their backgrounds.
+Optical Flow Estimation Under Motion and Brightness Changes | technical course project, 2025
+- Implemented local gradient and coarse-to-fine optical flow baselines, testing both on image pairs with controlled geometric transformations.
+- Compared endpoint errors and flow visualizations across displacement and brightness changes, documenting failures near occlusions and textureless regions.
+Transfer Learning Strategies for Limited-Data Image Classification | technical course project, 2025
+- Implemented frozen-feature and partial fine-tuning baselines in PyTorch, keeping augmentation, data partitions, and evaluation procedures consistent.
+- Compared validation performance and training behavior across labeled-data subsets, examining classwise errors and sensitivity to random initialization.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-456-00461
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: Yes
+The writer supervised the applicant as Research assistant at University Research Group from 2024-06 to 2026-05 (23 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation. As a specific example of the applicant's work, the writer cites this recorded activity: Designed comparisons of image normalization and augmentation strategies for surface defect classification using acquisition-session splits to limit data leakage.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Machine Learning, for which the recorded grade is A. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Machine Learning. Compared with other students the writer has taught in the same subject, the writer rates the applicant's academic preparation in Machine Learning as above the typical level.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Image Retrieval Descriptors (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work.

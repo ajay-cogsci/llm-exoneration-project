@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Probability Calibration Under Class Distribution Shift",
+      "bullets": [
+        "Designed experiments under supervisor guidance to compare logistic regression and neural network calibration under controlled changes in class prevalence.",
+        "Evaluated calibration curves, Brier scores, and log loss across resampled datasets, documenting how validation sampling affected probability estimates."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Validation and Maintenance of Tabular Data Processing",
+      "bullets": [
+        "Implemented Python validation checks for incoming tabular records, handling missing fields, inconsistent types, and duplicate entries within existing processing workflows.",
+        "Added regression tests for parsing edge cases and investigated processing failures using application logs and reproducible sample inputs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented ridge and lasso regression experiments using scikit-learn, comparing predictive error across datasets with correlated predictors and varying noise.",
+        "Used cross-validation to select regularization settings and examined coefficient stability across repeated training splits, keeping preprocessing within each validation fold."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Kernel Methods for Nonlinear Classification",
+      "bullets": [
+        "Implemented a comparative evaluation of linear and radial basis function support vector classifiers on synthetic datasets with nonlinear decision boundaries.",
+        "Compared validation performance and decision boundaries across kernel settings, examining sensitivity to feature scaling, class overlap, and training sample availability."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Mixture Models for Clustering with Overlapping Groups",
+      "bullets": [
+        "Implemented expectation-maximization for Gaussian mixture models in NumPy and compared fitted clusters with a scikit-learn k-means baseline.",
+        "Examined initialization sensitivity and covariance assumptions using synthetic datasets, comparing held-out likelihood for mixture models and label agreement across clustering methods."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+Applicant PHDv4-789-01149
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.69/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-08 to 2026-11 | 10 hours/week
+Texture Classification Under Illumination Variation
+Contribution: assigned implementation tasks.
+- Implemented assigned image normalization and gradient histogram extraction routines in NumPy for an existing texture classification pipeline.
+- Ran prescribed classifier comparisons across lighting conditions, inspected misclassified patches, and documented preprocessing inconsistencies for review by the research team.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+None reported.
+
+TECHNICAL PROJECTS
+Linear Baselines for Handwritten Digit Recognition | technical course project, 2025
+- Implemented logistic regression and nearest neighbor baselines in scikit-learn using normalized pixel features from handwritten digit images.
+- Compared validation predictions using confusion matrices and inspected ambiguous examples to characterize errors associated with similar digit shapes.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

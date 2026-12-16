@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Reproduced summary tables from raw public scientific inputs using Python and pandas within a supervised undergraduate capstone team project.",
+        "Assembled a scripted data-cleaning workflow and wrote data-schema checks for reproducible processing of public scientific tables."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Environmental Time Series Forecasting",
+      "bullets": [
+        "Aligned public environmental sensor time series using Python and pandas as part of a supervised undergraduate course team project.",
+        "Plotted forecast residuals for the team's analysis of forecasting from public environmental time series."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Scientific Table Processing Research Assistance",
+      "bullets": [
+        "Recorded software dependencies for reproducible processing of public scientific tables as a student assistant in supervised faculty research.",
+        "Assembled a scripted data-cleaning workflow and wrote data-schema checks using Python and pandas for public scientific tables."
+      ]
+    }
+  ]
+}

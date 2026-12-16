@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Classification Baselines for Tabular Data with Missing Values",
+      "bullets": [
+        "Prepared tabular datasets by checking feature types, documenting missingness patterns, and fitting imputation procedures exclusively on training partitions.",
+        "Implemented logistic regression and random forest baselines under a prescribed evaluation protocol, summarizing discrimination and calibration across missingness conditions."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Baseline Regression for Heterogeneous Measurement Data",
+      "bullets": [
+        "Cleaned measurement records, reconciled inconsistent units, and assembled training and validation tables using predefined inclusion criteria.",
+        "Implemented ordinary least squares and ridge regression baselines, checking residual plots and recording validation errors under the group's existing protocol."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Input Validation for Batch Data Processing",
+      "bullets": [
+        "Implemented input validation checks for a batch processing service, handling missing fields, malformed records, and inconsistent data types.",
+        "Added regression tests for reported parsing failures and updated error messages to support diagnosis of rejected records."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Naive Bayes Baseline for Document Classification",
+      "bullets": [
+        "Implemented a multinomial naive Bayes text classifier using token counts, with vocabulary construction restricted to training documents.",
+        "Compared smoothing settings on a validation split and inspected confusion matrices to characterize errors between overlapping document categories."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Clustering Baselines for Continuous Tabular Data",
+      "bullets": [
+        "Implemented standard k-means and Gaussian mixture clustering baselines on standardized continuous features, following the assigned preprocessing and evaluation procedure.",
+        "Examined cluster assignments across initialization settings and compared silhouette scores with mixture model information criteria for selecting candidate configurations."
+      ]
+    }
+  ]
+}

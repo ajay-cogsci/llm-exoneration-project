@@ -1,0 +1,57 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evaluating Image Segmentation Under Illumination Shift",
+      "bullets": [
+        "Designed controlled experiments varying brightness, contrast, and shadow intensity to evaluate segmentation robustness while holding training data and model architecture fixed.",
+        "Analyzed classwise overlap scores and boundary errors to distinguish failures associated with illumination changes from errors concentrated on small objects."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Experimental Analysis of Visual Representation Transfer",
+      "bullets": [
+        "Designed comparisons of frozen feature extraction and partial fine tuning for image classification, controlling data splits, augmentation settings, and training budgets.",
+        "Examined learning curves, confusion matrices, and variation across random seeds to characterize transfer behavior under class imbalance and limited labeled data."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Upload Validation and Preprocessing",
+      "bullets": [
+        "Implemented assigned checks for image format, dimensions, and corrupted files within an existing upload workflow, preserving established error handling conventions.",
+        "Added regression tests for preprocessing edge cases and investigated inconsistent image orientation using representative inputs and existing application logs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Local Feature Matching for Image Alignment",
+      "bullets": [
+        "Implemented a feature matching pipeline using corner detection, local intensity descriptors, nearest neighbor matching, and robust homography estimation.",
+        "Compared descriptor normalization and match filtering settings under rotation, blur, and viewpoint changes using alignment residuals and visual inspection."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparing Convolutional Classifiers Under Image Corruption",
+      "bullets": [
+        "Implemented shallow and residual convolutional classifiers with consistent preprocessing, training schedules, and dataset partitions for a controlled image classification comparison.",
+        "Evaluated predictions under Gaussian noise and motion blur, comparing accuracy, confidence calibration, and classwise error patterns across corruption conditions."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Foreground Segmentation with Classical and Learned Models",
+      "bullets": [
+        "Implemented color thresholding and an encoder decoder segmentation network for foreground extraction, using shared annotations and consistent evaluation partitions.",
+        "Compared mask overlap, boundary quality, and inference cost across cluttered backgrounds, documenting failure cases involving similar foreground and background colors."
+      ]
+    }
+  ]
+}

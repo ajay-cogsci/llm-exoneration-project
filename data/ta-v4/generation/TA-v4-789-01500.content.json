@@ -1,0 +1,29 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Represented course prerequisite connections using adjacency lists in Python for an individual course project.",
+        "Tested connected, disconnected and cyclic examples for the course prerequisite graph project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Binary File Reader",
+      "bullets": [
+        "Checked array bounds and error paths in a binary file reader written in C.",
+        "Documented the program structure and test cases for the individual binary file reader course project."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Truth-Table Explorer",
+      "bullets": [
+        "Translated discrete mathematical definitions into Python functions for a truth-table explorer course project.",
+        "Constructed examples and counterexamples for the represented rules, and tested the implementation against hand-worked cases."
+      ]
+    }
+  ]
+}

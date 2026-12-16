@@ -1,0 +1,70 @@
+Applicant PHDv4-456-00142
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.98/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Object Detection Under Partial Occlusion
+Contribution: designed experiments and analyzed results.
+- Designed controlled experiments varying occlusion placement and object visibility to assess detection failures across existing convolutional and transformer models.
+- Analyzed localization errors and missed detections by object size, distinguishing sensitivity to foreground obstruction from sensitivity to background clutter.
+Research assistant, University Research Group | 2024-06 to 2026-08 | 10 hours/week
+Robustness and Calibration of Semantic Segmentation Under Visual Domain Shift
+Contribution: designing experiments and analyzing their results.
+- Designed experiments comparing augmentation strategies for semantic segmentation under lighting and weather shifts, controlling training data and backbone architecture.
+- Analyzed classwise segmentation errors and confidence calibration, examining whether temperature scaling transferred across clean images and shifted evaluation conditions.
+
+PUBLICATIONS
+Confidence Calibration of Semantic Segmentation Across Lighting and Weather Shifts. Peer-reviewed ML conference, 2026-02; published; author position 2.
+Comparing Augmentation Strategies for Semantic Segmentation Under Visual Domain Shift. Peer-reviewed ML conference, 2025-10; published; author position 2.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2023-12 to 2024-06 | 10 hours/week
+Inventory and Order Processing Support
+- Checked incoming deliveries against packing slips, recorded inventory discrepancies, and routed damaged or missing items for follow-up.
+- Prepared order paperwork, organized stockroom materials, and coordinated routine pickup arrangements using established scheduling and recordkeeping procedures.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Image Classification Models | technical course project, 2025
+- Implemented convolutional image classifiers and a pretrained feature baseline, using consistent data splits and preprocessing for comparative evaluation.
+- Compared classification errors across visually similar categories and examined how augmentation choices affected performance on held-out images.
+Feature Matching for Planar Image Alignment | technical course project, 2025
+- Implemented image alignment using local feature descriptors, nearest-neighbor matching, and robust homography estimation on overlapping image pairs.
+- Compared descriptor matching rules under viewpoint and illumination changes, inspecting reprojection errors and failure cases involving repetitive textures.
+Classical and Learned Image Denoising | technical course project, 2025
+- Implemented a convolutional denoising baseline and classical filtering methods, generating matched noisy inputs for controlled comparisons against clean reference images.
+- Evaluated reconstruction quality across noise conditions and inspected edge preservation, texture smoothing, and artifacts using image quality metrics.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-456-00142
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2024-06 to 2026-08 (26 months). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Algorithms, for which the recorded grade is A-. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Algorithms.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: limited
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Image Classification Models (2025). The writer offers qualified support for PhD study, with a limited endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as below the typical level.

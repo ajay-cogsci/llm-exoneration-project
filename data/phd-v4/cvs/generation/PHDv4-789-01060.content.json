@@ -1,0 +1,54 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Semantic Segmentation Under Image Blur",
+      "bullets": [
+        "Designed experiments with supervisor guidance to compare segmentation models under synthetic motion blur and defocus, controlling preprocessing and evaluation splits.",
+        "Evaluated boundary accuracy and classwise overlap, inspecting prediction errors to distinguish object boundary degradation from failures on small objects."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Class Imbalance in Visual Surface Defect Classification",
+      "bullets": [
+        "Designed experiments with supervisor guidance comparing class weighting, balanced sampling, and focal loss for convolutional classifiers trained on surface defect images.",
+        "Compared per-class recall and precision across controlled training runs, examining how imbalance treatments affected rare defect recognition and false positive patterns."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Comparing Imbalance Treatments for Rare Surface Defect Recognition"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Ingestion and Validation Utilities",
+      "bullets": [
+        "Implemented image validation routines for an existing ingestion workflow, checking file readability, channel consistency, and supported formats before downstream processing.",
+        "Added regression tests for malformed inputs and corrected preprocessing defects identified through issue reports, documenting expected behavior for maintenance."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Image Retrieval with Color and Convolutional Features",
+      "bullets": [
+        "Implemented color histogram and pretrained convolutional feature baselines for image retrieval, using consistent normalization and distance calculations across comparisons.",
+        "Compared retrieval rankings on shared query images, inspecting sensitivity to background clutter, viewpoint changes, and visually similar objects."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Comparative Evaluation of Classical Edge Detectors",
+      "bullets": [
+        "Implemented gradient-based and Canny edge detection pipelines, varying smoothing and threshold settings while holding image inputs and evaluation procedures constant.",
+        "Compared edge continuity and noise sensitivity against reference boundaries, documenting failure cases involving textured backgrounds and low contrast transitions."
+      ]
+    }
+  ]
+}

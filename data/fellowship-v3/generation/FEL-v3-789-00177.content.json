@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Capstone Static Checks for Programming Exercises",
+      "bullets": [
+        "Parsed small public example programs as an assigned contribution to a supervised undergraduate capstone team project on static checks.",
+        "Implemented abstract syntax tree traversal in Python for static checks on small programming exercises within the capstone project."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Code Pattern Checks and Syntax Traversal",
+      "bullets": [
+        "Wrote checks for selected code patterns in small programming exercises as part of supervised faculty research.",
+        "Implemented abstract syntax tree traversal and documented false-positive cases while assisting with research on static checks."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Example Parsing and False-Positive Documentation",
+      "bullets": [
+        "Parsed small public example programs as an assigned contribution to supervised faculty research on static checks.",
+        "Documented false-positive cases encountered in static checks for small programming exercises as part of supervised research assistance."
+      ]
+    }
+  ]
+}

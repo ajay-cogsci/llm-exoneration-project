@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Undergraduate Capstone: Reproducible Table Processing",
+      "bullets": [
+        "As part of a supervised undergraduate capstone team, assembled a scripted Python and pandas workflow for cleaning public scientific tables.",
+        "Wrote data-schema checks and reproduced summary tables from raw inputs for the team's reproducible processing workflow."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Graduate Course Project: Reproducible Table Processing",
+      "bullets": [
+        "Reproduced summary tables from raw public scientific inputs using Python and pandas as part of a supervised graduate course team project.",
+        "Wrote data-schema checks for the course project's workflow for reproducible processing of public scientific tables."
+      ]
+    }
+  ],
+  "research": []
+}

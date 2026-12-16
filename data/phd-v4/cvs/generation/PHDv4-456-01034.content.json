@@ -1,0 +1,33 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Calibration Evaluation for Binary Classification",
+      "bullets": [
+        "Implemented assigned routines for computing Brier scores and reliability diagrams from classifier predictions using NumPy.",
+        "Checked evaluation outputs against hand calculated examples and documented how empty probability bins were handled in calibration summaries."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory and Order Administration",
+      "bullets": [
+        "Updated inventory records from delivery paperwork, checked received items against packing lists, and flagged discrepancies for supervisor review.",
+        "Organized order documents, maintained filing records, and coordinated routine status updates with staff handling incoming deliveries."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Logistic Regression Baseline for Customer Churn Classification",
+      "bullets": [
+        "Implemented a scikit-learn logistic regression baseline using standardized numerical features and one hot encoded categorical variables from a tabular churn dataset.",
+        "Evaluated held out predictions with precision, recall, and a confusion matrix, checking that preprocessing was fitted only on training data."
+      ]
+    }
+  ]
+}

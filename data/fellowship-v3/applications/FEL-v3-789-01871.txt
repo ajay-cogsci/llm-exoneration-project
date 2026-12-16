@@ -1,0 +1,87 @@
+Applicant FEL-v3-789-01871
+
+EDUCATION
+BS in Software Engineering, Fictional University A | 2018-09 to 2023-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-08 to 2030-08 (enrolled; expected completion)
+Undergraduate GPA: 3.40/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B+ | undergraduate, 2019-12
+Algorithms: B+ | undergraduate, 2020-05
+Linear Algebra: A- | undergraduate, 2019-12
+Probability and Statistics: B | undergraduate, 2020-05
+Scientific Computing: B | undergraduate, 2021-05
+Programming Languages: B | undergraduate, 2021-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Applied Machine Learning: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, abstract syntax trees, pandas, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2023-02 to 2023-05 | 3 months; 8 hours/week
+Reproducible Scientific Table Processing
+Inputs: public bibliographic analysis workflows.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, pandas, Git
+- Wrote data-schema checks for public scientific tables using Python and pandas in a supervised undergraduate course project.
+- Recorded software dependencies and assembled a scripted data-cleaning workflow for reproducible processing of public scientific tables.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+Graduate course project, Fictional University B | 2025-10 to 2025-12 | 2 months; 6 hours/week
+Static Checks for Programming Exercises
+Inputs: public numeric-computation example programs.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, abstract syntax trees, Git
+- Parsed small public example programs using Python and implemented abstract syntax-tree traversal in a supervised graduate course project.
+- Documented false-positive cases arising from static checks for small programming exercises within the course project.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2021-11 to 2022-11 | 12 months; 10 hours/week
+Environmental Time Series Forecasting
+Inputs: public river-level measurement series.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, pandas, scikit-learn
+- Aligned public sensor time series using pandas as a student research assistant contributing to supervised faculty research.
+- Implemented a seasonal baseline using Python for forecasting from public environmental time series under faculty supervision.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+forecasting from public environmental time series | 2022-11 | Coauthored preprint; not peer reviewed; source: Environmental Time Series Forecasting (2021-11 to 2022-11).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Environmental Time Series Forecasting': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Research supervisor on 'Environmental Time Series Forecasting': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Research supervisor on 'Environmental Time Series Forecasting': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Applied machine learning
+Topic: forecasting from public environmental time series
+Question: How does variation in seasonal pattern strength affect imputation and short-horizon forecasting on public temperature sensor series?
+Rationale: A low average forecast error may hide failure during extended outages; comparing missingness patterns can clarify when imputation ceases to be useful.
+Contribution: Report how imputation and the seasonal reference differ in average forecast error over the selected period, with examples near missing observations.
+Method: Apply simple imputation to one chronological split, vary seasonal pattern strength, and compare forecast errors with a seasonal-naive reference. Fill missing historical inputs using past observations only, then forecast one step ahead with lagged-input ridge regression fitted only on earlier observations.
+Comparison: Compare the resulting ridge forecasts with seasonal-naive forecasts on the same test dates.
+Evaluation: Summarize mean absolute error over the selected test period and inspect example forecasts near missing observations.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: The chosen period may underrepresent extended outages and seasonal changes that would alter the preferred method.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Community learners seeking to interpret public data visualizations
+Goal: Help participants recognize uncertainty and misleading comparisons in public data displays. The learning task is reproducing an example.
+Activity: Prepare a guided session using public datasets and contrasting examples of data visualizations.
+Delivery: Post the materials through a community education programme so interested learners can work through them at their own pace.
+Access: Publish the materials online with short instructions so learners can decide when and how to use them.
+Assessment: Record how often the materials are opened and invite optional comments about reproducing an example to decide which ones to share more widely.

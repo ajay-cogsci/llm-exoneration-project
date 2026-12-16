@@ -1,0 +1,24 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Texture Classification Under Illumination Variation",
+      "bullets": [
+        "Implemented assigned image normalization and gradient histogram extraction routines in NumPy for an existing texture classification pipeline.",
+        "Ran prescribed classifier comparisons across lighting conditions, inspected misclassified patches, and documented preprocessing inconsistencies for review by the research team."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Linear Baselines for Handwritten Digit Recognition",
+      "bullets": [
+        "Implemented logistic regression and nearest neighbor baselines in scikit-learn using normalized pixel features from handwritten digit images.",
+        "Compared validation predictions using confusion matrices and inspected ambiguous examples to characterize errors associated with similar digit shapes."
+      ]
+    }
+  ]
+}

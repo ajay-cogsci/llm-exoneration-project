@@ -1,0 +1,76 @@
+Applicant FEL-v3-456-01821
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.97/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A- | undergraduate, 2022-12
+Algorithms: A | undergraduate, 2023-05
+Linear Algebra: A | undergraduate, 2022-12
+Probability and Statistics: A- | undergraduate, 2023-05
+Graduate Research Methods: C+ | graduate, 2025-12
+Advanced Algorithms: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+NetworkX, Python
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2025-03 to 2025-05 | 2 months; 6 hours/week
+Regional Rail Graph Course Project
+Inputs: public regional rail networks.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, NetworkX
+- Constructed graphs from public regional rail route tables using Python and NetworkX for a supervised individual undergraduate course project on path search.
+- Tested disconnected graph cases as part of the course project's path-search work on public transportation graphs.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2024-05 to 2025-05 | 12 months; 10 hours/week
+Urban Bus Path Search Research Assistance
+Inputs: public urban bus networks.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, NetworkX
+- Constructed graphs from public urban bus route tables using Python and NetworkX as a student research assistant in supervised faculty research.
+- Implemented shortest-path queries and tested disconnected graph cases for the supervised study of path search on public transportation graphs.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+path search on public transportation graphs | 2025-05 | Presented at a fictional university student research symposium; source: Urban Bus Path Search Research Assistance (2024-05 to 2025-05).
+
+AWARDS
+Departmental undergraduate academic commendation | 2025-05
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Urban Bus Path Search Research Assistance': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Research supervisor on 'Urban Bus Path Search Research Assistance': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Research supervisor on 'Urban Bus Path Search Research Assistance': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Algorithms
+Topic: path search on public transportation graphs
+Question: How does variation in query repetition affect the query latency of preprocessed shortest-path queries on public regional rail networks?
+Rationale: Graph preprocessing can reduce query time but becomes expensive when routes change, so query speed alone does not describe the useful operating range.
+Contribution: Compare query latency and illustrative path-cost agreement under the selected settings on the chosen network.
+Method: Implement a preprocessing strategy on one network, vary query repetition, and compare query execution time with unmodified Dijkstra search.
+Comparison: Compare against a simple baseline method on the same selected inputs, with the available implementation settings held fixed during the comparison.
+Evaluation: Report average query latency and several checked path costs from the selected network and query set.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: A single query set can favor the selected preprocessing strategy and gives limited evidence about update-heavy uses.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2024-04 | 4 hours | adapted introductory programming exercises. Prepared a single activity resource and shared it with the organizing group.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Students beginning programming
+Goal: Help beginning learners interpret and modify a small data-analysis example. The learning task is reproducing an example.
+Activity: Develop a short hands-on programming workshop with worked examples and reusable exercises.
+Delivery: Ask a campus learning centre to host a guided pilot activity, then use participant questions to prepare a revised version.
+Access: Charge no participation fee and supply worked examples that suit learners with ordinary laptops or printed handouts.
+Assessment: Record completion and participant questions about reproducing an example, and use the comments to revise the examples and instructions after the pilot.

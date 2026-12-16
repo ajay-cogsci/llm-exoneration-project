@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Baseline Classification of Customer Support Requests",
+      "bullets": [
+        "Prepared labeled support messages by removing duplicate records, normalizing formatting, and applying established category mappings before dataset partitioning.",
+        "Implemented TF-IDF and logistic regression baselines using prescribed settings, comparing classification errors across request categories and message lengths."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Sentence-Level Sentiment Classification in Product Reviews",
+      "bullets": [
+        "Prepared review sentences for sentiment classification by checking label consistency, filtering empty text, and assembling predefined training and evaluation splits.",
+        "Implemented bag-of-words naive Bayes and linear classifier baselines, documenting confusion patterns involving negation, mixed sentiment, and short review fragments."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Order Documentation and Dispatch Coordination",
+      "bullets": [
+        "Checked incoming order forms for missing information, maintained filing records, and routed discrepancies to the appropriate staff for clarification.",
+        "Coordinated routine dispatch paperwork, tracked outstanding delivery confirmations, and communicated schedule changes to warehouse staff and customer service personnel."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "TF-IDF Retrieval for Frequently Asked Questions",
+      "bullets": [
+        "Implemented a baseline question retrieval pipeline using TF-IDF representations and cosine similarity to rank candidate answers from a fixed collection.",
+        "Reviewed retrieved results for paraphrased queries and ambiguous wording, documenting failures associated with vocabulary mismatch and shared but irrelevant terms."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Extractive Summarization with Sentence Frequency Scoring",
+      "bullets": [
+        "Implemented a frequency-based summarization baseline that scored sentences using normalized word counts and selected excerpts within a specified length limit.",
+        "Compared selected excerpts with reference summaries, inspecting repeated content and missing context while testing stopword filtering and sentence length normalization."
+      ]
+    }
+  ]
+}

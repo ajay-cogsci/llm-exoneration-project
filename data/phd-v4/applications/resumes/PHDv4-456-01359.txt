@@ -1,0 +1,34 @@
+Applicant PHDv4-456-01359
+
+EDUCATION
+BS in Computer Science, University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.18/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B); Probability and Statistics (B); Algorithms (B+); Machine Learning (B)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-08 to 2026-11 | 10 hours/week
+Calibration Evaluation for Probabilistic Classifiers
+Contribution: implementation work on assigned components.
+- Implemented assigned evaluation components for logistic regression and random forest classifiers, computing reliability curves and Brier scores under specified validation protocols.
+- Checked preprocessing consistency across training and validation splits, and summarized calibration patterns for group review using prescribed experiment configurations.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2025-08 to 2026-08 | 10 hours/week
+Inventory and Order Coordination
+- Maintained inventory records, checked incoming deliveries against packing lists, and flagged discrepancies for follow-up by the operations team.
+- Prepared routine order paperwork, organized storage areas, and coordinated collection schedules with staff to support daily fulfillment activities.
+
+TECHNICAL PROJECTS
+Regularized Logistic Regression for Tabular Classification | technical course project, 2025
+- Implemented a baseline classification workflow using scikit-learn, combining missing-value imputation, feature standardization, and regularized logistic regression for tabular data.
+- Compared validation performance across regularization settings using stratified cross-validation, and inspected confusion matrices to characterize errors relative to a majority-class baseline.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

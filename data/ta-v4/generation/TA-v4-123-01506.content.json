@@ -1,0 +1,30 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Helped peers trace short programs step by step, covering loops and functions.",
+        "Explained worked examples involving loops and functions under a course instructor's supervision."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Study-Session Scheduler",
+      "bullets": [
+        "Tested representative inputs for a Python study-session scheduler and recorded the expected outputs.",
+        "Documented how records are added, searched, and updated; added input checks and handled invalid entries."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Truth-Table Explorer",
+      "bullets": [
+        "Contributed to a team truth-table explorer by translating discrete mathematical definitions into Python functions.",
+        "Tested the truth-table explorer implementation against hand-worked cases as part of the team course project."
+      ]
+    }
+  ]
+}

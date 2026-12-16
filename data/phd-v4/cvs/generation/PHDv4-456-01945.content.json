@@ -1,0 +1,70 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Occlusion Sensitivity in Visual Object Detection",
+      "bullets": [
+        "Designed controlled evaluations of object detectors under synthetic occlusion, varying mask placement and object visibility while maintaining consistent test annotations.",
+        "Analyzed detection errors by object size and occlusion pattern, separating localization failures from classification errors through matched prediction comparisons."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Augmentation and Calibration Under Visual Domain Shift",
+      "bullets": [
+        "Designed experiments comparing augmentation strategies for image classification under appearance shifts, controlling training schedules and separating validation data from shifted test sets.",
+        "Analyzed calibration and classification errors across corruption types, using reliability diagrams and confidence distributions to examine changes in predictive uncertainty."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Evaluating Augmentation Effects on Image Classifier Calibration Under Appearance Shift"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Image Ingestion and Validation Services",
+      "bullets": [
+        "Implemented image upload validation and preprocessing components, handling unsupported formats, malformed metadata, and inconsistent image dimensions within existing service interfaces.",
+        "Maintained automated tests for ingestion workflows and investigated processing failures through application logs, coordinating fixes with downstream service owners."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Image Classification with Convolutional Networks",
+      "bullets": [
+        "Implemented convolutional classification baselines with alternative pooling and normalization configurations, using shared data partitions and preprocessing for controlled comparisons.",
+        "Compared validation behavior and classwise errors across configurations, examining confusion matrices and learning curves to characterize overfitting and convergence."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Local Feature Matching for Image Alignment",
+      "bullets": [
+        "Implemented image alignment using local feature descriptors, nearest neighbor matching, and robust homography estimation on image pairs with overlapping views.",
+        "Compared descriptor choices and match filtering rules using reprojection errors and visual alignment checks under viewpoint changes and repetitive textures."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Loss Function Comparisons for Semantic Segmentation",
+      "bullets": [
+        "Implemented an encoder decoder segmentation baseline with cross entropy and overlap based losses, preserving identical training splits and augmentation settings.",
+        "Compared segmentation outputs using classwise overlap measures and boundary inspections, examining errors around small regions and visually ambiguous object edges."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Classical and Learned Image Denoising",
+      "bullets": [
+        "Implemented Gaussian filtering, bilateral filtering, and a convolutional denoising baseline for images corrupted by controlled additive noise during evaluation.",
+        "Compared reconstruction quality and edge preservation across noise conditions, inspecting residual images to distinguish smoothing artifacts from remaining image noise."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+Applicant PHDv4-456-00886
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.39/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B-); Probability and Statistics (C+); Algorithms (B); Machine Learning (B-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2026-08 to 2026-11 | 10 hours/week
+Preprocessing and Evaluation Components for Support Request Classification
+Contribution: implementation work on assigned components.
+- Implemented assigned text normalization and label mapping components for a support request classification pipeline using predefined preprocessing rules.
+- Ran specified classifier evaluations and inspected misclassified requests, documenting ambiguous labels and preprocessing issues for review by the research team.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Operations assistant, Company A | 2022-11 to 2025-09 | 40 hours/week
+Order Processing and Inventory Coordination
+- Checked incoming order forms for missing information, maintained filing records, and routed completed paperwork to the appropriate departments.
+- Reconciled inventory logs with delivery receipts, followed up on shipment discrepancies, and coordinated routine supply requests with warehouse staff.
+
+TECHNICAL PROJECTS
+TF-IDF Baseline for Review Sentiment Classification | technical course project, 2025
+- Implemented a sentiment classification baseline using TF-IDF features and logistic regression in scikit-learn, following the course specification.
+- Evaluated predictions on a held-out split using precision, recall, and a confusion matrix, then inspected errors involving negation and mixed sentiment.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

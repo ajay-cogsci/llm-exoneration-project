@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Test Coverage Independent Study",
+      "bullets": [
+        "Measured branch coverage for small open-source libraries during a supervised undergraduate independent study.",
+        "Reproduced reported software defects and wrote unit tests for utility functions using Python and pytest."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Environmental Time-Series Forecasting",
+      "bullets": [
+        "Aligned public rainfall sensor time series and identified missing observations using Python and pandas as a supervised student research assistant.",
+        "Implemented a seasonal baseline for forecasting from public environmental time series as part of assigned research tasks."
+      ]
+    }
+  ]
+}

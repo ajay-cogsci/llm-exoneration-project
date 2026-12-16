@@ -1,0 +1,46 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Introductory Programming Lab Assistance",
+      "bullets": [
+        "Assisted introductory programming lab sessions covering functions and loops, and helped organise assignment materials and submission records.",
+        "Graded programming exercises using an instructor-provided rubric as part of assigned introductory programming support duties."
+      ]
+    },
+    {
+      "id": "teaching-2",
+      "title": "Individual Programming Tutoring",
+      "bullets": [
+        "Prepared practice questions for individual tutoring sessions covering debugging, variables, and conditionals in programming.",
+        "Asked learners to explain the steps in their solutions during individual programming tutoring sessions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Implemented graph traversal and a route or ordering routine for a course prerequisite graph using Java and Git.",
+        "Explained algorithm choices and computational complexity for the routines in the course prerequisite graph project."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Course Enrolment Database",
+      "bullets": [
+        "Designed related tables and key constraints for course enrolment records using SQL and SQLite.",
+        "Wrote SQL queries joining and aggregating sample course enrolment records within the SQLite course project."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Task Queue Data Structures",
+      "bullets": [
+        "Compared alternative data structures for task queue operations and implemented linked structures and traversal operations in Java.",
+        "Wrote tests for insertion, lookup, and deletion in the task queue project, using Java and Git."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+Applicant FEL-v3-123-01416
+
+EDUCATION
+BS in Software Engineering, Fictional University A | 2021-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-09 to 2027-09 (enrolled; expected completion)
+Undergraduate GPA: 3.69/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A | undergraduate, 2022-12
+Algorithms: A | undergraduate, 2023-05
+Linear Algebra: A- | undergraduate, 2022-12
+Probability and Statistics: B | undergraduate, 2023-05
+Software Engineering: A | undergraduate, 2023-05
+Introduction to Machine Learning: A- | undergraduate, 2023-05
+Graduate Research Methods: A- | graduate, 2025-12
+Advanced Software Engineering: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, NumPy, PyTorch, Python, pytest
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2025-01 to 2025-05 | 4 months; 8 hours/week
+Library Test Coverage
+Inputs: public data-cleaning libraries.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, pytest, Git
+- Measured branch coverage for small open-source data-cleaning libraries as part of a supervised undergraduate independent study.
+- Wrote unit tests for utility functions in the libraries using Python and pytest.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-09 to 2025-12 | 3 months; 12 hours/week
+Small-Image Classification Under Input Changes
+Inputs: public natural-scene image collections.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, PyTorch, NumPy
+- Trained a compact image classifier using Python and PyTorch on public natural-scene image collections as a supervised student research assistant.
+- Applied simple input transformations to public natural-scene images for research on small-image classification under input changes.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+Departmental undergraduate academic commendation | 2025-05
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Library Test Coverage': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Project supervisor on 'Library Test Coverage': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Project supervisor on 'Library Test Coverage': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Software engineering
+Topic: test coverage for small open-source libraries
+Question: How does variation in defect type affect fault detection by coverage-guided test selection on public data-cleaning libraries?
+Rationale: Coverage can increase without detecting additional faults, so a useful selection strategy must preserve defect detection while reducing execution cost.
+Contribution: Report how test selection changes recorded-defect detection and execution time in the selected library versions, using those cases to illustrate the tradeoff.
+Method: Select a small pair of library versions, vary defect type, and compare coverage-guided test subsets with the full suite using the recorded defect cases.
+Comparison: Compare against a simple baseline method on the same selected inputs, with the available implementation settings held fixed during the comparison.
+Evaluation: Report the number of detected recorded defects and the test-suite execution time for each chosen setting.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: The selected library and its recorded defects provide a narrow basis for claims about the usefulness of coverage-guided selection.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Community learners seeking to interpret public data visualizations
+Goal: Help participants recognize uncertainty and misleading comparisons in public data displays. The learning task is interpreting an example.
+Activity: Prepare a guided session using public datasets and contrasting examples of data visualizations.
+Delivery: Post the materials through a community education programme so interested learners can work through them at their own pace.
+Access: Publish the materials online with short instructions so learners can decide when and how to use them.
+Assessment: Record how often the materials are opened and invite optional comments about interpreting an example to decide which ones to share more widely.

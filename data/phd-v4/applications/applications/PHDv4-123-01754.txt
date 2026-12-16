@@ -1,0 +1,64 @@
+Applicant PHDv4-123-01754
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 2.87/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (B-); Probability and Statistics (C+); Algorithms (B); Machine Learning (B-)
+
+RESEARCH INTERESTS
+natural language processing
+
+RESEARCH EXPERIENCE
+Research assistant, University Research Group | 2025-08 to 2026-11 | 10 hours/week
+Robustness of Intent Classification to Conversational Rephrasing
+Contribution: experiment design under supervisor guidance.
+- Designed supervised experiments under supervisor guidance to compare intent classifiers on original utterances and meaning-preserving conversational rephrasings.
+- Evaluated lexical and neural baselines using matched data splits, examining prediction changes across paraphrase types and ambiguous intent boundaries.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2024-11 to 2025-08 | 10 hours/week
+Support Ticket Import Validation
+- Implemented assigned validation checks for incoming support ticket records, handling missing fields, duplicate identifiers, and inconsistent text encodings.
+- Added regression tests for import failures and updated error messages to help operations staff identify records requiring correction.
+
+TECHNICAL PROJECTS
+Comparative Evaluation of Sentiment Classifiers | technical course project, 2025
+- Implemented sentiment classification pipelines using term-frequency features with logistic regression and a recurrent neural baseline for short product reviews.
+- Compared macro-averaged classification scores on shared splits and inspected errors involving negation, mixed sentiment, and infrequent vocabulary.
+Extractive Summarization of News Articles | technical course project, 2025
+- Implemented lead-sentence, word-frequency, and graph-based sentence ranking baselines for extractive summarization, applying consistent tokenization and summary length limits.
+- Compared summaries using reference overlap measures and manual checks for redundancy, missing context, and coverage of central events.
+Lexical Retrieval for Frequently Asked Questions | technical course project, 2025
+- Implemented TF-IDF cosine similarity and BM twenty-five retrieval baselines to rank frequently asked questions against paraphrased user queries.
+- Compared ranking metrics with shared relevance labels and examined retrieval failures associated with vocabulary mismatch, abbreviations, and underspecified queries.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-123-01754
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: moderate
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2025-08 to 2026-11 (15 months). The writer supports PhD study, with a positive endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: limited
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Probability and Statistics, for which the recorded grade is C+. The writer offers qualified support for PhD study, with a limited endorsement of the applicant's academic preparation in Probability and Statistics.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: moderate
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: No
+The writer was the course instructor for the applicant's recorded technical course project, Comparative Evaluation of Sentiment Classifiers (2025). The writer supports PhD study, with a positive endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as at the typical level.

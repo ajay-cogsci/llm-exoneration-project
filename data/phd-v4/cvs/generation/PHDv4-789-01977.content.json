@@ -1,0 +1,38 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Visual Baselines for Pavement Surface Classification",
+      "bullets": [
+        "Prepared pavement image collections by checking surface labels, removing duplicate photographs, and organizing training and evaluation splits by collection location.",
+        "Implemented assigned baselines using grayscale intensity histograms and linear support vector machines; inspected confusion matrices and misclassified images under varying illumination."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Pavement Surface Classification with Intensity Histogram Baselines: Data Preparation and Illumination Sensitivity"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Inventory Records and Order Processing",
+      "bullets": [
+        "Checked incoming delivery paperwork against purchase orders, recorded discrepancies, and routed incomplete records to the appropriate staff for follow-up.",
+        "Maintained inventory logs, organized order documents, and coordinated routine stock checks with colleagues during scheduled operations shifts."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Leaf Silhouette Classification with Shape Descriptors",
+      "bullets": [
+        "Implemented a nearest neighbor baseline for leaf image classification using silhouette area, perimeter, and bounding box proportions as input features.",
+        "Applied consistent foreground thresholding and feature normalization, then examined classification errors associated with overlapping leaves and incomplete silhouettes."
+      ]
+    }
+  ]
+}

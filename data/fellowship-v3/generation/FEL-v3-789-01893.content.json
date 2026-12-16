@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Library Testing Course Project",
+      "bullets": [
+        "Reproduced reported defects in small open-source data-cleaning libraries as part of a supervised undergraduate team course project.",
+        "Wrote Python unit tests for utility functions using pytest and documented test failures and fixes."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Public Text Classification Assistance",
+      "bullets": [
+        "Cleaned public product-review text records using Python and pandas as a student assistant in supervised faculty research.",
+        "Documented training and test splits for the classification of short public text documents."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Public Data Query Research Assistance",
+      "bullets": [
+        "Loaded public environmental measurement tables into a relational database using SQLite and SQL during supervised faculty research.",
+        "Documented query plans as a student research assistant working on query performance for public tabular data."
+      ]
+    }
+  ]
+}

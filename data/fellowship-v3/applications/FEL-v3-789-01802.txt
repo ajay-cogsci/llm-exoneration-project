@@ -1,0 +1,76 @@
+Applicant FEL-v3-789-01802
+
+EDUCATION
+BS in Software Engineering, Fictional University A | 2019-09 to 2024-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.16/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: A- | undergraduate, 2020-12
+Algorithms: A- | undergraduate, 2021-05
+Linear Algebra: B | undergraduate, 2020-12
+Probability and Statistics: B+ | undergraduate, 2021-05
+Graduate Research Methods: A | graduate, 2025-12
+Advanced Algorithms: A- | graduate, 2025-12
+
+TECHNICAL SKILLS
+NetworkX, Python
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate course project, Fictional University A | 2024-01 to 2024-05 | 4 months; 4 hours/week
+Transit Graph Course Project
+Inputs: public multimodal transit networks.
+Scope: Supervised team project with 4 students; listed tasks are the applicant's contribution.
+Tools: Python, NetworkX
+- Constructed graphs from public multimodal transit route tables using Python and NetworkX as part of a supervised undergraduate team course project.
+- Tested disconnected graph cases for path search on public transportation graphs within the assigned course project contribution.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2023-04 to 2024-01 | 9 months; 12 hours/week
+Regional Rail Path Search
+Inputs: public regional rail networks.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, NetworkX
+- Implemented shortest-path queries on public regional rail network graphs using Python and NetworkX as a supervised student research assistant.
+- Tested disconnected graph cases for path search on public regional rail networks within supervised faculty research.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+
+RESEARCH OUTPUTS
+path search on public transportation graphs | 2024-01 | Presented at a fictional university student research symposium; source: Regional Rail Path Search (2023-04 to 2024-01).
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Transit Graph Course Project': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Project supervisor on 'Transit Graph Course Project': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Project supervisor on 'Transit Graph Course Project': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Algorithms
+Topic: path search on public transportation graphs
+Question: How does variation in localized route changes affect the total cost of preprocessed shortest-path queries on public multimodal transit networks?
+Rationale: Graph preprocessing can reduce query time but becomes expensive when routes change, so query speed alone does not describe the useful operating range.
+Contribution: Map the conditions under which preprocessing repays its construction cost while retaining correct route costs after the tested changes.
+Method: Vary localized route changes across held-out network regions, compare total preprocessing and query cost, and test path-cost agreement after each controlled route change.
+Comparison: Use unmodified Dijkstra search on the same graphs and query pairs as the correctness and timing baseline.
+Evaluation: Report correctness failures and total cost with repeated-query intervals; locate break-even query counts and verify them on held-out network regions.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Controlled changes do not reproduce live transport disruptions; report sensitivity to changed edges and separate correctness from timing conclusions.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+No prior broader-impact activity reported.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Student research groups reusing public-data analysis code
+Goal: Reduce avoidable setup and data-checking obstacles when students reuse computational analyses. The learning task is adapting an example.
+Activity: Develop a lightweight reproducibility checklist with an executable example and a troubleshooting guide.
+Delivery: Arrange a guided pilot session with a campus learning centre and note participant questions to inform a revised version.
+Access: Keep participation free and provide worked examples that run on ordinary laptops or can be followed from printed instructions.
+Assessment: Note which participants complete the activity and their questions about adapting an example; revise the examples and instructions using their comments after the pilot.

@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Municipal Data Query Performance Capstone",
+      "bullets": [
+        "Loaded public municipal service tables into SQLite as part of a supervised undergraduate capstone team project.",
+        "Documented query plans and compared indexed and unindexed SQL queries on the public municipal service tables."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Transportation Graph Search Course Project",
+      "bullets": [
+        "Constructed graphs from public regional rail route tables using Python and NetworkX in a supervised undergraduate course team project.",
+        "Tested disconnected graph cases and compared path search times on sampled transportation graphs."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Bibliographic Data Query Research Assistance",
+      "bullets": [
+        "As a student research assistant, loaded public bibliographic tables into SQLite for supervised faculty research.",
+        "Wrote SQL aggregation and join queries and compared indexed and unindexed queries on the public bibliographic tables."
+      ]
+    }
+  ]
+}

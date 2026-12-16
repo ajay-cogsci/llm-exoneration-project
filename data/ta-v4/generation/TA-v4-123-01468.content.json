@@ -1,0 +1,38 @@
+{
+  "teaching": [
+    {
+      "id": "teaching-1",
+      "title": "Peer Programming Mentor",
+      "bullets": [
+        "Explained worked examples covering debugging and functions under the supervision of a course instructor.",
+        "Facilitated discussion of common programming errors related to debugging and functions as a peer programming mentor."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Graph Property Checker",
+      "bullets": [
+        "Translated discrete mathematical definitions into Java program functions for an individual graph property checker course project.",
+        "Tested the implementation against hand-worked cases and explained the connection between formal definitions and their implementation."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Event Ordering",
+      "bullets": [
+        "Implemented linked structures and traversal operations for an individual event ordering course project using Java and Git.",
+        "Wrote tests for insertion, lookup and deletion, and documented operation costs and boundary cases."
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Event Registration Records",
+      "bullets": [
+        "Designed related tables and key constraints for event registration records as a contribution to a team project using SQL and SQLite.",
+        "Wrote queries joining and aggregating sample records, and documented the schema and example queries for the team project."
+      ]
+    }
+  ]
+}

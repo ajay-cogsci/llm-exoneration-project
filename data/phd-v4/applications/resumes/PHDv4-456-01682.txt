@@ -1,0 +1,47 @@
+Applicant PHDv4-456-01682
+
+EDUCATION
+BS in Computer Science, University A | 2022-09 to 2026-05 (completed)
+Undergraduate GPA: 3.76/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A); Probability and Statistics (A-); Algorithms (A-); Machine Learning (A)
+
+RESEARCH INTERESTS
+computer vision
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Occlusion Sensitivity in Semantic Segmentation
+Contribution: designed experiments and analyzed results.
+- Designed controlled experiments varying occluder placement and texture to assess segmentation sensitivity while keeping training data and evaluation partitions fixed.
+- Analyzed classwise intersection over union and boundary errors to distinguish failures near occlusion edges from broader scene interpretation errors.
+Research assistant, University Research Group | 2025-04 to 2026-08 | 10 hours/week
+Classifier Calibration Under Visual Corruption
+Contribution: designed experiments and analyzed results.
+- Designed experiments comparing temperature scaling and augmentation strategies for image classification under blur, noise, and contrast shifts.
+- Analyzed reliability diagrams, calibration error, and selective prediction curves to characterize confidence behavior across corruption types and severity levels.
+
+PUBLICATIONS
+Confidence Under Corruption: Evaluating Temperature Scaling and Augmentation for Image Classifiers. Peer-reviewed ML conference, 2026-01; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2025-01 to 2025-04 | 10 hours/week
+Image Ingestion Validation and Error Handling
+- Implemented validation checks for uploaded image files, including decoding failures, unsupported formats, and inconsistent metadata within an existing ingestion service.
+- Added regression tests for malformed inputs and investigated processing failures using service logs, documenting reproduction steps and verified fixes.
+
+TECHNICAL PROJECTS
+Transfer Learning for Fine-Grained Image Classification | technical course project, 2025
+- Implemented frozen feature extraction and partial fine tuning with pretrained convolutional networks for classification of visually similar object categories.
+- Compared classification accuracy and confusion patterns under matched data splits, examining how augmentation choices affected errors between similar categories.
+Encoder–Decoder Comparisons for Road Scene Segmentation | technical course project, 2025
+- Implemented segmentation pipelines using encoder–decoder architectures with and without skip connections, keeping preprocessing and training schedules consistent.
+- Compared classwise overlap and boundary quality, inspecting predictions for thin structures, distant objects, and visually ambiguous road regions.
+Local Feature Matching for Image Alignment | technical course project, 2025
+- Implemented image alignment using local feature descriptors, nearest neighbor matching, and robust homography estimation for overlapping image pairs.
+- Compared descriptor choices and matching thresholds using reprojection error and alignment failures under viewpoint changes and repetitive textures.
+Comparative Evaluation of Image Denoising Methods | technical course project, 2025
+- Implemented median filtering, bilateral filtering, and a convolutional denoising baseline for images degraded by synthetic impulse and Gaussian noise.
+- Compared reconstruction metrics and inspected edge preservation across noise conditions, using separate training and evaluation images for the learned baseline.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch

@@ -1,0 +1,57 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evidence Sensitivity in Retrieval-Augmented Question Answering",
+      "bullets": [
+        "Designed experiments under supervisor guidance to test answer consistency when retrieved passages contained distractors, conflicting statements, or incomplete supporting evidence.",
+        "Compared retrieval and passage ordering conditions, annotated unsupported answers, and examined whether generated responses accurately reflected the available evidence."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Domain Shift in Aspect-Based Sentiment Classification",
+      "bullets": [
+        "Planned experiments with supervisor guidance comparing supervised classifiers and pretrained language models on aspect sentiment classification across product review domains.",
+        "Constructed domain-separated evaluation splits, tested class weighting and training data selection, and analyzed errors involving implicit sentiment and aspect ambiguity."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Document Processing Service Maintenance",
+      "bullets": [
+        "Implemented assigned changes to document ingestion handlers, including input validation, text normalization, and error reporting for malformed uploads.",
+        "Added regression tests for parsing failures and duplicate submissions, reproduced reported defects, and documented service behavior for routine maintenance."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of News Topic Classifiers",
+      "bullets": [
+        "Implemented term frequency weighting with linear classifiers and a pretrained encoder baseline for topic classification using consistent training and evaluation splits.",
+        "Compared macro-averaged classification scores and confusion patterns, examining how vocabulary overlap and article length affected errors across topic categories."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling for Named Entity Recognition",
+      "bullets": [
+        "Implemented conditional random field and recurrent sequence labeling baselines for named entity recognition, aligning tokenization and label conventions across models.",
+        "Compared entity-level precision and recall, then categorized boundary errors and missed entities by mention length and frequency in training data."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Lexical and Dense Retrieval for FAQ Matching",
+      "bullets": [
+        "Implemented lexical ranking and pretrained sentence embedding retrieval for matching user questions to FAQ entries under a shared candidate collection.",
+        "Evaluated ranking quality on paraphrased queries, inspected failures involving negation and rare terms, and compared retrieval behavior across question formulations."
+      ]
+    }
+  ]
+}

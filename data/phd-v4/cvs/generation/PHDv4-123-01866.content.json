@@ -1,0 +1,49 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Support Request Classification with Sparse Text Baselines",
+      "bullets": [
+        "Prepared labeled support requests by standardizing category names, removing duplicate messages, and checking training and evaluation partitions for overlapping text.",
+        "Implemented TF-IDF and logistic regression baselines under the existing evaluation protocol, reviewing confusion patterns among closely related request categories."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Sentiment Classification of Reviews Containing Negation",
+      "bullets": [
+        "Cleaned review text and checked sentiment labels against provided annotation guidelines, flagging ambiguous examples for review.",
+        "Ran unigram and bigram classification baselines using the supplied data split, comparing prediction errors on reviews with explicit negation."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Routine Inventory and Order Coordination",
+      "bullets": [
+        "Checked incoming deliveries against packing lists, recorded discrepancies, and routed damaged or missing items to the appropriate staff.",
+        "Maintained inventory logs, organized order paperwork, and coordinated collection times with customers according to established procedures."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "News Topic Classification with Multinomial Naive Bayes",
+      "bullets": [
+        "Implemented a multinomial naive Bayes baseline for news categorization, applying tokenization and count vectorization to the provided article collection.",
+        "Evaluated predictions using macro F score and a confusion matrix, inspecting misclassified articles with vocabulary shared across topic labels."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Lexical Retrieval for Frequently Asked Questions",
+      "bullets": [
+        "Implemented a TF-IDF cosine similarity baseline that ranked existing question entries against user queries in a provided FAQ collection.",
+        "Compared retrieved entries with reference matches and documented failures involving paraphrases, short queries, and mismatched terminology."
+      ]
+    }
+  ]
+}

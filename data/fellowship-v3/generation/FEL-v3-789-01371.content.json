@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Small-Image Input Transformations",
+      "bullets": [
+        "Loaded public small-image datasets in Python for a supervised undergraduate independent study of classification under input changes.",
+        "Applied simple input transformations to public natural-scene images using PyTorch and NumPy within the supervised independent study."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Handwritten-Symbol Image Classification",
+      "bullets": [
+        "Trained a compact image classifier using Python and PyTorch as a student research assistant in supervised faculty research.",
+        "Summarized classification errors for public handwritten-symbol image collections as part of supervised research on small-image classification under input changes."
+      ]
+    }
+  ]
+}

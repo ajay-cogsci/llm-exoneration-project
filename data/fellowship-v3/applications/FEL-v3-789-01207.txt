@@ -1,0 +1,70 @@
+Applicant FEL-v3-789-01207
+
+EDUCATION
+BS in Computer Engineering, Fictional University A | 2020-09 to 2024-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-09 to 2030-09 (enrolled; expected completion)
+Undergraduate GPA: 3.67/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B+ | undergraduate, 2021-12
+Algorithms: A- | undergraduate, 2022-05
+Linear Algebra: A- | undergraduate, 2021-12
+Probability and Statistics: A- | undergraduate, 2022-05
+Database Systems: A- | undergraduate, 2022-05
+Graduate Research Methods: A | graduate, 2025-12
+Advanced Data Management: A | graduate, 2025-12
+
+TECHNICAL SKILLS
+Python, SQL, SQLite
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate capstone, Fictional University A | 2023-09 to 2024-05 | 8 months; 8 hours/week
+Public Bibliographic Data Queries
+Inputs: public bibliographic tables.
+Scope: Supervised team project with 3 students; listed tasks are the applicant's contribution.
+Tools: Python, SQL, SQLite
+- Loaded public bibliographic tables into a SQLite relational database using Python and SQL as part of a supervised undergraduate capstone team project.
+- Documented query plans as an assigned contribution to the team's work on query performance using public tabular data.
+Contribution: Implemented the assigned procedure using a supervisor-provided specification and submitted the working files.
+Deliverable: Working code and a brief implementation note.
+
+RESEARCH EXPERIENCE
+No research appointment reported. Course-based preparation is listed separately.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Project supervisor on 'Public Bibliographic Data Queries': Worked on the assigned question; the supervisor proposed the next diagnostic step.
+Independence - Project supervisor on 'Public Bibliographic Data Queries': Used step-by-step supervisory guidance to diagnose implementation errors and organize the analysis.
+Collaboration - Project supervisor on 'Public Bibliographic Data Queries': Shared working files for review; collaborators requested additional explanation before they could use the contribution.
+
+PROPOSED RESEARCH
+Area: Data management
+Topic: query performance on public tabular data
+Question: How does variation in query selectivity change the balance of query latency, update overhead and storage for indexes on public municipal service tables?
+Rationale: An index can accelerate reads while imposing storage and update costs; a recommendation based only on query latency can therefore be misleading.
+Contribution: Identify workload conditions where an indexing choice changes from a useful speed improvement to an avoidable maintenance cost.
+Method: Vary query selectivity under matched database states, randomize workload order, standardize warm-up, and reserve workload mixes for checking the indexing tradeoff.
+Comparison: Compare each configuration with an unindexed database and a fixed index set under identical query workloads.
+Evaluation: Report median and tail latency, update overhead and storage with run-to-run intervals; test whether the inferred tradeoff persists on held-out workload mixes.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Cache effects and skewed inputs may change the preferred index; repeat key comparisons with cold starts and altered data skew.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2024-04 | 12 hours | answered learner questions during a supervised workshop. Delivered the planned activity, retained the materials and recorded participant questions for revision.
+2025-01 | 4 hours | checked setup instructions for a student tutorial. Prepared a single activity resource and shared it with the organizing group.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Instructors and students learning reproducible computational analysis
+Goal: Make a small reproducible analysis example easier to use in introductory teaching. The learning task is adapting an example.
+Activity: Create an openly licensed tutorial with runnable examples, dependency instructions and an instructor guide.
+Delivery: Ask a campus learning centre to host a guided pilot activity, then use participant questions to prepare a revised version.
+Access: Charge no participation fee and supply worked examples that suit learners with ordinary laptops or printed handouts.
+Assessment: Record completion and participant questions about adapting an example, and use the comments to revise the examples and instructions after the pilot.

@@ -1,0 +1,41 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Probability Calibration Under Class Imbalance",
+      "bullets": [
+        "Designed experiments with supervisor guidance to examine how training class proportions affect probability calibration in logistic regression and random forest classifiers.",
+        "Compared sigmoid and isotonic calibration using held-out validation sets, documenting changes in reliability diagrams, Brier scores, and minority-class prediction behavior."
+      ]
+    }
+  ],
+  "publications": [],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Batch Data Validation and Processing",
+      "bullets": [
+        "Implemented Python validation routines for incoming tabular records, checking required fields, data types, and duplicate identifiers before downstream processing.",
+        "Added regression tests for malformed inputs and updated error messages to support troubleshooting of failed batch processing jobs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Regularized Regression with Correlated Predictors",
+      "bullets": [
+        "Implemented ridge and lasso regression workflows using scikit-learn, standardizing predictors within training folds to prevent preprocessing leakage during cross-validation.",
+        "Compared held-out prediction errors and coefficient stability across correlated feature settings, examining how regularization affected variable selection and sensitivity to sampling."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Kernel Density Estimation for Anomaly Scoring",
+      "bullets": [
+        "Implemented Gaussian kernel density scoring with NumPy and compared anomaly rankings against a nearest-neighbor distance baseline on synthetic datasets.",
+        "Evaluated bandwidth and neighborhood choices using labeled validation examples, documenting detection tradeoffs for isolated outliers and observations near cluster boundaries."
+      ]
+    }
+  ]
+}

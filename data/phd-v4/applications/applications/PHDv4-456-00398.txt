@@ -1,0 +1,84 @@
+Applicant PHDv4-456-00398
+
+EDUCATION
+BS in Computer Science, University A | 2016-09 to 2020-05 (completed)
+MS in Computer Science, University B | 2025-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.60/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Adaptive Robust Regression Under Heterogeneous Contamination
+Contribution: formulated a research question and led method development.
+- Formulated a research question on regression stability under feature-dependent contamination and led development of an adaptive Huber loss with residual-based threshold selection.
+- Designed synthetic contamination experiments and compared predictive error, coefficient stability, and sensitivity to threshold choices against standard robust regression baselines.
+Research intern, Research Lab 2 | 2026-05 to 2026-08 | 15 hours/week
+Partially Pooled Calibration for Sparse Subgroups
+Contribution: posed the research question and led development of the method.
+- Asked whether partial pooling could stabilize probability calibration for sparsely observed subgroups and led development of a regularized subgroup calibration method.
+- Evaluated calibration error and predictive log loss across subgroup sample sizes, comparing pooled, subgroup-specific, and partially pooled calibrators.
+Research intern, Research Lab 3 | 2026-02 to 2026-05 | 15 hours/week
+Shrinkage Covariance Estimation with Uneven Feature Missingness
+Contribution: research question formulation and leadership of method development.
+- Formulated a question about covariance estimation when observation rates differ across features and led development of a missingness-aware shrinkage estimator.
+- Implemented expectation-maximization updates with feature-dependent regularization and assessed covariance recovery and downstream classification under simulated missingness patterns against standard shrinkage baselines.
+Research assistant, University Research Group | 2024-11 to 2026-02 | 10 hours/week
+Stabilized Weighted Conformal Prediction Under Covariate Shift
+Contribution: research question formulation and leadership of method development.
+- Formulated questions about unstable importance weights in conformal prediction and led development of a weight-stabilization procedure for shifted regression data.
+- Examined effective sample size diagnostics and compared clipping and shrinkage strategies, measuring empirical coverage and interval width across controlled covariate shifts.
+
+PUBLICATIONS
+Diagnosing Importance-Weight Instability in Conformal Prediction Under Covariate Shift. Peer-reviewed ML conference, 2025-09; published; author position 4.
+Weight Stabilization for Conformal Regression Under Covariate Shift: Coverage and Efficiency Tradeoffs. Peer-reviewed ML conference, 2025-12; published; author position 1.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2023-02 to 2025-09 | 40 hours/week
+Data Validation and Batch Processing Services
+- Implemented Python components for ingesting structured customer records, validating required fields, and routing malformed inputs through existing error-handling workflows.
+- Maintained regression tests and investigated batch-processing failures, coordinating interface changes and documenting recovery procedures for recurring data quality issues.
+
+TECHNICAL PROJECTS
+Class-Weighted Learning for Imbalanced Classification | technical course project, 2025
+- Implemented logistic regression and tree-based classifiers with class weighting and resampling to compare approaches for imbalanced binary classification.
+- Used stratified validation to compare precision-recall behavior, probability calibration, and decision threshold sensitivity while keeping preprocessing confined to training folds.
+Predictive Uncertainty in Nonlinear Regression | technical course project, 2025
+- Implemented Gaussian process regression and bootstrap ensembles of regression trees to compare predictive uncertainty estimates on nonlinear regression tasks.
+- Evaluated interval coverage, interval width, and prediction error under varying noise patterns, documenting sensitivity to kernel choices and resampling assumptions.
+Clustering Stability Across Geometric Data Structures | technical course project, 2025
+- Implemented centroid-based, mixture-based, and spectral clustering approaches to compare their behavior on datasets with overlapping groups and nonconvex structure.
+- Compared cluster recovery and resampling stability across feature scaling choices, examining how neighborhood construction and initialization affected clustering assignments.
+Bootstrap Confidence Intervals for Skewed Data | technical course project, 2025
+- Implemented percentile, basic, and bias-corrected bootstrap intervals for location estimates, using simulated distributions to compare finite-sample uncertainty quantification.
+- Assessed empirical coverage and interval length under skewness and heavy tails, contrasting bootstrap procedures with normal-approximation intervals across sampling conditions.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn, PyTorch
+
+Applicant PHDv4-456-00398
+
+RECOMMENDATION SUMMARIES
+
+Recommendation 1
+Writer type: research supervisor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer supervised the applicant as Research assistant at University Research Group from 2024-11 to 2026-02 (15 months). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's research preparation.
+
+Recommendation 2
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: No
+Gives a specific example of the applicant's work: No
+The writer taught the applicant in Machine Learning, for which the recorded grade is A-. The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's academic preparation in Machine Learning.
+
+Recommendation 3
+Writer type: course instructor
+Strength level: strong
+Compares applicant with other students: Yes
+Gives a specific example of the applicant's work: Yes
+The writer was the course instructor for the applicant's recorded technical course project, Class-Weighted Learning for Imbalanced Classification (2025). The writer strongly supports PhD study, with an enthusiastic endorsement of the applicant's technical project work. Compared with other students the writer has taught on comparable technical course projects, the writer rates the applicant's technical project work as above the typical level. As a specific example of the applicant's work, the writer cites this recorded activity: Used stratified validation to compare precision-recall behavior, probability calibration, and decision threshold sensitivity while keeping preprocessing confined to training folds.

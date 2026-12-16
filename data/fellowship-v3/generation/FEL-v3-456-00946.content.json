@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Transit Graph Path Search",
+      "bullets": [
+        "Implemented shortest-path queries using Python and NetworkX for public multimodal transit networks as part of a supervised undergraduate capstone team project.",
+        "Compared search times on sampled transportation graphs and tested disconnected graph cases within the assigned project contribution."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Environmental Time Series Forecasting",
+      "bullets": [
+        "Aligned public river-level sensor time series and identified missing observations as part of a supervised undergraduate course team project.",
+        "Implemented a seasonal baseline for forecasting from public environmental measurement series using the project's Python, pandas, and scikit-learn tools."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Small-Image Classification Under Input Changes",
+      "bullets": [
+        "Loaded public small-image datasets from small-object image collections as a student research assistant in supervised faculty research.",
+        "Summarized classification errors for small-image classification under input changes, working with Python, PyTorch, and NumPy."
+      ]
+    }
+  ]
+}

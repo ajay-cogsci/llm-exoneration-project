@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Wrote data-schema checks for public scientific tables using Python and pandas in a supervised undergraduate capstone project.",
+        "Reproduced summary tables from raw inputs and assembled a scripted data-cleaning workflow for processing public scientific tables."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Public Transportation Graph Search",
+      "bullets": [
+        "Constructed graphs from public route tables using Python and NetworkX within a supervised graduate course team project.",
+        "Implemented shortest-path queries and compared search times on sampled graphs representing public transportation networks."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Small-Image Classification Under Input Changes",
+      "bullets": [
+        "Loaded public small-image datasets and trained a compact image classifier using Python and PyTorch as a supervised student research assistant.",
+        "Applied simple input transformations to public small-image datasets as part of supervised research on classification under input changes."
+      ]
+    },
+    {
+      "id": "research-2",
+      "title": "Static Checks for Programming Exercises",
+      "bullets": [
+        "Parsed small public example programs using Python as a student research assistant in supervised faculty research.",
+        "Implemented abstract syntax-tree traversal for supervised research on static checks for small programming exercises."
+      ]
+    }
+  ]
+}

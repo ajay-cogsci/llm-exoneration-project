@@ -1,0 +1,74 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Adaptive Covariance Shrinkage with Incomplete Observations",
+      "bullets": [
+        "Formulated the question of how feature missingness should influence covariance regularization, and led development of an observation-aware shrinkage estimator.",
+        "Designed simulations varying missingness patterns and covariance structure, comparing estimation error and downstream classification against imputation-based covariance baselines."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Stabilized Weighted Conformal Prediction under Covariate Shift",
+      "bullets": [
+        "Posed the question of how unstable density ratios affect predictive coverage, and led development of a regularized weighting procedure for conformal prediction.",
+        "Investigated coverage sensitivity to ratio estimation and weight truncation, using controlled distribution shifts to compare interval width and empirical coverage."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Regularized Density-Ratio Weighting for Conformal Prediction under Covariate Shift"
+    },
+    {
+      "id": "P2",
+      "title": "Coverage Sensitivity to Density-Ratio Estimation in Weighted Conformal Prediction"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Data Validation and Batch Processing Reliability",
+      "bullets": [
+        "Implemented assigned validation checks for incoming tabular records, handling missing fields, inconsistent types, and duplicate entries within existing ingestion workflows.",
+        "Added regression tests for parsing failures and revised batch error handling so malformed records could be isolated without interrupting valid submissions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Classification Calibration Methods",
+      "bullets": [
+        "Implemented logistic regression and tree-based classifiers, then applied sigmoid and isotonic calibration using separate training, calibration, and evaluation partitions.",
+        "Compared reliability diagrams, Brier scores, and log loss across class imbalance settings, examining sensitivity to calibration sample availability."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Bandwidth Selection for Kernel Regression",
+      "bullets": [
+        "Implemented kernel regression with fixed and locally adaptive bandwidths, using cross-validation to select smoothing parameters on synthetic nonlinear regression tasks.",
+        "Compared prediction error and boundary behavior against nearest-neighbor regression, varying noise levels and sampling density while keeping evaluation partitions consistent."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Gaussian Mixture Estimation with Missing Features",
+      "bullets": [
+        "Implemented expectation-maximization for Gaussian mixtures with partially observed features, computing conditional sufficient statistics during the expectation step.",
+        "Compared likelihood and clustering stability against mean-imputation baselines, examining initialization sensitivity and behavior under different patterns of randomly missing observations."
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Bootstrap and Ensemble Uncertainty for Regression",
+      "bullets": [
+        "Implemented bootstrap regression ensembles and residual-based prediction intervals, separating training residual estimation from held-out evaluation to avoid information leakage.",
+        "Compared empirical coverage and interval width across homoscedastic and heteroscedastic datasets, documenting where constant-width intervals failed to reflect changing noise."
+      ]
+    }
+  ]
+}

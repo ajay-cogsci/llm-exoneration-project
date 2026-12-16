@@ -1,0 +1,77 @@
+Applicant FEL-v3-123-00485
+
+EDUCATION
+BS in Software Engineering, Fictional University A | 2017-09 to 2022-05 (completed)
+PhD in Computer Science, Fictional University B | 2025-01 to 2031-01 (enrolled; expected completion)
+Undergraduate GPA: 2.74/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: C+ | undergraduate, 2018-12
+Algorithms: B+ | undergraduate, 2019-05
+Linear Algebra: B | undergraduate, 2018-12
+Probability and Statistics: C | undergraduate, 2019-05
+Software Engineering: C+ | undergraduate, 2020-05
+Graduate Research Methods: C | graduate, 2025-12
+Advanced Applied Machine Learning: C+ | graduate, 2025-12
+
+TECHNICAL SKILLS
+Git, Python, pandas, pytest, scikit-learn
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2022-01 to 2022-05 | 4 months; 6 hours/week
+Test Coverage Independent Study
+Inputs: public parsing utilities.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, pytest, Git
+- Measured branch coverage for small open-source libraries during a supervised undergraduate independent study.
+- Reproduced reported software defects and wrote unit tests for utility functions using Python and pytest.
+Contribution: Formulated a diagnostic question, justified a comparison and investigated alternative explanations with periodic supervisory review.
+Deliverable: Reproducible investigation, diagnostic experiments and a report explaining the evidence and limitations.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University A | 2021-02 to 2021-11 | 9 months; 6 hours/week
+Environmental Time-Series Forecasting
+Inputs: public rainfall measurement series.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, pandas, scikit-learn
+- Aligned public rainfall sensor time series and identified missing observations using Python and pandas as a supervised student research assistant.
+- Implemented a seasonal baseline for forecasting from public environmental time series as part of assigned research tasks.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Environmental Time-Series Forecasting': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Research supervisor on 'Environmental Time-Series Forecasting': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Research supervisor on 'Environmental Time-Series Forecasting': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Applied machine learning
+Topic: forecasting from public environmental time series
+Question: How does variation in outage duration affect imputation and short-horizon forecasting on public air-quality sensor series?
+Rationale: A low average forecast error may hide failure during extended outages; comparing missingness patterns can clarify when imputation ceases to be useful.
+Contribution: Characterize conditions where simple imputation preserves forecast usefulness and where uncertainty or long outages undermine that conclusion.
+Method: Compare several imputation methods across outage duration, retain chronological splits, and evaluate separately by sensor and missingness pattern. Fill missing historical inputs using past observations only, then forecast one step ahead with lagged-input ridge regression fitted only on earlier observations.
+Comparison: Compare the resulting ridge forecasts with seasonal-naive forecasts on the same test dates. Also apply the same ridge model to unaltered historical inputs as a reference.
+Evaluation: Report forecast errors by sensor and outage pattern over several windows, including the error of the seasonal-naive reference.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Chronological evaluation avoids future-data leakage, while simulated missingness may differ from the process causing actual sensor failures.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2020-01 | 4 hours | assembled a short troubleshooting note for peers. Prepared a single activity resource and shared it with the organizing group.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Students beginning programming
+Goal: Help beginning learners interpret and modify a small data-analysis example. The learning task is adapting an example.
+Activity: Develop a short hands-on programming workshop with worked examples and reusable exercises.
+Delivery: Seek a host at a student-led computing club, pilot the activity with volunteer learners, revise the difficult steps and offer a follow-up session.
+Access: Provide browser-based exercises and downloadable text instructions so a high-performance computer is unnecessary.
+Assessment: Use a short task on adapting an example before and after the activity, inspect common mistakes and use optional feedback to revise the materials.

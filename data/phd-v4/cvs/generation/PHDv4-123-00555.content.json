@@ -1,0 +1,90 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Evidence-Sensitive Abstention for Retrieval-Augmented Question Answering",
+      "bullets": [
+        "Formulated whether retrieved evidence sufficiency can guide abstention, and led development of a verifier combining passage relevance with textual entailment.",
+        "Designed controlled evaluations with missing, contradictory, and irrelevant passages to examine answer support and coverage under alternative abstention thresholds."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Negation-Aware Learning for Natural Language Inference",
+      "bullets": [
+        "Investigated whether contrastive training distinguishes semantic negation from lexical shortcuts, and led development of an inference objective using paired sentence perturbations.",
+        "Compared negation scope errors across controlled examples and held-out text, using ablations to separate augmentation effects from contrastive supervision."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Entity State Tracking for Consistent Dialogue Summarization",
+      "bullets": [
+        "Formulated a study of entity state changes in dialogue summaries and led development of an auxiliary state-tracking objective for summarization.",
+        "Evaluated factual consistency using entity attribute checks and manual error categorization, comparing state supervision against an otherwise matched summarization baseline."
+      ]
+    },
+    {
+      "id": "R4",
+      "title": "Uncertainty-Aware Domain Adaptation for Named Entity Recognition",
+      "bullets": [
+        "Posed how pseudo-label uncertainty affects entity recognition under domain shift and led development of span-level filtering with consistency regularization.",
+        "Directed comparisons of confidence calibration, source data selection, and adaptation objectives, analyzing boundary errors and rare entity behavior across text domains."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Uncertainty-Aware Span Filtering and Consistency Regularization for Cross-Domain Named Entity Recognition"
+    },
+    {
+      "id": "P2",
+      "title": "Confidence Thresholding for Named Entity Recognition Across Text Domains"
+    },
+    {
+      "id": "P3",
+      "title": "Span Confidence Calibration Under Domain Shift in Named Entity Recognition"
+    },
+    {
+      "id": "P4",
+      "title": "Source Data Selection and Boundary Errors in Cross-Domain Entity Recognition"
+    }
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "title": "Document Search Service Maintenance",
+      "bullets": [
+        "Implemented assigned changes to document indexing and query validation, following existing service interfaces and handling malformed text inputs.",
+        "Added regression tests for search filters and pagination, investigated indexing failures, and documented reproducible cases for review."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Sparse and Dense Document Retrieval",
+      "bullets": [
+        "Implemented term-weighted retrieval and pretrained sentence embedding retrieval using a shared document collection, query preprocessing pipeline, and relevance annotations.",
+        "Compared ranking quality and query latency, examining failure cases involving rare terminology, paraphrases, and documents with overlapping vocabulary."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Sequence Labeling Architectures for Entity Extraction",
+      "bullets": [
+        "Implemented recurrent and transformer-based sequence taggers with matched tokenization and label handling, comparing independent token predictions against structured decoding.",
+        "Evaluated entity-level precision and recall, categorizing boundary mistakes and inspecting performance differences between frequent and infrequent entity types."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Robustness of Text Classifiers to Surface Perturbations",
+      "bullets": [
+        "Implemented linear and neural text classification baselines, applying controlled spelling noise, punctuation changes, and word deletion during comparative evaluation.",
+        "Compared predictive performance and confidence across clean and perturbed inputs, using matched data splits to examine sensitivity to preprocessing choices."
+      ]
+    }
+  ]
+}

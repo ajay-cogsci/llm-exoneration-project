@@ -1,0 +1,21 @@
+{
+  "teaching": [],
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Course Prerequisite Graph",
+      "bullets": [
+        "Contributed to a team course prerequisite graph project using Java and Git, representing connections with adjacency lists.",
+        "Implemented graph traversal and a route or ordering routine; tested connected, disconnected, and cyclic examples."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Study-Session Scheduler",
+      "bullets": [
+        "Implemented an individual study-session scheduler in Java as a menu-driven program using functions and collections.",
+        "Tested representative inputs for the study-session scheduler and recorded the expected outputs for those inputs."
+      ]
+    }
+  ]
+}

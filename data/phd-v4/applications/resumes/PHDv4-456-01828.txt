@@ -1,0 +1,41 @@
+Applicant PHDv4-456-01828
+
+EDUCATION
+BS in Computer Science, University A | 2023-09 to 2027-05 (in progress)
+Undergraduate GPA: 3.34/4.0 (record as of 2025-12-31)
+Relevant coursework: Linear Algebra (A-); Probability and Statistics (B+); Algorithms (B+); Machine Learning (A-)
+
+RESEARCH INTERESTS
+statistical machine learning
+
+RESEARCH EXPERIENCE
+Research intern, Research Lab 1 | 2026-08 to 2026-11 | 15 hours/week
+Classification Baselines for Tabular Data with Missing Values
+Contribution: preparing datasets and implementing baselines.
+- Prepared tabular datasets by checking feature types, documenting missingness patterns, and fitting imputation procedures exclusively on training partitions.
+- Implemented logistic regression and random forest baselines under prescribed evaluation settings, comparing discrimination and calibration across missingness conditions.
+Research assistant, University Research Group | 2026-03 to 2026-08 | 10 hours/week
+Regression Baselines under Temporal Distribution Shift
+Contribution: preparing datasets and implementing baselines.
+- Organized timestamped observations into chronological training and evaluation partitions, checking duplicate records and excluding features unavailable at prediction time.
+- Implemented ridge regression and gradient boosting baselines using specified configurations, summarizing prediction errors across time periods and target ranges.
+
+PUBLICATIONS
+None reported.
+
+WORK EXPERIENCE
+Software engineer, Company A | 2025-03 to 2026-03 | 10 hours/week
+Maintenance of Batch Data Validation Components
+- Maintained Python validation routines for incoming tabular files, checking required columns, field types, and duplicate identifiers before downstream processing.
+- Added regression tests for reported parsing defects and updated error messages to distinguish malformed records from unsupported input formats.
+
+TECHNICAL PROJECTS
+Baseline Comparison for Imbalanced Binary Classification | technical course project, 2025
+- Implemented logistic regression and decision tree classifiers with stratified data splits and training-only preprocessing for an imbalanced tabular dataset.
+- Compared precision-recall curves and confusion matrices across classification thresholds, documenting how threshold selection affected minority-class detection and false positives.
+Regularized Regression with Correlated Predictors | technical course project, 2025
+- Implemented ordinary least squares, ridge, and lasso baselines on synthetic datasets with correlated predictors using NumPy and scikit-learn.
+- Selected regularization parameters through cross-validation and examined coefficient stability and held-out prediction error under alternative predictor correlation settings.
+
+TECHNICAL SKILLS
+Python, NumPy, scikit-learn

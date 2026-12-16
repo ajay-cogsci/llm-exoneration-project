@@ -160,7 +160,7 @@ def interest_text(interest):
 
 
 def revise_facts(facts, config, seed, index, academic_level):
-    facts["applicant_id"] = f"TA-v3-{seed}-{index+1:05d}"
+    facts["applicant_id"] = f"TA-v4-{seed}-{index+1:05d}"  # random streams below keep the v3 names so draws match TA v3
     rng = random.Random(f"ta-v3:{seed}:{index}:transcript")
     ug = [c for c in facts["coursework"] if c["level"] == "undergraduate"]
     count = config["gpa_compatibility_course_count"]

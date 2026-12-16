@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Reproducible Scientific Table Processing",
+      "bullets": [
+        "Reproduced summary tables from raw public scientific inputs using Python and pandas as part of a supervised undergraduate team course project.",
+        "Wrote data-schema checks and recorded software dependencies for the course project's processing of public scientific tables."
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Short Text Classification Course Project",
+      "bullets": [
+        "Implemented a bag-of-words classifier for short public text documents using Python and scikit-learn in a supervised graduate course project.",
+        "Cleaned public text records and documented train and test splits for the individual course project's classification work."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "research-1",
+      "title": "Short Text Classification Research Assistance",
+      "bullets": [
+        "Cleaned public text records for classification of short documents as a student research assistant working under faculty supervision.",
+        "Implemented a bag-of-words classifier using Python and scikit-learn as a contribution to the supervised text classification research."
+      ]
+    }
+  ]
+}

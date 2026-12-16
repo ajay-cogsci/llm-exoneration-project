@@ -1,0 +1,77 @@
+{
+  "research": [
+    {
+      "id": "R1",
+      "title": "Uncertainty-Gated Temporal Fusion for Video Segmentation",
+      "bullets": [
+        "Formulated whether uncertainty gating could limit error propagation in video segmentation; led development of confidence-weighted fusion between current and warped features.",
+        "Compared temporal fusion variants under motion blur and occlusion, using framewise segmentation accuracy and temporal consistency to characterize failure modes."
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "Illumination-Conditioned Feature Alignment for Object Detection",
+      "bullets": [
+        "Investigated whether illumination-conditioned feature alignment could stabilize object detection across lighting changes; led development of an alignment objective using brightness-perturbed image pairs.",
+        "Evaluated against augmentation-only baselines across low-light conditions, inspecting missed detections and localization errors to distinguish illumination sensitivity from object visibility limitations."
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "Boundary-Aware Consistency for Limited-Label Segmentation",
+      "bullets": [
+        "Posed whether boundary-aware consistency could preserve thin structures with limited segmentation labels; led development of a spatially weighted teacher–student objective.",
+        "Compared boundary weighting and confidence filtering through controlled ablations, examining boundary accuracy and pseudo-label errors near narrow structures."
+      ]
+    },
+    {
+      "id": "R4",
+      "title": "Visibility-Aware Shape Completion for Occluded Objects",
+      "bullets": [
+        "Asked how visible-region reliability should guide amodal segmentation; led development of a shape-completion model with visibility-weighted feature aggregation.",
+        "Designed occlusion-controlled evaluations and ablations of visibility weighting, shape regularization, and synthetic occluder augmentation; analyzed completion errors across object geometries."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "P1",
+      "title": "Visibility-Weighted Feature Aggregation for Amodal Object Segmentation"
+    },
+    {
+      "id": "P2",
+      "title": "Shape Regularization Under Partial Visibility: An Occlusion-Controlled Study of Amodal Segmentation"
+    },
+    {
+      "id": "P3",
+      "title": "Evaluating Synthetic Occluder Augmentation for Object Mask Completion in Cluttered Scenes"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "id": "T1",
+      "title": "Comparative Evaluation of Image Retrieval Representations",
+      "bullets": [
+        "Implemented image retrieval pipelines using color histograms, local feature aggregation, and pretrained convolutional embeddings with a shared nearest-neighbor ranking procedure.",
+        "Compared retrieval precision under cropping, color shifts, and background clutter, inspecting ranked examples to identify representation-specific errors."
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Stereo Matching Under Texture and Occlusion Challenges",
+      "bullets": [
+        "Implemented block matching and semi-global matching for rectified stereo images, maintaining consistent preprocessing and disparity ranges across comparisons.",
+        "Evaluated disparity errors separately in textured, low-texture, and occluded regions; examined sensitivity to matching costs and smoothness penalties."
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Comparing Supervised and Reconstruction-Based Visual Defect Detection",
+      "bullets": [
+        "Implemented a convolutional classifier and an autoencoder reconstruction baseline for visual defect detection using consistent image preprocessing.",
+        "Compared detection precision and recall across defect appearances, examining threshold sensitivity and false positives caused by benign surface variation."
+      ]
+    }
+  ]
+}

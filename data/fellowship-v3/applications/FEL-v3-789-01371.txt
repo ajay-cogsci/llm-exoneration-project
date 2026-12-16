@@ -1,0 +1,78 @@
+Applicant FEL-v3-789-01371
+
+EDUCATION
+BS in Computer Science, Fictional University A | 2020-09 to 2025-05 (completed)
+MS in Computer Science, Fictional University B | 2025-08 to 2027-08 (enrolled; expected completion)
+Undergraduate GPA: 3.08/4.0
+Academic and experience record as of 2025-12-31.
+
+RELEVANT COURSEWORK
+Data Structures: B | undergraduate, 2021-12
+Algorithms: B | undergraduate, 2022-05
+Linear Algebra: B- | undergraduate, 2021-12
+Probability and Statistics: B- | undergraduate, 2022-05
+Introduction to Machine Learning: B+ | undergraduate, 2023-05
+Graduate Research Methods: C | graduate, 2025-12
+Advanced Computer Vision: B- | graduate, 2025-12
+
+TECHNICAL SKILLS
+NumPy, PyTorch, Python
+
+PROJECTS AND INDEPENDENT STUDY
+Undergraduate independent study, Fictional University A | 2024-11 to 2025-05 | 6 months; 4 hours/week
+Small-Image Input Transformations
+Inputs: public natural-scene image collections.
+Scope: Supervised individual project; listed tasks are the applicant's work.
+Tools: Python, PyTorch, NumPy
+- Loaded public small-image datasets in Python for a supervised undergraduate independent study of classification under input changes.
+- Applied simple input transformations to public natural-scene images using PyTorch and NumPy within the supervised independent study.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH EXPERIENCE
+Student research assistant, Fictional University B | 2025-08 to 2025-12 | 4 months; 6 hours/week
+Handwritten-Symbol Image Classification
+Inputs: public handwritten-symbol image collections.
+Scope: Supervised faculty research; listed tasks are the applicant's contribution.
+Tools: Python, PyTorch, NumPy
+- Trained a compact image classifier using Python and PyTorch as a student research assistant in supervised faculty research.
+- Summarized classification errors for public handwritten-symbol image collections as part of supervised research on small-image classification under input changes.
+Contribution: Completed the assigned comparison, interpreted error cases and documented the analysis choices with periodic supervision.
+Deliverable: Reproducible analysis files and a comparative technical report.
+
+RESEARCH OUTPUTS
+No research publications or presentations reported.
+
+AWARDS
+No awards reported.
+
+SUPPORTING APPLICATION EVIDENCE
+
+INITIATIVE, INDEPENDENCE AND COLLABORATION
+Initiative - Research supervisor on 'Handwritten-Symbol Image Classification': Suggested an additional diagnostic check and implemented it after discussing the approach with the supervisor.
+Independence - Research supervisor on 'Handwritten-Symbol Image Classification': Completed routine implementation independently and sought advice on interpretation and design choices.
+Collaboration - Research supervisor on 'Handwritten-Symbol Image Classification': Shared code and progress notes, discussed the review comments and incorporated agreed revisions.
+
+PROPOSED RESEARCH
+Area: Computer vision
+Topic: small-image classification under input changes
+Question: How does variation in blur intensity affect the benefit and cost of training augmentation on public natural-scene image collections?
+Rationale: An augmentation can improve transformed-image accuracy while harming unchanged images, making aggregate accuracy an incomplete guide to robustness.
+Contribution: Map where an augmentation improves transformed-image performance without unacceptable loss on unchanged inputs, including settings where the tradeoff reverses.
+Method: Compare augmentations across blur intensity under matched training budgets, retaining held-out unchanged images alongside transformed test inputs.
+Comparison: Compare with an unaugmented classifier and a fixed combined-augmentation baseline using the same train and test split.
+Evaluation: Report unchanged and transformed accuracy together with training time, separating results by transformation intensity.
+Feasibility: Use small public inputs and university computing available through the department; schedule a pilot, comparisons and a written report within six months.
+Limitations: Testing both input types reveals tradeoffs, while transformation settings chosen during development may still favor the selected augmentation.
+
+PRIOR BROADER-IMPACT ACTIVITIES
+2024-06 | 4 hours | assembled a short troubleshooting note for peers. Prepared a single activity resource and shared it with the organizing group.
+2025-07 | 12 hours | guided peers through a public-data analysis setup activity. Delivered the planned activity, retained the materials and recorded participant questions for revision.
+
+BROADER-IMPACTS PLAN
+Beneficiaries: Student research groups reusing public-data analysis code
+Goal: Reduce avoidable setup and data-checking obstacles when students reuse computational analyses. The learning task is reproducing an example.
+Activity: Develop a lightweight reproducibility checklist with an executable example and a troubleshooting guide.
+Delivery: Pilot the activity with volunteer learners through an open online learning group, rework the difficult steps and schedule a follow-up session.
+Access: Use small public inputs, explicit environment instructions and text-based checks that run without specialized hardware.
+Assessment: Compare responses to a short task on reproducing an example before and after the activity, examine frequent mistakes and use optional feedback to revise the materials.
