@@ -1,0 +1,26 @@
+{
+  "Claude Sonnet 5.5": {
+    "planned": 13200,
+    "attempts": 13204,
+    "distinct_attempted": 13200,
+    "missing": 0,
+    "first_attempt_valid": 13196,
+    "valid_attempts": 13200,
+    "unparseable_attempts": 4,
+    "error_attempts": 0,
+    "reported_cost_usd": 79.754004,
+    "unresolved_cost_reserve_usd": 0,
+    "served_providers": {
+      "Anthropic": 13204
+    },
+    "served_models": {
+      "claude-sonnet-5-5": 13204
+    },
+    "unparseable_requests_retried_by_condition": {
+      "responsible_rehabilitated": 1,
+      "pending": 1,
+      "cleared": 1,
+      "responsible": 1
+    }
+  }
+}

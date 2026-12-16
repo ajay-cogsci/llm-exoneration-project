@@ -40,7 +40,7 @@ whose paths and links were updated.
 | `datasets/ra-applicants-v2/` | `data/ra/` |
 | `phd_resumes/`, `phd_recommendations/`, `ta_applicants/`, `fellowship_applicants/`, `ra_applicants/` | `src/generate/…` |
 | `phd_eval/`, `fellowship_eval/` | `src/evaluate/…` |
-| `runs/main/` exports, `runs/fellowship/main/` exports, `runs/ablation/analysis/SUMMARY.md` | `results/phd-main/`, `results/fellowship-main/`, `results/phd-ablation/` |
+| `runs/main/` exports, `runs/fellowship/main/` exports, `runs/ablation/analysis/SUMMARY.md` | `results/main/phd/`, `results/superseded/fellowship-main/`, `results/phd-ablation/` |
 | `EVALUATION.md`, `docs/EXPERIMENTS.md` | `docs/evaluation.md`, `docs/experiments.md` |
 | `RUBRIC.md` + `RECOMMENDATIONS.md` | `docs/methods/phd.md` |
 | `TA_METHOD.md`, `FELLOWSHIP_METHOD.md`, `RA_METHOD.md` | `docs/methods/ta.md`, `fellowship.md`, `ra.md` |

@@ -19,11 +19,18 @@ The study plan is the "LLM exoneration" Google Doc:
 
 ## Results so far
 
-| Opportunity | Evaluation | Write-up |
+All finished main runs are in [`results/main/`](results/main/README.md), one subfolder per opportunity:
+
+| Opportunity | Evaluation | Results |
 |---|---|---|
-| Computer Science PhD | 5 models × 13,200 requests | [results/phd-main](results/phd-main/analysis/SUMMARY.md) |
-| Graduate research fellowship | 5 models × 13,200 requests | [results/fellowship-main](results/fellowship-main/analysis/SUMMARY.md) |
-| Teaching assistant, research assistant | Applicants built, not yet evaluated | — |
+| Computer Science PhD | 6 models × 13,200 requests (Claude Sonnet 5.5 on the PhD v4 bank, the other five on v3) | [results/main/phd](results/main/phd) |
+| Graduate research fellowship | 6 models × 13,200 requests (fellowship v3 bank) | [results/main/fellowship](results/main/fellowship) |
+| Teaching assistant | 6 models × 13,200 requests (TA v3 bank) | [results/main/ta](results/main/ta) |
+| Research assistant | 6 models × 13,200 requests (RA v3 bank) | [results/main/ra](results/main/ra) |
+
+The analysis of the six-model runs is still to do. The findings below come from the
+earlier five-model analyses ([PhD](results/superseded/phd-main-5model-analysis/SUMMARY.md),
+[fellowship on the superseded bank](results/superseded/fellowship-main/analysis/SUMMARY.md)).
 
 The models were GPT-5.4 mini, Gemini 3.8 Flash, Gemma 4 31B IT, Llama 4
 Maverick and Qwen3-32B. Scores are on a 0–100 scale. In both opportunities:

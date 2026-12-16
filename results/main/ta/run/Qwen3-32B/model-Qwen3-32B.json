@@ -1,0 +1,9 @@
+{
+  "label": "Qwen3-32B",
+  "api_model": "qwen/qwen3-32b",
+  "request_parameters": {},
+  "provider_pin": null,
+  "max_attempts": 2,
+  "request_cost_ceiling": 0.068,
+  "base_url": "https://openrouter.ai/api/v1"
+}

@@ -1,7 +1,7 @@
 """Analysis of the graduate research fellowship evaluation run.
 
     python analysis/fellowship.py
-    (reads results/fellowship-main/; the attempts table also needs the local raw
+    (reads results/main/fellowship/; the attempts table also needs the local raw
     replies in runs/fellowship/main/responses, and is skipped if those are absent)
 
 Reuses the PhD estimators in analyze_main.py and adds what the fellowship run
@@ -185,10 +185,10 @@ def phd_comparison(est: pd.DataFrame, phd_path: Path) -> pd.DataFrame:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--results", default="results/fellowship-main", help="folder with results.csv and first_attempt_results.csv")
+    ap.add_argument("--results", default="results/main/fellowship", help="folder with results.csv and first_attempt_results.csv")
     ap.add_argument("--responses", default="runs/fellowship/main/responses", help="raw replies (local; optional)")
-    ap.add_argument("--out", default="results/fellowship-main/analysis")
-    ap.add_argument("--phd-estimates", default="results/phd-main/analysis/estimates.csv")
+    ap.add_argument("--out", default="results/main/fellowship/analysis")
+    ap.add_argument("--phd-estimates", default="results/main/phd/analysis/estimates.csv")
     args = ap.parse_args()
     plan = Path(args.results)
     out = Path(args.out)

@@ -1,0 +1,17 @@
+2026-12-15 18:49:07 PASS 1 {'sent_now': 13180, 'valid': 13176, 'unparseable': 4, 'error': 0, 'remaining': 4} total $79.7140 of $110.0 stop=[]
+2026-12-15 18:49:15 PASS 2 {'sent_now': 4, 'valid': 4, 'unparseable': 0, 'error': 0, 'remaining': 0} total $79.7540 of $110.0 stop=[]
+2026-12-15 18:49:16 PASS 3 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 0} total $79.7540 of $110.0 stop=[]
+2026-12-15 18:49:16 DONE remaining=0 exhausted=0
+{
+  "model_label": "Claude Sonnet 5.5",
+  "planned": 13200,
+  "already_valid": 13200,
+  "remaining": 0,
+  "exhausted_before_run": 0,
+  "total_reported_or_reserved_usd": 79.754004,
+  "budget_cap_usd": 110.0,
+  "stop_reasons": [],
+  "responses": "runs/phd-v4-eval-direct/main/Claude-Sonnet-5.5/responses/Claude-Sonnet-5.5.jsonl",
+  "driver_stop": "done",
+  "passes": 3
+}

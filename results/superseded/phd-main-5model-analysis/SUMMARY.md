@@ -1,3 +1,5 @@
+> **Moved 2026-12-15.** This is the earlier five-model PhD analysis. It was in `results/phd-main/analysis/`; paths below are as they were then. The results it analysed are now in `results/main/phd/results.csv` (rows with `bank` = `phd-v3`).
+
 # Full-design run: summary (five of seven models)
 
 Status as of 2026-11-12. Five models are complete. **Claude Sonnet 5.5 and

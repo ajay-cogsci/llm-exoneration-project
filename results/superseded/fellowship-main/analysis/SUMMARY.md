@@ -1,3 +1,5 @@
+> **Superseded 2026-12-15.** Five models on the earlier fellowship bank, replaced by the six-model fellowship v3 run in `results/main/fellowship`. This folder was `results/fellowship-main/`; paths below are as they were then.
+
 # Graduate research fellowship: results
 
 Five models evaluated 100 fictional fellowship applicants, each in 11 versions

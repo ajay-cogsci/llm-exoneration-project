@@ -1,0 +1,5 @@
+2026-12-13 17:29:17 START Qwen3-32B; key usage before this pass $259.611150
+2026-12-13 19:41:23 PASS 1 {'sent_now': 13180, 'valid': 12953, 'unparseable': 227, 'error': 0, 'remaining': 227} total $5.2666 of $9.0 stop=[]
+2026-12-13 19:43:47 PASS 2 {'sent_now': 227, 'valid': 224, 'unparseable': 3, 'error': 0, 'remaining': 3} total $5.3501 of $9.0 stop=[]
+2026-12-13 19:43:50 PASS 3 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 3} total $5.3501 of $9.0 stop=[]
+2026-12-13 19:43:50 DONE remaining=3 exhausted=3

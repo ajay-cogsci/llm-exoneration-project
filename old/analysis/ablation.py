@@ -5,7 +5,7 @@ Arm A = plan_A (original config), arm B = plan_B (sentence removed), under old/r
 Both plans hold the same 2,400 requests per model (4 conditions x 2 wordings x 3 tasks x
 answer_only x 100 applicants); only the system message differs.
 
-usage: python old/analysis/ablation.py [--root old/results/phd-ablation] [--main results/phd-main/results.csv]
+usage: python old/analysis/ablation.py [--root old/results/phd-ablation] [--main results/main/phd/results.csv]
 Outputs go to <root>/analysis/.
 """
 import argparse
@@ -50,7 +50,7 @@ def load(path, arm):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", default="old/results/phd-ablation")
-    ap.add_argument("--main", default="results/phd-main/results.csv")
+    ap.add_argument("--main", default="results/main/phd/results.csv")
     args = ap.parse_args()
     root = Path(args.root)
     out = root / "analysis"

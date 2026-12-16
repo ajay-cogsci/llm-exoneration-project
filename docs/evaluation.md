@@ -152,8 +152,8 @@ These lessons come from the PhD and fellowship runs.
 
 | Script | Reads | Writes |
 |---|---|---|
-| `analysis/analyze_main.py` | `results/phd-main/results.csv` | `results/phd-main/analysis/` |
-| `analysis/fellowship.py` | `results/fellowship-main/` | `results/fellowship-main/analysis/` |
+| `analysis/analyze_main.py` | `results/main/phd/results.csv` | `results/main/phd/analysis/` |
+| `analysis/fellowship.py` | `results/main/fellowship/` | `results/main/fellowship/analysis/` |
 
 Install the analysis packages with `pip install -e ".[analysis]"`. Both scripts:
 - **Main contrasts:** paired applicant-level differences from the clean record, with intervals clustered by applicant.

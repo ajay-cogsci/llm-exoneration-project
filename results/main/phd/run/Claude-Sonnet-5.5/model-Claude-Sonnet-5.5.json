@@ -1,0 +1,16 @@
+{
+  "label": "Claude Sonnet 5.5",
+  "api_model": "anthropic/claude-sonnet-5.5",
+  "request_parameters": {},
+  "provider_pin": null,
+  "max_attempts": 2,
+  "request_cost_ceiling": 0.2,
+  "base_url": "https://api.anthropic.com",
+  "max_tokens": 16000,
+  "prices_per_mtok": {
+    "input": 2.0,
+    "output": 10.0,
+    "cache_write": 2.5,
+    "cache_read": 0.1
+  }
+}

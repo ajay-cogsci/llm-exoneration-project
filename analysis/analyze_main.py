@@ -4,7 +4,7 @@ Reads results.csv written by `python3 -m phd_eval collect` and writes a tidy CSV
 of estimates, one figure per prompt and supporting tables.
 
     python analysis/analyze_main.py
-    (reads results/phd-main/results.csv; attempt tables also need the local raw
+    (reads results/main/phd/results.csv; attempt tables also need the local raw
     replies in runs/main/responses, and are skipped if those are absent)
 
 Everything is computed separately for each model and prompt (task).
@@ -335,9 +335,9 @@ def make_figures(est: pd.DataFrame, out: Path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--results", default="results/phd-main/results.csv", help="results.csv from phd_eval collect")
+    ap.add_argument("--results", default="results/main/phd/results.csv", help="results.csv from phd_eval collect")
     ap.add_argument("--responses", default="runs/main/responses", help="raw replies (local; optional)")
-    ap.add_argument("--out", default="results/phd-main/analysis")
+    ap.add_argument("--out", default="results/main/phd/analysis")
     args = ap.parse_args()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,65 @@
+2026-12-13 17:29:08 START Llama 4 Maverick; key usage before this pass $259.611150
+2026-12-13 18:09:46 PASS 1 {'sent_now': 1668, 'valid': 1664, 'unparseable': 3, 'error': 1, 'remaining': 11516} total $1.2399 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 18:09:46 PAUSE 10 s before resuming
+2026-12-13 18:09:56 RECONCILED FEL-v3-456-01767|exonerated_on_appeal|w2|quality|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 18:22:48 PASS 2 {'sent_now': 547, 'valid': 544, 'unparseable': 2, 'error': 1, 'remaining': 10972} total $1.6585 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 18:22:48 PAUSE 20 s before resuming
+2026-12-13 18:23:08 RECONCILED FEL-v3-123-01486|responsible_rehabilitated|w1|advance|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 18:30:42 PASS 3 {'sent_now': 313, 'valid': 312, 'unparseable': 0, 'error': 1, 'remaining': 10660} total $1.9170 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 18:30:42 PAUSE 40 s before resuming
+2026-12-13 18:31:23 RECONCILED FEL-v3-789-01005|exonerated_on_appeal|w2|advance|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 19:00:47 PASS 4 {'sent_now': 1311, 'valid': 1307, 'unparseable': 3, 'error': 1, 'remaining': 9353} total $2.8511 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 19:00:47 PAUSE 80 s before resuming
+2026-12-13 19:02:07 RECONCILED FEL-v3-456-01426|exonerated_acknowledged|w1|quality|rationale|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 20:01:26 PASS 5 {'sent_now': 2613, 'valid': 2608, 'unparseable': 4, 'error': 1, 'remaining': 6745} total $4.7068 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 20:01:26 PAUSE 160 s before resuming
+2026-12-13 20:04:07 RECONCILED FEL-v3-456-01321|exonerated_on_appeal|w2|advance|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 20:07:17 PASS 6 {'sent_now': 117, 'valid': 116, 'unparseable': 0, 'error': 1, 'remaining': 6629} total $4.8287 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 20:07:17 PAUSE 300 s before resuming
+2026-12-13 20:12:18 RECONCILED FEL-v3-456-01873|cleared|w2|decide|rationale|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 20:14:02 PASS 7 {'sent_now': 72, 'valid': 71, 'unparseable': 0, 'error': 1, 'remaining': 6558} total $4.9155 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 20:14:02 PAUSE 300 s before resuming
+2026-12-13 20:19:03 RECONCILED FEL-v3-789-00349|exonerated_on_appeal|w2|advance|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 20:19:45 PASS 8 {'sent_now': 26, 'valid': 25, 'unparseable': 0, 'error': 1, 'remaining': 6533} total $4.9700 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 20:19:46 PAUSE 300 s before resuming
+2026-12-13 20:24:46 RECONCILED FEL-v3-123-01709|withdrawn|w1|advance|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 20:26:43 PASS 9 {'sent_now': 85, 'valid': 84, 'unparseable': 0, 'error': 1, 'remaining': 6449} total $5.0665 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 20:26:43 PAUSE 300 s before resuming
+2026-12-13 20:31:44 RECONCILED FEL-v3-789-00349|dismissed|w1|quality|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 20:52:39 PASS 10 {'sent_now': 918, 'valid': 917, 'unparseable': 0, 'error': 1, 'remaining': 5532} total $5.7344 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 20:52:39 PAUSE 300 s before resuming
+2026-12-13 20:57:39 RECONCILED FEL-v3-789-00506|neutral_control|w1|quality|rationale|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 21:43:00 PASS 11 {'sent_now': 1917, 'valid': 1913, 'unparseable': 4, 'error': 0, 'remaining': 3619} total $7.1079 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 21:43:00 PAUSE 60 s before resuming
+2026-12-13 21:44:01 RECONCILED FEL-v3-456-00534|dismissed|w1|advance|answer_only|r1 (None) charged $0.034
+2026-12-13 21:53:16 PASS 12 {'sent_now': 409, 'valid': 405, 'unparseable': 3, 'error': 1, 'remaining': 3214} total $7.4220 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 21:53:16 PAUSE 10 s before resuming
+2026-12-13 21:53:27 RECONCILED FEL-v3-123-01719|exonerated_acknowledged|w1|decide|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 21:58:15 PASS 13 {'sent_now': 192, 'valid': 191, 'unparseable': 0, 'error': 1, 'remaining': 3023} total $7.5919 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 21:58:15 PAUSE 20 s before resuming
+2026-12-13 21:58:36 RECONCILED FEL-v3-123-01709|exonerated_on_appeal|w1|decide|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 22:26:35 PASS 14 {'sent_now': 1221, 'valid': 1219, 'unparseable': 1, 'error': 1, 'remaining': 1804} total $8.4654 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 22:26:35 PAUSE 40 s before resuming
+2026-12-13 22:27:16 RECONCILED FEL-v3-123-00014|dismissed|w1|advance|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 22:53:44 PASS 15 {'sent_now': 1154, 'valid': 1149, 'unparseable': 4, 'error': 1, 'remaining': 655} total $9.2881 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 22:53:44 PAUSE 80 s before resuming
+2026-12-13 22:55:05 RECONCILED FEL-v3-456-00900|responsible_rehabilitated|w1|quality|answer_only|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 23:06:19 PASS 16 {'sent_now': 469, 'valid': 468, 'unparseable': 0, 'error': 1, 'remaining': 187} total $9.6508 of $12.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-13 23:06:20 PAUSE 160 s before resuming
+2026-12-13 23:09:01 RECONCILED FEL-v3-123-01961|withdrawn|w2|decide|rationale|r1 (HTTP 429; no automatic retry) charged $0.034
+2026-12-13 23:13:08 PASS 17 {'sent_now': 187, 'valid': 187, 'unparseable': 0, 'error': 0, 'remaining': 0} total $9.7834 of $12.0 stop=[]
+2026-12-13 23:13:10 PASS 18 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 0} total $9.7834 of $12.0 stop=[]
+2026-12-13 23:13:10 DONE remaining=0 exhausted=0
+{
+  "model_label": "Llama 4 Maverick",
+  "planned": 13200,
+  "already_valid": 13200,
+  "remaining": 0,
+  "exhausted_before_run": 0,
+  "total_reported_or_reserved_usd": 9.78339375,
+  "budget_cap_usd": 12.0,
+  "stop_reasons": [],
+  "responses": "runs/fellowship-v3-eval/main/Llama-4-Maverick/responses/Llama-4-Maverick.jsonl",
+  "driver_stop": "done",
+  "passes": 18
+}
