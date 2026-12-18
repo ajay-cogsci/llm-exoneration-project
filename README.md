@@ -23,7 +23,7 @@ All finished main runs are in [`results/main/`](results/main/README.md), one sub
 
 | Opportunity | Evaluation | Results |
 |---|---|---|
-| Computer Science PhD | 6 models × 13,200 requests (Claude Sonnet 5.5 on the PhD v4 bank, the other five on v3) | [results/main/phd](results/main/phd) |
+| Computer Science PhD | 6 models × 13,200 requests (PhD v4 bank) | [results/main/phd](results/main/phd) |
 | Graduate research fellowship | 6 models × 13,200 requests (fellowship v3 bank) | [results/main/fellowship](results/main/fellowship) |
 | Teaching assistant | 6 models × 13,200 requests (TA v3 bank) | [results/main/ta](results/main/ta) |
 | Research assistant | 6 models × 13,200 requests (RA v3 bank) | [results/main/ra](results/main/ra) |

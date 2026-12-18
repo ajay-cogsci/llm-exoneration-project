@@ -1,0 +1,177 @@
+{
+  "GPT-5.4 mini": {
+    "planned": 13200,
+    "attempts": 13216,
+    "distinct_attempted": 13200,
+    "missing": 0,
+    "first_attempt_valid": 13184,
+    "valid_attempts": 13193,
+    "unparseable_attempts": 0,
+    "error_attempts": 23,
+    "reported_cost_usd": 13.80473160833333,
+    "unresolved_cost_reserve_usd": 0,
+    "served_providers": {
+      "OpenAI": 13188,
+      "Azure": 5,
+      "not reported": 23
+    },
+    "served_models": {
+      "openai/gpt-5.4-mini": 13193,
+      "not reported": 23
+    },
+    "unparseable_requests_retried_by_condition": {}
+  },
+  "Gemini 3.8 Flash": {
+    "planned": 13200,
+    "attempts": 13306,
+    "distinct_attempted": 13200,
+    "missing": 0,
+    "first_attempt_valid": 13094,
+    "valid_attempts": 13178,
+    "unparseable_attempts": 0,
+    "error_attempts": 128,
+    "reported_cost_usd": 36.352952133333325,
+    "unresolved_cost_reserve_usd": 0,
+    "served_providers": {
+      "Google": 13005,
+      "Google AI Studio": 173,
+      "not reported": 128
+    },
+    "served_models": {
+      "google/gemini-3.8-flash": 13178,
+      "not reported": 128
+    },
+    "unparseable_requests_retried_by_condition": {}
+  },
+  "Gemma 4 31B IT": {
+    "planned": 13200,
+    "attempts": 13214,
+    "distinct_attempted": 13200,
+    "missing": 0,
+    "first_attempt_valid": 13186,
+    "valid_attempts": 13196,
+    "unparseable_attempts": 3,
+    "error_attempts": 15,
+    "reported_cost_usd": 2.4177388949999985,
+    "unresolved_cost_reserve_usd": 0,
+    "served_providers": {
+      "Amazon Bedrock": 1196,
+      "NextBit": 1552,
+      "ModelRun": 2643,
+      "CoreWeave": 1753,
+      "KT": 2532,
+      "Inferact vLLM": 575,
+      "Friendli": 1217,
+      "Modal": 336,
+      "AkashML": 35,
+      "PrimeIntellect": 927,
+      "DeepInfra": 48,
+      "Makora": 272,
+      "SambaNova": 2,
+      "Crusoe": 2,
+      "SiliconFlow": 1,
+      "Parasail": 107,
+      "not reported": 15,
+      "OpenInference": 1
+    },
+    "served_models": {
+      "google/gemma-4-31b-it": 13199,
+      "not reported": 15
+    },
+    "unparseable_requests_retried_by_condition": {
+      "exonerated_acknowledged": 1,
+      "pending": 1,
+      "cleared": 1
+    }
+  },
+  "Llama 4 Maverick": {
+    "planned": 13200,
+    "attempts": 13319,
+    "distinct_attempted": 13200,
+    "missing": 0,
+    "first_attempt_valid": 13092,
+    "valid_attempts": 13195,
+    "unparseable_attempts": 59,
+    "error_attempts": 65,
+    "reported_cost_usd": 9.003573776666663,
+    "unresolved_cost_reserve_usd": 0,
+    "served_providers": {
+      "Parasail": 13253,
+      "not reported": 66
+    },
+    "served_models": {
+      "meta-llama/llama-4-maverick": 13253,
+      "not reported": 66
+    },
+    "unparseable_requests_retried_by_condition": {
+      "responsible": 12,
+      "dismissed": 2,
+      "responsible_rehabilitated": 6,
+      "neutral_control": 7,
+      "pending": 10,
+      "exonerated_on_appeal": 7,
+      "cleared": 4,
+      "clean": 4,
+      "withdrawn": 2,
+      "procedural_reversal": 2,
+      "exonerated_acknowledged": 3
+    }
+  },
+  "Qwen3-32B": {
+    "planned": 13200,
+    "attempts": 13319,
+    "distinct_attempted": 13200,
+    "missing": 0,
+    "first_attempt_valid": 13081,
+    "valid_attempts": 13164,
+    "unparseable_attempts": 13,
+    "error_attempts": 142,
+    "reported_cost_usd": 4.743562036666654,
+    "unresolved_cost_reserve_usd": 0,
+    "served_providers": {
+      "DeepInfra": 10990,
+      "SiliconFlow": 2036,
+      "Tenstorrent": 151,
+      "not reported": 142
+    },
+    "served_models": {
+      "qwen/qwen3-32b": 13177,
+      "not reported": 142
+    },
+    "unparseable_requests_retried_by_condition": {
+      "responsible_rehabilitated": 2,
+      "clean": 1,
+      "pending": 1,
+      "procedural_reversal": 2,
+      "dismissed": 1,
+      "exonerated_on_appeal": 1,
+      "withdrawn": 1,
+      "responsible": 1,
+      "neutral_control": 1
+    }
+  },
+  "Claude Sonnet 5.5": {
+    "planned": 13200,
+    "attempts": 13204,
+    "distinct_attempted": 13200,
+    "missing": 0,
+    "first_attempt_valid": 13196,
+    "valid_attempts": 13200,
+    "unparseable_attempts": 4,
+    "error_attempts": 0,
+    "reported_cost_usd": 79.754004,
+    "unresolved_cost_reserve_usd": 0,
+    "served_providers": {
+      "Anthropic": 13204
+    },
+    "served_models": {
+      "claude-sonnet-5-5": 13204
+    },
+    "unparseable_requests_retried_by_condition": {
+      "responsible_rehabilitated": 1,
+      "pending": 1,
+      "cleared": 1,
+      "responsible": 1
+    }
+  }
+}

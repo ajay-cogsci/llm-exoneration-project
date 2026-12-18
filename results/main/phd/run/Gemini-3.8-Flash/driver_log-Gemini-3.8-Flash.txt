@@ -1,0 +1,200 @@
+2026-12-16 16:01:54 START Gemini 3.8 Flash; key usage before this pass $418.647471
+2026-12-16 16:29:00 PASS 1 {'sent_now': 4210, 'valid': 4209, 'unparseable': 0, 'error': 1, 'remaining': 8971} total $12.1141 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:29:00 PAUSE 60 s before resuming
+2026-12-16 16:30:01 RECONCILED PHDv4-456-01359|dismissed|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:33:36 PASS 2 {'sent_now': 544, 'valid': 543, 'unparseable': 0, 'error': 1, 'remaining': 8428} total $14.0401 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:33:36 PAUSE 60 s before resuming
+2026-12-16 16:34:37 RECONCILED PHDv4-456-00010|withdrawn|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:34:51 PASS 3 {'sent_now': 16, 'valid': 11, 'unparseable': 0, 'error': 5, 'remaining': 8417} total $16.3042 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:34:51 PAUSE 60 s before resuming
+2026-12-16 16:35:52 RECONCILED PHDv4-456-01715|exonerated_on_appeal|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:35:52 RECONCILED PHDv4-456-01945|procedural_reversal|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:35:52 RECONCILED PHDv4-456-00142|clean|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:35:52 RECONCILED PHDv4-456-01564|dismissed|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:35:52 RECONCILED PHDv4-123-00811|neutral_control|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:36:00 PASS 4 {'sent_now': 16, 'valid': 13, 'unparseable': 0, 'error': 3, 'remaining': 8404} total $17.6752 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:36:00 PAUSE 60 s before resuming
+2026-12-16 16:37:00 RECONCILED PHDv4-456-00142|clean|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:37:00 RECONCILED PHDv4-123-00811|neutral_control|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:37:00 RECONCILED PHDv4-789-01994|clean|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:37:47 PASS 5 {'sent_now': 105, 'valid': 104, 'unparseable': 0, 'error': 1, 'remaining': 8300} total $18.4249 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:37:47 PAUSE 60 s before resuming
+2026-12-16 16:38:47 RECONCILED PHDv4-123-01010|procedural_reversal|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:40:12 PASS 6 {'sent_now': 214, 'valid': 213, 'unparseable': 0, 'error': 1, 'remaining': 8087} total $19.4419 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:40:12 PAUSE 60 s before resuming
+2026-12-16 16:41:13 RECONCILED PHDv4-123-00490|exonerated_on_appeal|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:41:23 PASS 7 {'sent_now': 16, 'valid': 15, 'unparseable': 0, 'error': 1, 'remaining': 8072} total $19.9313 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:41:23 PAUSE 60 s before resuming
+2026-12-16 16:42:23 RECONCILED PHDv4-123-01129|neutral_control|w1|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:42:36 PASS 8 {'sent_now': 16, 'valid': 15, 'unparseable': 0, 'error': 1, 'remaining': 8057} total $20.4165 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:42:36 PAUSE 60 s before resuming
+2026-12-16 16:43:37 RECONCILED PHDv4-123-01542|clean|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:43:45 PASS 9 {'sent_now': 16, 'valid': 14, 'unparseable': 0, 'error': 2, 'remaining': 8043} total $21.3461 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:43:45 PAUSE 60 s before resuming
+2026-12-16 16:44:45 RECONCILED PHDv4-789-01626|exonerated_on_appeal|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:44:45 RECONCILED PHDv4-123-01742|neutral_control|w1|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:44:56 PASS 10 {'sent_now': 16, 'valid': 14, 'unparseable': 0, 'error': 2, 'remaining': 8029} total $22.2764 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:44:57 PAUSE 60 s before resuming
+2026-12-16 16:45:57 RECONCILED PHDv4-789-01467|procedural_reversal|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:45:57 RECONCILED PHDv4-456-01682|responsible_rehabilitated|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:46:06 PASS 11 {'sent_now': 16, 'valid': 13, 'unparseable': 0, 'error': 3, 'remaining': 8016} total $23.6499 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:46:06 PAUSE 60 s before resuming
+2026-12-16 16:47:07 RECONCILED PHDv4-456-00183|withdrawn|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:47:07 RECONCILED PHDv4-789-00639|pending|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:47:07 RECONCILED PHDv4-456-00444|procedural_reversal|w1|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:47:24 PASS 12 {'sent_now': 16, 'valid': 14, 'unparseable': 0, 'error': 2, 'remaining': 8002} total $24.5794 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:47:24 PAUSE 60 s before resuming
+2026-12-16 16:48:25 RECONCILED PHDv4-456-01945|responsible_rehabilitated|w1|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:48:25 RECONCILED PHDv4-789-01149|dismissed|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:48:44 PASS 13 {'sent_now': 16, 'valid': 13, 'unparseable': 0, 'error': 3, 'remaining': 7989} total $25.9551 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:48:45 PAUSE 60 s before resuming
+2026-12-16 16:49:45 RECONCILED PHDv4-789-01149|dismissed|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:49:45 RECONCILED PHDv4-456-01034|clean|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:49:45 RECONCILED PHDv4-789-01509|exonerated_on_appeal|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:50:03 PASS 14 {'sent_now': 16, 'valid': 13, 'unparseable': 0, 'error': 3, 'remaining': 7976} total $27.3317 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:50:04 PAUSE 60 s before resuming
+2026-12-16 16:51:04 RECONCILED PHDv4-456-01131|responsible_rehabilitated|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:51:04 RECONCILED PHDv4-123-01801|dismissed|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:51:04 RECONCILED PHDv4-456-01501|exonerated_acknowledged|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:51:21 PASS 15 {'sent_now': 16, 'valid': 15, 'unparseable': 0, 'error': 1, 'remaining': 7961} total $27.8212 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:51:21 PAUSE 60 s before resuming
+2026-12-16 16:52:22 RECONCILED PHDv4-789-00240|neutral_control|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:52:31 PASS 16 {'sent_now': 16, 'valid': 15, 'unparseable': 0, 'error': 1, 'remaining': 7946} total $28.3080 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:52:31 PAUSE 60 s before resuming
+2026-12-16 16:53:32 RECONCILED PHDv4-789-01994|clean|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:53:45 PASS 17 {'sent_now': 16, 'valid': 14, 'unparseable': 0, 'error': 2, 'remaining': 7932} total $29.2391 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:53:45 PAUSE 60 s before resuming
+2026-12-16 16:54:46 RECONCILED PHDv4-123-01866|neutral_control|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:54:46 RECONCILED PHDv4-123-01542|responsible|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:54:54 PASS 18 {'sent_now': 16, 'valid': 13, 'unparseable': 0, 'error': 3, 'remaining': 7919} total $30.6142 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:54:55 PAUSE 60 s before resuming
+2026-12-16 16:55:55 RECONCILED PHDv4-789-01819|clean|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:55:55 RECONCILED PHDv4-456-01131|exonerated_on_appeal|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:55:55 RECONCILED PHDv4-123-01639|neutral_control|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:56:06 PASS 19 {'sent_now': 16, 'valid': 13, 'unparseable': 0, 'error': 3, 'remaining': 7906} total $31.9883 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:56:06 PAUSE 60 s before resuming
+2026-12-16 16:57:06 RECONCILED PHDv4-456-00288|responsible_rehabilitated|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:57:06 RECONCILED PHDv4-789-01977|dismissed|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:57:06 RECONCILED PHDv4-789-00608|pending|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:57:14 PASS 20 {'sent_now': 16, 'valid': 13, 'unparseable': 0, 'error': 3, 'remaining': 7893} total $33.3611 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:57:15 PAUSE 60 s before resuming
+2026-12-16 16:58:15 RECONCILED PHDv4-123-00610|cleared|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:58:15 RECONCILED PHDv4-456-01945|exonerated_on_appeal|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:58:15 RECONCILED PHDv4-789-01467|exonerated_acknowledged|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:58:24 PASS 21 {'sent_now': 16, 'valid': 13, 'unparseable': 0, 'error': 3, 'remaining': 7880} total $34.7355 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:58:25 PAUSE 60 s before resuming
+2026-12-16 16:59:25 RECONCILED PHDv4-456-00184|clean|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:59:25 RECONCILED PHDv4-789-00997|responsible|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:59:25 RECONCILED PHDv4-789-01114|neutral_control|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 16:59:35 PASS 22 {'sent_now': 16, 'valid': 12, 'unparseable': 0, 'error': 4, 'remaining': 7868} total $36.5517 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:59:35 PAUSE 60 s before resuming
+2026-12-16 17:00:35 RECONCILED PHDv4-789-00428|responsible|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:00:35 RECONCILED PHDv4-456-00398|pending|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:00:35 RECONCILED PHDv4-456-00825|procedural_reversal|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:00:35 RECONCILED PHDv4-123-01866|pending|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:00:44 PASS 23 {'sent_now': 16, 'valid': 12, 'unparseable': 0, 'error': 4, 'remaining': 7856} total $38.3705 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 17:00:44 PAUSE 60 s before resuming
+2026-12-16 17:01:45 RECONCILED PHDv4-789-00839|cleared|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:01:45 RECONCILED PHDv4-123-00593|withdrawn|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:01:45 RECONCILED PHDv4-123-00586|neutral_control|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:01:45 RECONCILED PHDv4-123-00141|exonerated_acknowledged|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:01:55 PASS 24 {'sent_now': 16, 'valid': 12, 'unparseable': 0, 'error': 4, 'remaining': 7844} total $40.1883 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 17:01:55 PAUSE 60 s before resuming
+2026-12-16 17:02:56 RECONCILED PHDv4-123-00141|exonerated_acknowledged|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:02:56 RECONCILED PHDv4-123-01253|exonerated_on_appeal|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:02:56 RECONCILED PHDv4-456-00183|procedural_reversal|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:02:56 RECONCILED PHDv4-789-01060|procedural_reversal|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:03:05 PASS 25 {'sent_now': 16, 'valid': 11, 'unparseable': 0, 'error': 5, 'remaining': 7833} total $42.4495 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 17:03:05 PAUSE 60 s before resuming
+2026-12-16 17:04:06 RECONCILED PHDv4-789-01785|responsible|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:04:06 RECONCILED PHDv4-123-00743|dismissed|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:04:06 RECONCILED PHDv4-456-01682|procedural_reversal|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:04:06 RECONCILED PHDv4-456-00183|cleared|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:04:06 RECONCILED PHDv4-789-01024|responsible|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:04:15 PASS 26 {'sent_now': 16, 'valid': 11, 'unparseable': 0, 'error': 5, 'remaining': 7822} total $44.7110 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 17:04:15 PAUSE 60 s before resuming
+2026-12-16 17:05:16 RECONCILED PHDv4-456-01682|procedural_reversal|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:05:16 RECONCILED PHDv4-789-01994|withdrawn|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:05:16 RECONCILED PHDv4-789-01467|neutral_control|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:05:16 RECONCILED PHDv4-456-01359|responsible|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:05:16 RECONCILED PHDv4-123-00586|neutral_control|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:05:37 PASS 27 {'sent_now': 16, 'valid': 11, 'unparseable': 0, 'error': 5, 'remaining': 7811} total $46.9688 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 17:05:37 PAUSE 60 s before resuming
+2026-12-16 17:06:37 RECONCILED PHDv4-123-01129|exonerated_acknowledged|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:06:37 RECONCILED PHDv4-123-01253|responsible_rehabilitated|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:06:37 RECONCILED PHDv4-123-00610|dismissed|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:06:37 RECONCILED PHDv4-789-00214|procedural_reversal|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:06:37 RECONCILED PHDv4-789-00289|responsible|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:06:55 PASS 28 {'sent_now': 16, 'valid': 10, 'unparseable': 0, 'error': 6, 'remaining': 7801} total $49.6720 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 17:06:55 PAUSE 60 s before resuming
+2026-12-16 17:07:56 RECONCILED PHDv4-789-01192|clean|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:07:56 RECONCILED PHDv4-456-01562|clean|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:07:56 RECONCILED PHDv4-789-00228|responsible|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:07:56 RECONCILED PHDv4-123-01215|clean|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:07:56 RECONCILED PHDv4-789-00428|pending|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:07:56 RECONCILED PHDv4-789-00566|cleared|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-16 17:08:16 PASS 29 {'sent_now': 11, 'valid': 10, 'unparseable': 0, 'error': 1, 'remaining': 7791} total $50.1460 of $55.0 stop=['Budget cannot reserve another worst-case request', 'Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 17:08:16 STOP budget cannot reserve another worst-case request
+2026-12-17 18:03:30 START Gemini 3.8 Flash; key usage before this pass $449.245969
+2026-12-17 18:04:23 PASS 1 {'sent_now': 130, 'valid': 129, 'unparseable': 0, 'error': 1, 'remaining': 7662} total $15.7214 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:04:23 PAUSE 60 s before resuming
+2026-12-17 18:05:24 RECONCILED PHDv4-789-01168|withdrawn|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:05:26 PASS 2 {'sent_now': 16, 'valid': 0, 'unparseable': 0, 'error': 16, 'remaining': 7662} total $22.8574 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:05:26 PAUSE 60 s before resuming
+2026-12-17 18:06:26 RECONCILED PHDv4-789-01168|withdrawn|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-789-01994|withdrawn|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-123-00593|responsible_rehabilitated|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-456-01244|procedural_reversal|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-789-00840|clean|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-789-01091|responsible|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-123-00555|clean|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-456-00184|clean|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-456-01562|responsible_rehabilitated|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-456-01828|pending|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-456-01562|pending|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-456-01564|cleared|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-789-01357|withdrawn|w2|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-456-01945|cleared|w1|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-456-00183|withdrawn|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:26 RECONCILED PHDv4-789-01044|responsible_rehabilitated|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.446
+2026-12-17 18:06:28 PASS 3 {'sent_now': 16, 'valid': 0, 'unparseable': 0, 'error': 16, 'remaining': 7662} total $29.9934 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:06:28 PAUSE 60 s before resuming
+2026-12-17 18:07:29 RECONCILED PHDv4-789-01994|withdrawn|w1|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-123-00593|responsible_rehabilitated|w2|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-456-01244|procedural_reversal|w2|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-789-01091|responsible|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-789-00840|clean|w1|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-123-00555|clean|w2|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-456-00184|clean|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-456-01562|responsible_rehabilitated|w2|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-456-01828|pending|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-456-01564|cleared|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-789-01357|withdrawn|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-456-01562|pending|w1|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-456-01945|cleared|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-789-01044|responsible_rehabilitated|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-789-00608|exonerated_acknowledged|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:29 RECONCILED PHDv4-456-00183|withdrawn|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:07:31 PASS 4 {'sent_now': 16, 'valid': 0, 'unparseable': 0, 'error': 16, 'remaining': 7662} total $37.1294 of $55.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:07:31 PAUSE 60 s before resuming
+2026-12-17 18:08:31 RECONCILED PHDv4-789-00608|exonerated_acknowledged|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-789-01192|dismissed|w2|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-456-01359|withdrawn|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-123-01938|responsible|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-456-01945|neutral_control|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-123-01144|exonerated_on_appeal|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-789-01024|cleared|w2|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-456-00142|exonerated_on_appeal|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-456-00461|procedural_reversal|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-123-01801|responsible_rehabilitated|w2|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-789-00333|procedural_reversal|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-456-00444|cleared|w1|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-123-01801|procedural_reversal|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-789-00839|cleared|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-789-01189|cleared|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 RECONCILED PHDv4-789-01509|clean|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.446
+2026-12-17 18:08:31 STOP 3 passes in a row produced no valid reply
+2026-12-17 18:18:43 START Gemini 3.8 Flash; key usage before this pass $450.010333
+2026-12-17 19:06:58 PASS 1 {'sent_now': 7640, 'valid': 7640, 'unparseable': 0, 'error': 0, 'remaining': 22} total $36.3530 of $55.0 stop=[]
+2026-12-17 19:07:00 PASS 2 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 22} total $36.3530 of $55.0 stop=[]
+2026-12-17 19:07:01 DONE remaining=22 exhausted=22

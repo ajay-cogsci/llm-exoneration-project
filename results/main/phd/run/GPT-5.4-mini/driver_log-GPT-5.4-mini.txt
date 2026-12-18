@@ -1,0 +1,48 @@
+2026-12-16 16:01:54 START GPT-5.4 mini; key usage before this pass $418.647471
+2026-12-16 16:27:33 PASS 1 {'sent_now': 5093, 'valid': 5092, 'unparseable': 0, 'error': 1, 'remaining': 8088} total $6.3873 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:27:34 PAUSE 60 s before resuming
+2026-12-16 16:28:34 RECONCILED PHDv4-789-00214|dismissed|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:30:13 PASS 2 {'sent_now': 342, 'valid': 341, 'unparseable': 0, 'error': 1, 'remaining': 7747} total $7.8857 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:30:13 PAUSE 60 s before resuming
+2026-12-16 16:31:13 RECONCILED PHDv4-456-01359|procedural_reversal|w1|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:31:15 PASS 3 {'sent_now': 4, 'valid': 3, 'unparseable': 0, 'error': 1, 'remaining': 7744} total $9.0447 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:31:15 PAUSE 60 s before resuming
+2026-12-16 16:32:16 RECONCILED PHDv4-123-00490|responsible|w1|quality|rationale|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:32:18 PASS 4 {'sent_now': 4, 'valid': 3, 'unparseable': 0, 'error': 1, 'remaining': 7741} total $10.2040 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:32:18 PAUSE 60 s before resuming
+2026-12-16 16:33:18 RECONCILED PHDv4-123-00099|exonerated_acknowledged|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:33:20 PASS 5 {'sent_now': 4, 'valid': 0, 'unparseable': 0, 'error': 4, 'remaining': 7741} total $14.8280 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:33:20 PAUSE 60 s before resuming
+2026-12-16 16:34:20 RECONCILED PHDv4-123-00099|exonerated_acknowledged|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:34:20 RECONCILED PHDv4-123-01010|withdrawn|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:34:20 RECONCILED PHDv4-456-00010|procedural_reversal|w2|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:34:20 RECONCILED PHDv4-456-01527|dismissed|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:35:55 PASS 6 {'sent_now': 318, 'valid': 316, 'unparseable': 0, 'error': 2, 'remaining': 7425} total $17.4750 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:35:55 PAUSE 60 s before resuming
+2026-12-16 16:36:55 RECONCILED PHDv4-789-01189|clean|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:36:55 RECONCILED PHDv4-789-00428|responsible|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-16 16:36:58 PASS 7 {'sent_now': 3, 'valid': 3, 'unparseable': 0, 'error': 0, 'remaining': 7422} total $17.4788 of $22.0 stop=['Budget cannot reserve another worst-case request']
+2026-12-16 16:36:58 STOP budget cannot reserve another worst-case request
+2026-12-17 18:03:30 START GPT-5.4 mini; key usage before this pass $449.245969
+2026-12-17 18:04:13 PASS 1 {'sent_now': 136, 'valid': 134, 'unparseable': 0, 'error': 2, 'remaining': 7288} total $8.3804 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:04:13 PAUSE 60 s before resuming
+2026-12-17 18:05:13 RECONCILED PHDv4-789-01024|clean|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-17 18:05:13 RECONCILED PHDv4-789-00428|cleared|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-17 18:05:15 PASS 2 {'sent_now': 4, 'valid': 0, 'unparseable': 0, 'error': 4, 'remaining': 7288} total $13.0044 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:05:15 PAUSE 60 s before resuming
+2026-12-17 18:06:15 RECONCILED PHDv4-789-01024|clean|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-17 18:06:15 RECONCILED PHDv4-789-00428|cleared|w2|decide|rationale|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-17 18:06:15 RECONCILED PHDv4-123-01940|pending|w1|decide|rationale|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-17 18:06:15 RECONCILED PHDv4-456-01562|responsible_rehabilitated|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $1.156
+2026-12-17 18:06:17 PASS 3 {'sent_now': 4, 'valid': 0, 'unparseable': 0, 'error': 4, 'remaining': 7288} total $17.6284 of $22.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:06:17 PAUSE 60 s before resuming
+2026-12-17 18:07:17 RECONCILED PHDv4-123-01940|pending|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $1.156
+2026-12-17 18:07:17 RECONCILED PHDv4-456-01562|responsible_rehabilitated|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $1.156
+2026-12-17 18:07:17 RECONCILED PHDv4-456-01255|responsible|w2|decide|rationale|r1 (HTTP 403; no automatic retry) charged $1.156
+2026-12-17 18:07:17 RECONCILED PHDv4-456-01244|dismissed|w2|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $1.156
+2026-12-17 18:07:19 PASS 4 {'sent_now': 3, 'valid': 0, 'unparseable': 0, 'error': 3, 'remaining': 7288} total $21.0964 of $22.0 stop=['Budget cannot reserve another worst-case request', 'Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:07:19 STOP budget cannot reserve another worst-case request
+2026-12-17 18:18:44 START GPT-5.4 mini; key usage before this pass $450.010333
+2026-12-17 18:54:04 PASS 1 {'sent_now': 7281, 'valid': 7281, 'unparseable': 0, 'error': 0, 'remaining': 7} total $13.8047 of $22.0 stop=[]
+2026-12-17 18:54:06 PASS 2 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 7} total $13.8047 of $22.0 stop=[]
+2026-12-17 18:54:06 DONE remaining=7 exhausted=7

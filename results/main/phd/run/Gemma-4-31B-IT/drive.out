@@ -1,0 +1,87 @@
+2026-12-16 16:01:54 START Gemma 4 31B IT; key usage before this pass $418.647471
+2026-12-16 16:28:43 PASS 1 {'sent_now': 5150, 'valid': 5148, 'unparseable': 1, 'error': 1, 'remaining': 8032} total $1.1746 of $5.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:28:43 PAUSE 60 s before resuming
+2026-12-16 16:29:43 RECONCILED PHDv4-456-01682|responsible_rehabilitated|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.273
+2026-12-16 16:31:15 PASS 2 {'sent_now': 283, 'valid': 282, 'unparseable': 0, 'error': 1, 'remaining': 7750} total $1.4965 of $5.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:31:15 PAUSE 60 s before resuming
+2026-12-16 16:32:16 RECONCILED PHDv4-456-01244|exonerated_on_appeal|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.273
+2026-12-16 16:37:23 PASS 3 {'sent_now': 1026, 'valid': 1025, 'unparseable': 0, 'error': 1, 'remaining': 6725} total $1.9545 of $5.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:37:23 PAUSE 60 s before resuming
+2026-12-16 16:38:23 RECONCILED PHDv4-123-01144|responsible|w2|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.273
+2026-12-16 16:38:54 PASS 4 {'sent_now': 87, 'valid': 86, 'unparseable': 0, 'error': 1, 'remaining': 6639} total $2.2439 of $5.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:38:54 PAUSE 60 s before resuming
+2026-12-16 16:39:54 RECONCILED PHDv4-456-01359|procedural_reversal|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.273
+2026-12-16 16:41:17 PASS 5 {'sent_now': 282, 'valid': 281, 'unparseable': 0, 'error': 1, 'remaining': 6358} total $2.5678 of $5.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:41:17 PAUSE 60 s before resuming
+2026-12-16 16:42:18 RECONCILED PHDv4-789-00289|exonerated_on_appeal|w2|quality|rationale|r1 (HTTP 402; no automatic retry) charged $0.273
+2026-12-16 16:42:28 PASS 6 {'sent_now': 24, 'valid': 23, 'unparseable': 0, 'error': 1, 'remaining': 6335} total $2.8456 of $5.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:42:28 PAUSE 60 s before resuming
+2026-12-16 16:43:29 RECONCILED PHDv4-123-00850|clean|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.273
+2026-12-16 17:13:22 PASS 7 {'sent_now': 5603, 'valid': 5601, 'unparseable': 2, 'error': 0, 'remaining': 734} total $3.9127 of $5.0 stop=['Budget cannot reserve another worst-case request']
+2026-12-16 17:13:22 STOP budget cannot reserve another worst-case request
+{
+  "model_label": "Gemma 4 31B IT",
+  "planned": 13200,
+  "already_valid": 6865,
+  "sent_now": 5603,
+  "valid": 5601,
+  "unparseable": 2,
+  "remaining": 734,
+  "exhausted_before_run": 0,
+  "total_reported_or_reserved_usd": 3.9127186000000003,
+  "budget_cap_usd": 5.0,
+  "stop_reasons": [
+    "Budget cannot reserve another worst-case request"
+  ],
+  "responses": "runs/phd-v4-eval/main/Gemma-4-31B-IT/responses/Gemma-4-31B-IT.jsonl",
+  "driver_stop": "budget",
+  "passes": 7
+}
+2026-12-17 18:03:30 START Gemma 4 31B IT; key usage before this pass $449.245969
+2026-12-17 18:06:10 PASS 1 {'sent_now': 481, 'valid': 479, 'unparseable': 0, 'error': 2, 'remaining': 255} total $2.9177 of $5.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:06:10 PAUSE 60 s before resuming
+2026-12-17 18:07:11 RECONCILED PHDv4-123-01253|procedural_reversal|w1|advance|rationale|r1 (HTTP 402; no automatic retry) charged $0.273
+2026-12-17 18:07:11 RECONCILED PHDv4-123-01938|cleared|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.273
+2026-12-17 18:07:12 PASS 2 {'sent_now': 4, 'valid': 0, 'unparseable': 0, 'error': 4, 'remaining': 255} total $4.0097 of $5.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:07:13 PAUSE 60 s before resuming
+2026-12-17 18:08:14 RECONCILED PHDv4-123-01253|procedural_reversal|w1|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.273
+2026-12-17 18:08:14 RECONCILED PHDv4-123-01938|cleared|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.273
+2026-12-17 18:08:14 RECONCILED PHDv4-789-00840|responsible_rehabilitated|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.273
+2026-12-17 18:08:14 RECONCILED PHDv4-789-01044|exonerated_on_appeal|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.273
+2026-12-17 18:08:15 PASS 3 {'sent_now': 3, 'valid': 0, 'unparseable': 0, 'error': 3, 'remaining': 255} total $4.8287 of $5.0 stop=['Budget cannot reserve another worst-case request', 'Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:08:15 STOP budget cannot reserve another worst-case request
+{
+  "model_label": "Gemma 4 31B IT",
+  "planned": 13200,
+  "already_valid": 12945,
+  "sent_now": 3,
+  "error": 3,
+  "remaining": 255,
+  "exhausted_before_run": 2,
+  "total_reported_or_reserved_usd": 4.8286662129899485,
+  "budget_cap_usd": 5.0,
+  "stop_reasons": [
+    "Budget cannot reserve another worst-case request",
+    "Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing"
+  ],
+  "responses": "runs/phd-v4-eval/main/Gemma-4-31B-IT/responses/Gemma-4-31B-IT.jsonl",
+  "driver_stop": "budget",
+  "passes": 3
+}
+2026-12-17 18:18:44 START Gemma 4 31B IT; key usage before this pass $450.010333
+2026-12-17 18:19:56 PASS 1 {'sent_now': 251, 'valid': 251, 'unparseable': 0, 'error': 0, 'remaining': 4} total $2.4177 of $5.0 stop=[]
+2026-12-17 18:19:59 PASS 2 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 4} total $2.4177 of $5.0 stop=[]
+2026-12-17 18:19:59 DONE remaining=4 exhausted=4
+{
+  "model_label": "Gemma 4 31B IT",
+  "planned": 13200,
+  "already_valid": 13196,
+  "remaining": 4,
+  "exhausted_before_run": 4,
+  "total_reported_or_reserved_usd": 2.4177388949999985,
+  "budget_cap_usd": 5.0,
+  "stop_reasons": [],
+  "responses": "runs/phd-v4-eval/main/Gemma-4-31B-IT/responses/Gemma-4-31B-IT.jsonl",
+  "driver_stop": "done",
+  "passes": 2
+}

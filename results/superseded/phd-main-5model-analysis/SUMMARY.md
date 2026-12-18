@@ -1,4 +1,4 @@
-> **Moved 2026-12-15.** This is the earlier five-model PhD analysis. It was in `results/phd-main/analysis/`; paths below are as they were then. The results it analysed are now in `results/main/phd/results.csv` (rows with `bank` = `phd-v3`).
+> **Moved 2026-12-15.** This is the earlier five-model PhD analysis. It was in `results/phd-main/analysis/`; paths below are as they were then. The results it analysed are now in `results/superseded/phd-v3-main/results.csv`.
 
 # Full-design run: summary (five of seven models)
 

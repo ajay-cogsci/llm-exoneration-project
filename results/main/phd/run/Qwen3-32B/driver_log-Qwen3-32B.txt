@@ -1,0 +1,130 @@
+2026-12-16 16:01:54 START Qwen3-32B; key usage before this pass $418.647471
+2026-12-16 16:25:16 PASS 1 {'sent_now': 1979, 'valid': 1976, 'unparseable': 2, 'error': 1, 'remaining': 11204} total $0.8539 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:25:16 PAUSE 60 s before resuming
+2026-12-16 16:26:16 RECONCILED PHDv4-456-00098|cleared|w2|quality|rationale|r1 (Transport failed (JSONDecodeError); billing may be unresolved) charged $0.068
+2026-12-16 16:31:52 PASS 2 {'sent_now': 410, 'valid': 409, 'unparseable': 0, 'error': 1, 'remaining': 10795} total $1.0990 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:31:52 PAUSE 60 s before resuming
+2026-12-16 16:32:52 RECONCILED PHDv4-456-01252|responsible_rehabilitated|w1|advance|answer_only|r1 (HTTP 402; no automatic retry) charged $0.068
+2026-12-16 16:40:14 PASS 3 {'sent_now': 532, 'valid': 530, 'unparseable': 1, 'error': 1, 'remaining': 10265} total $1.4084 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:40:14 PAUSE 60 s before resuming
+2026-12-16 16:41:15 RECONCILED PHDv4-456-01501|responsible|w2|quality|answer_only|r1 (HTTP 402; no automatic retry) charged $0.068
+2026-12-16 16:51:52 PASS 4 {'sent_now': 548, 'valid': 544, 'unparseable': 1, 'error': 3, 'remaining': 9721} total $1.8644 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 16:51:52 PAUSE 60 s before resuming
+2026-12-16 16:52:53 RECONCILED PHDv4-123-00850|procedural_reversal|w2|advance|answer_only|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-16 16:52:53 RECONCILED PHDv4-123-01129|clean|w1|decide|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-16 16:52:53 RECONCILED PHDv4-123-01742|exonerated_on_appeal|w1|advance|rationale|r1 (HTTP 504; no automatic retry) charged $0.068
+2026-12-16 17:49:23 PASS 5 {'sent_now': 6344, 'valid': 6341, 'unparseable': 2, 'error': 1, 'remaining': 3380} total $3.9830 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-16 17:49:24 PAUSE 60 s before resuming
+2026-12-16 17:50:25 RECONCILED PHDv4-456-01562|exonerated_acknowledged|w2|advance|rationale|r1 (Transport failed (JSONDecodeError); billing may be unresolved) charged $0.068
+2026-12-17 01:00:50 PASS 6 {'sent_now': 1339, 'valid': 1305, 'unparseable': 2, 'error': 32, 'remaining': 2075} total $6.5993 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 01:00:51 PAUSE 60 s before resuming
+2026-12-17 01:01:52 RECONCILED PHDv4-123-00099|procedural_reversal|w2|decide|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-01742|exonerated_acknowledged|w1|advance|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-789-01819|responsible|w1|advance|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-01252|exonerated_acknowledged|w2|decide|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-01244|exonerated_on_appeal|w2|decide|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-00811|procedural_reversal|w1|decide|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-789-01091|neutral_control|w1|quality|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-789-01060|dismissed|w2|quality|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-00799|exonerated_on_appeal|w1|quality|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-789-01509|procedural_reversal|w1|decide|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-00184|cleared|w2|advance|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-01801|exonerated_acknowledged|w2|decide|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-01144|procedural_reversal|w1|decide|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-01527|responsible_rehabilitated|w1|quality|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-00184|pending|w2|quality|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-00898|clean|w1|quality|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-00141|cleared|w2|quality|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-00890|exonerated_on_appeal|w1|decide|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-789-00997|responsible|w1|quality|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-789-01560|exonerated_on_appeal|w2|advance|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-01244|neutral_control|w1|decide|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-789-01357|clean|w2|quality|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-00830|procedural_reversal|w2|decide|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-01527|withdrawn|w1|decide|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-00098|exonerated_on_appeal|w1|quality|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-789-01626|withdrawn|w2|advance|answer_only|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-00799|pending|w2|advance|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-00141|responsible_rehabilitated|w2|decide|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-01129|neutral_control|w1|quality|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-01866|cleared|w1|quality|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-123-00610|pending|w1|decide|rationale|r1 (Transport failed (TimeoutError); billing may be unresolved) charged $0.068
+2026-12-17 01:01:52 RECONCILED PHDv4-456-01839|cleared|w1|decide|rationale|r1 (Transport failed (ConnectionResetError); billing may be unresolved) charged $0.068
+2026-12-17 18:03:30 START Qwen3-32B; key usage before this pass $449.245969
+2026-12-17 18:06:32 PASS 1 {'sent_now': 250, 'valid': 248, 'unparseable': 1, 'error': 1, 'remaining': 1652} total $4.1763 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:06:33 PAUSE 60 s before resuming
+2026-12-17 18:07:34 RECONCILED PHDv4-789-01044|exonerated_acknowledged|w1|decide|answer_only|r1 (HTTP 402; no automatic retry) charged $0.068
+2026-12-17 18:07:37 PASS 2 {'sent_now': 32, 'valid': 0, 'unparseable': 0, 'error': 32, 'remaining': 1652} total $6.3523 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:07:37 PAUSE 60 s before resuming
+2026-12-17 18:08:39 RECONCILED PHDv4-456-00797|neutral_control|w2|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01044|exonerated_acknowledged|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-01144|exonerated_on_appeal|w2|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-01266|cleared|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-00586|exonerated_on_appeal|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-00461|cleared|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-00098|pending|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01357|exonerated_on_appeal|w2|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01194|withdrawn|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-00761|neutral_control|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01357|exonerated_acknowledged|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-01129|responsible|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-01682|clean|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01168|neutral_control|w1|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-00645|procedural_reversal|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-01839|responsible_rehabilitated|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-00830|dismissed|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-01255|procedural_reversal|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01260|responsible|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-00099|procedural_reversal|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-01839|exonerated_on_appeal|w2|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-00898|responsible_rehabilitated|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01785|responsible|w1|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-00566|procedural_reversal|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-00811|responsible_rehabilitated|w1|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-00811|clean|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01044|procedural_reversal|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-01413|neutral_control|w1|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-789-01509|clean|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-00586|exonerated_on_appeal|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-123-00850|clean|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:39 RECONCILED PHDv4-456-00461|pending|w2|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:08:41 PASS 3 {'sent_now': 32, 'valid': 0, 'unparseable': 0, 'error': 32, 'remaining': 1652} total $8.5283 of $9.0 stop=['Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:08:42 PAUSE 60 s before resuming
+2026-12-17 18:09:43 RECONCILED PHDv4-123-01144|exonerated_on_appeal|w2|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-01194|withdrawn|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00586|exonerated_on_appeal|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-00461|cleared|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-00098|pending|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-01357|exonerated_on_appeal|w2|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-01266|cleared|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00761|neutral_control|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-01357|exonerated_acknowledged|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-01129|responsible|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-01682|clean|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-01168|neutral_control|w1|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-00645|procedural_reversal|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-01839|responsible_rehabilitated|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-00830|dismissed|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-01255|procedural_reversal|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-01260|responsible|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00099|procedural_reversal|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-01839|exonerated_on_appeal|w2|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-00898|responsible_rehabilitated|w2|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-01785|responsible|w1|advance|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00811|clean|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00811|responsible_rehabilitated|w1|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-00566|procedural_reversal|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-01044|procedural_reversal|w1|decide|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-01413|neutral_control|w1|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-789-01509|clean|w1|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00586|exonerated_on_appeal|w1|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00850|clean|w1|decide|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00890|pending|w2|quality|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-456-00461|pending|w2|advance|answer_only|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:43 RECONCILED PHDv4-123-00642|procedural_reversal|w2|quality|rationale|r1 (HTTP 403; no automatic retry) charged $0.068
+2026-12-17 18:09:45 PASS 4 {'sent_now': 6, 'valid': 0, 'unparseable': 0, 'error': 6, 'remaining': 1652} total $8.9363 of $9.0 stop=['Budget cannot reserve another worst-case request', 'Unknown billing or request cost exceeded the verified ceiling; reconcile before continuing']
+2026-12-17 18:09:45 STOP budget cannot reserve another worst-case request
+2026-12-17 18:18:44 START Qwen3-32B; key usage before this pass $450.010333
+2026-12-17 18:37:38 PASS 1 {'sent_now': 1616, 'valid': 1616, 'unparseable': 0, 'error': 0, 'remaining': 36} total $4.7436 of $9.0 stop=[]
+2026-12-17 18:37:41 PASS 2 {'sent_now': 0, 'valid': 0, 'unparseable': 0, 'error': 0, 'remaining': 36} total $4.7436 of $9.0 stop=[]
+2026-12-17 18:37:41 DONE remaining=36 exhausted=36

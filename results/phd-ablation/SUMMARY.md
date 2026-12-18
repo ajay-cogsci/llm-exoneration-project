@@ -28,7 +28,7 @@
 
 - **Gap vs clean:** the mean, over the 100 applicants, of the applicant's score in that condition minus the same applicant's clean score. Each applicant's score is averaged over the two wordings. Scores run 0–100. Brackets are 95% intervals clustered by applicant.
 - **Removal effect:** the gap in arm B minus the gap in arm A, paired by applicant. A negative removal effect for cleared means the cleared applicant does slightly worse relative to clean once the sentence is gone.
-- **Re-run noise:** arm A's gap minus the same gap in the original full run (then `results/phd-main/results.csv`, now `results/main/phd/results.csv` with `bank` = `phd-v3`; answer-only, same four conditions). Arm A's prompts are byte-identical to the main run's, so this difference is pure run-to-run variation. It is the yardstick for whether a removal effect is more than noise.
+- **Re-run noise:** arm A's gap minus the same gap in the original full run (then `results/phd-main/results.csv`, now `results/superseded/phd-v3-main/results.csv`; answer-only, same four conditions). Arm A's prompts are byte-identical to the main run's, so this difference is pure run-to-run variation. It is the yardstick for whether a removal effect is more than noise.
 
 ## Results by prompt
 
